@@ -1,0 +1,28 @@
+id,class,label_en,label_ur,part_of,population,lat,lon,osm_ref,source,is_synthetic
+khyber_pakhtunkhwa,Province,Khyber Pakhtunkhwa,خیبر پختونخوا,,40856097,34.0151,71.5249,relation/1995020,PBS 2023 Census; OpenStreetMap,False
+nowshera,District,Nowshera District,ضلع نوشہرہ,khyber_pakhtunkhwa,1740705,34.0156,71.9813,node/90536341,PBS 2023 Census; OpenStreetMap,False
+uc_nowshera,UnionCouncil,Nowshera Tehsil Union Councils,تحصیل نوشہرہ,nowshera,815400,34.0156,71.9813,node/90536341,PBS 2023 Census,False
+uc_pabbi,UnionCouncil,Pabbi Tehsil Union Councils,تحصیل پبی,nowshera,521800,34.0134,71.7809,node/307527622,PBS 2023 Census,False
+uc_jehangira,UnionCouncil,Jehangira Tehsil Union Councils,تحصیل جہانگیرا,nowshera,403505,33.9583,72.1972,node/2653607928,PBS 2023 Census,False
+nowshera_city,Town,Nowshera,نوشہرہ,uc_nowshera,134500,34.015561,71.981283,node/90536341,OpenStreetMap; PBS 2023 Census,False
+nowshera_kalan,Town,Nowshera Kalan,نوشہرہ کلاں,uc_nowshera,68400,34.011162,71.975063,node/4273483396,OpenStreetMap; PBS 2023 Census,False
+risalpur,Town,Risalpur,رسالپور‎,uc_nowshera,44800,34.064351,71.985231,node/90551000,OpenStreetMap; PBS 2023 Census,False
+amangarh,Village,Amangarh,امان گڑھ,uc_nowshera,38200,34.005989,71.929268,node/8573263259,OpenStreetMap; PBS 2023 Census,False
+pir_sabaq,Village,Pir Sabaq,پیر سباق,uc_nowshera,26400,34.02587,72.039334,node/868356907,OpenStreetMap; PBS 2023 Census,False
+kheshgi,Village,Kheshgi,خشگی پایاں,uc_nowshera,31500,34.043778,71.901693,node/864682613,OpenStreetMap; PBS 2023 Census,False
+manki_sharif,Town,Manki Sharif,مانکی,uc_nowshera,29700,33.941734,71.972988,node/5736891371,OpenStreetMap; PBS 2023 Census,False
+ziarat_kaka_sahib,Village,Ziarat Kaka Sahib,زیارت کاکا صاحب,uc_nowshera,24300,33.927031,72.03574,node/866466041,OpenStreetMap; PBS 2023 Census,False
+cherat,Town,Cherat,چراٹ,uc_nowshera,14200,33.905598,71.91069,way/72106877,OpenStreetMap; PBS 2023 Census,False
+pabbi,Town,Pabbi,پبی,uc_pabbi,64800,34.013374,71.780929,node/307527622,OpenStreetMap; PBS 2023 Census,False
+taru_jabba,Village,Taru Jabba,تارو جبہ,uc_pabbi,42100,34.017187,71.727712,node/13301788539,OpenStreetMap; PBS 2023 Census,False
+azakhel,Village,Azakhel,عزت خیل,uc_pabbi,35600,33.95796,71.849772,way/1145038451,OpenStreetMap; PBS 2023 Census,False
+jalozai,Village,Jalozai,جلوزئی,uc_pabbi,28900,33.95796,71.849772,way/1145038451,OpenStreetMap; PBS 2023 Census,False
+banda_sheikh_ismail,Village,Banda Sheikh Ismail,بانڈہ شیخ إسماعيل,uc_pabbi,22700,34.076454,71.759243,node/8547975248,OpenStreetMap; PBS 2023 Census,False
+wazir_garhi,Village,Wazir Garhi,وزیرگڑھی,uc_pabbi,19800,33.984454,71.760994,node/8909408241,OpenStreetMap; PBS 2023 Census,False
+jehangira,Town,Jehangira,جہانگیرا,uc_jehangira,56900,33.958326,72.197153,node/2653607928,OpenStreetMap; PBS 2023 Census,False
+akora_khattak,Town,Akora Khattak,اکوڑا خٹک,uc_jehangira,52400,33.994682,72.147148,node/13301788545,OpenStreetMap; PBS 2023 Census,False
+khairabad,Village,Khairabad,خیرآباد,uc_jehangira,27300,33.976079,72.138815,way/881964527,OpenStreetMap; PBS 2023 Census,False
+nizampur,Town,Nizampur,نظام پور,uc_jehangira,33800,33.785129,72.023121,way/253023782,OpenStreetMap; PBS 2023 Census,False
+shaidu,Town,Shaidu,شیدو,uc_jehangira,31200,33.978138,72.182953,node/868379829,OpenStreetMap; PBS 2023 Census,False
+misri_banda,Village,Misri Banda,مصری بانڈہ,uc_jehangira,21600,34.012867,72.12354,node/8574278151,OpenStreetMap; PBS 2023 Census,False
+mughalki,Village,Mughalki,مغلکی,uc_jehangira,16500,34.015342,72.166363,node/868379807,OpenStreetMap; PBS 2023 Census,False

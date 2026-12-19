@@ -1,0 +1,45 @@
+PREFIX fa:    <http://example.org/floodaid/ontology#>
+PREFIX res:   <http://example.org/floodaid/resource/>
+PREFIX gscen: <http://example.org/floodaid/graph/scenario/>
+PREFIX rdfs:  <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX dct:   <http://purl.org/dc/terms/>
+PREFIX owl:   <http://www.w3.org/2002/07/owl#>
+PREFIX skos:  <http://www.w3.org/2004/02/skos/core#>
+PREFIX wgs84: <http://www.w3.org/2003/01/geo/wgs84_pos#>
+PREFIX wd:    <http://www.wikidata.org/entity/>
+PREFIX wdt:   <http://www.wikidata.org/prop/direct/>
+PREFIX dbr:   <http://dbpedia.org/resource/>
+PREFIX dbo:   <http://dbpedia.org/ontology/>
+
+# CQ4: Which shelters are overloaded (occupancy > capacity), and which hospitals are located in cut-off areas (S3)?
+# Exercises: UNION combining SWRL-equivalent overload condition & IsolatedHospital condition
+SELECT ?alertType ?facilityLabel ?areaLabel ?detail
+WHERE {
+  {
+    ?fac a fa:Shelter ;
+         rdfs:label ?facilityLabel ;
+         fa:locatedIn ?area ;
+         fa:capacity ?cap .
+    ?area rdfs:label ?areaLabel .
+    FILTER(LANG(?areaLabel) = "en")
+    GRAPH gscen:S3 { ?fac fa:occupancy ?occ . }
+    FILTER(?occ > ?cap)
+    BIND("OverloadedShelter" AS ?alertType)
+    BIND(CONCAT("Occupancy ", STR(?occ), " / Capacity ", STR(?cap)) AS ?detail)
+  }
+  UNION
+  {
+    ?fac a fa:Hospital ;
+         rdfs:label ?facilityLabel ;
+         fa:locatedIn ?area .
+    ?area rdfs:label ?areaLabel .
+    FILTER(LANG(?areaLabel) = "en")
+    FILTER NOT EXISTS {
+      ?l fa:connects ?area .
+      FILTER NOT EXISTS { GRAPH gscen:S3 { ?l fa:blockedBy ?e . } }
+    }
+    BIND("IsolatedHospital" AS ?alertType)
+    BIND("All road links to host area blocked in S3" AS ?detail)
+  }
+}
+ORDER BY ?alertType ?facilityLabel

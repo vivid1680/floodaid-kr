@@ -1,0 +1,549 @@
+{
+  "endpoint": "https://query.wikidata.org/sparql",
+  "result_count": 19,
+  "sample_bindings": [
+    {
+      "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q2475251"
+      },
+      "label": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Akora Khattak"
+      },
+      "desc": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "town in Khyber Pakhtunkhwa, Pakistan"
+      },
+      "geonames": {
+        "type": "literal",
+        "value": "1184752"
+      },
+      "coord": {
+        "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type": "literal",
+        "value": "Point(72.145 33.9925)"
+      },
+      "enwiki": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Akora_Khattak"
+      }
+    },
+    {
+      "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q18350675"
+      },
+      "label": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Akora Khattak"
+      },
+      "desc": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "railway station in Pakistan"
+      },
+      "coord": {
+        "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type": "literal",
+        "value": "Point(72.1471 33.9946)"
+      },
+      "enwiki": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Akora_Khattak_railway_station"
+      }
+    },
+    {
+      "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q2283119"
+      },
+      "label": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Attock District"
+      },
+      "desc": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "district of Punjab, Pakistan"
+      },
+      "geonames": {
+        "type": "literal",
+        "value": "1184248"
+      },
+      "coord": {
+        "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type": "literal",
+        "value": "Point(72.31111112 33.8738889)"
+      },
+      "enwiki": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Attock_District"
+      }
+    },
+    {
+      "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q4858050"
+      },
+      "label": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Bara River"
+      },
+      "desc": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "watercourse in Pakistan"
+      },
+      "geonames": {
+        "type": "literal",
+        "value": "1183377"
+      },
+      "coord": {
+        "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type": "literal",
+        "value": "Point(71.75 34.1)"
+      },
+      "enwiki": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Bara_River"
+      }
+    },
+    {
+      "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q2379089"
+      },
+      "label": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Charsadda District"
+      },
+      "desc": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "district of Khyber Pakhtunkhwa, Pakistan"
+      },
+      "geonames": {
+        "type": "literal",
+        "value": "7419051"
+      },
+      "coord": {
+        "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type": "literal",
+        "value": "Point(71.69037 34.25102)"
+      },
+      "enwiki": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Charsadda_District,_Pakistan"
+      }
+    },
+    {
+      "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q3695863"
+      },
+      "label": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Cherat"
+      },
+      "desc": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "human settlement in Pakistan"
+      },
+      "geonames": {
+        "type": "literal",
+        "value": "1181327"
+      },
+      "coord": {
+        "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type": "literal",
+        "value": "Point(71.883333333 33.816666666)"
+      },
+      "enwiki": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Cherat"
+      }
+    },
+    {
+      "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q7348"
+      },
+      "label": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Indus River"
+      },
+      "desc": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "river in Asia"
+      },
+      "geonames": {
+        "type": "literal",
+        "value": "1115007"
+      },
+      "coord": {
+        "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type": "literal",
+        "value": "Point(81.7684 31.2421)"
+      },
+      "enwiki": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Indus_River"
+      }
+    },
+    {
+      "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q7348"
+      },
+      "label": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Indus River"
+      },
+      "desc": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "river in Asia"
+      },
+      "geonames": {
+        "type": "literal",
+        "value": "1115007"
+      },
+      "coord": {
+        "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type": "literal",
+        "value": "Point(67.4308 23.9944)"
+      },
+      "enwiki": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Indus_River"
+      }
+    },
+    {
+      "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q4159993"
+      },
+      "label": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Jehangira"
+      },
+      "desc": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "town in Khyber Pakhtunkhwa, Pakistan"
+      },
+      "geonames": {
+        "type": "literal",
+        "value": "1176452"
+      },
+      "coord": {
+        "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type": "literal",
+        "value": "Point(72.221388888 33.962777777)"
+      },
+      "enwiki": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Jehangira"
+      }
+    },
+    {
+      "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q8515"
+      },
+      "label": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Kabul River"
+      },
+      "desc": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "river in Afghanistan and Pakistan"
+      },
+      "geonames": {
+        "type": "literal",
+        "value": "1138944"
+      },
+      "coord": {
+        "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type": "literal",
+        "value": "Point(72.230423 33.918648)"
+      },
+      "enwiki": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Kabul_River"
+      }
+    },
+    {
+      "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q1250340"
+      },
+      "label": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Kohat District"
+      },
+      "desc": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "district of Khyber Pakhtunkhwa, Pakistan"
+      },
+      "geonames": {
+        "type": "literal",
+        "value": "1173489"
+      },
+      "coord": {
+        "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type": "literal",
+        "value": "Point(71.166666666 33.333333333)"
+      },
+      "enwiki": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Kohat_District"
+      }
+    },
+    {
+      "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q2379056"
+      },
+      "label": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Mardan District"
+      },
+      "desc": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "district of Khyber Pakhtunkhwa, Pakistan"
+      },
+      "geonames": {
+        "type": "literal",
+        "value": "1170875"
+      },
+      "coord": {
+        "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type": "literal",
+        "value": "Point(72.25 34.25)"
+      },
+      "enwiki": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Mardan_District"
+      }
+    },
+    {
+      "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q2003745"
+      },
+      "label": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Nowshera"
+      },
+      "desc": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "city in Khyber Pakhtunkhwa, Pakistan"
+      },
+      "geonames": {
+        "type": "literal",
+        "value": "1168864"
+      },
+      "coord": {
+        "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type": "literal",
+        "value": "Point(71.974722222 34.015277777)"
+      },
+      "enwiki": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Nowshera,_Pakistan"
+      }
+    },
+    {
+      "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q1585944"
+      },
+      "label": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Nowshera District"
+      },
+      "desc": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "district of Khyber Pakhtunkhwa, Pakistan"
+      },
+      "geonames": {
+        "type": "literal",
+        "value": "7419052"
+      },
+      "coord": {
+        "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type": "literal",
+        "value": "Point(71.983333333 33.933333333)"
+      },
+      "enwiki": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Nowshera_District"
+      }
+    },
+    {
+      "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q3045006"
+      },
+      "label": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Pabbi"
+      },
+      "desc": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "town in Khyber Pakhtunkhwa, Pakistan"
+      },
+      "geonames": {
+        "type": "literal",
+        "value": "1168680"
+      },
+      "coord": {
+        "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type": "literal",
+        "value": "Point(71.7975 34.01)"
+      },
+      "enwiki": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Pabbi"
+      }
+    },
+    {
+      "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q18516179"
+      },
+      "label": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Pabbi"
+      },
+      "desc": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "railway station in Pakistan"
+      },
+      "coord": {
+        "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type": "literal",
+        "value": "Point(71.781 34.0132)"
+      },
+      "enwiki": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Pabbi_railway_station"
+      }
+    },
+    {
+      "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q549467"
+      },
+      "label": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Peshawar District"
+      },
+      "desc": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "district of Khyber Pakhtunkhwa, Pakistan"
+      },
+      "geonames": {
+        "type": "literal",
+        "value": "1168195"
+      },
+      "coord": {
+        "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type": "literal",
+        "value": "Point(71.75 34.0)"
+      },
+      "enwiki": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Peshawar_District"
+      }
+    },
+    {
+      "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q1740709"
+      },
+      "label": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Risalpur"
+      },
+      "desc": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "human settlement"
+      },
+      "geonames": {
+        "type": "literal",
+        "value": "1448637"
+      },
+      "coord": {
+        "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type": "literal",
+        "value": "Point(71.9989 34.0049)"
+      },
+      "enwiki": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Risalpur"
+      }
+    },
+    {
+      "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q281247"
+      },
+      "label": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Swabi District"
+      },
+      "desc": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "district of Khyber Pakhtunkhwa, Pakistan"
+      },
+      "geonames": {
+        "type": "literal",
+        "value": "7419055"
+      },
+      "coord": {
+        "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type": "literal",
+        "value": "Point(72.466666666 34.116666666)"
+      },
+      "enwiki": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Swabi_District"
+      }
+    }
+  ]
+}

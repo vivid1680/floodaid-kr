@@ -1,0 +1,1433 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix fa: <http://example.org/floodaid/ontology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wgs84: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.org/floodaid/resource/Boat/boat_jeh_01> a fa:Boat,
+        owl:NamedIndividual ;
+    rdfs:label "Rescue Boat JEH-B1"@en ;
+    fa:basedAt <http://example.org/floodaid/resource/Depot/depot_jehangira_east> ;
+    fa:capacity 10 ;
+    fa:fuelRange 55.0 ;
+    fa:isSynthetic true ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:source "FloodAid-KR Synthetic Operational Layer (seed=42)" .
+
+<http://example.org/floodaid/resource/Boat/boat_pabbi_01> a fa:Boat,
+        owl:NamedIndividual ;
+    rdfs:label "Rescue Boat PAB-B1"@en ;
+    fa:basedAt <http://example.org/floodaid/resource/Depot/depot_pabbi_station> ;
+    fa:capacity 10 ;
+    fa:fuelRange 55.0 ;
+    fa:isSynthetic true ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:source "FloodAid-KR Synthetic Operational Layer (seed=42)" .
+
+<http://example.org/floodaid/resource/Bridge/bridge_bara_taru_wazir> a fa:Bridge,
+        owl:NamedIndividual ;
+    rdfs:label "Bara River Bridge (Taru Jabba - Wazir Garhi)"@en ;
+    fa:connects <http://example.org/floodaid/resource/Village/taru_jabba>,
+        <http://example.org/floodaid/resource/Village/wazir_garhi> ;
+    fa:isSynthetic false ;
+    fa:lengthKm 5.81 ;
+    fa:travelTime 8.7 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap Nowshera Road Network (Pabbi South Link)" .
+
+<http://example.org/floodaid/resource/Bridge/bridge_kabul_akora_misri> a fa:Bridge,
+        owl:NamedIndividual ;
+    rdfs:label "Kabul River Bridge (Akora Khattak - Misri Banda)"@en ;
+    fa:connects <http://example.org/floodaid/resource/Town/akora_khattak>,
+        <http://example.org/floodaid/resource/Village/misri_banda> ;
+    fa:isSynthetic false ;
+    fa:lengthKm 3.62 ;
+    fa:travelTime 5.4 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap Nowshera Road Network (Akora-Misri Banda Bridge)" .
+
+<http://example.org/floodaid/resource/Bridge/bridge_kabul_jehangira_mughalki> a fa:Bridge,
+        owl:NamedIndividual ;
+    rdfs:label "Kabul River Bridge (Jehangira - Mughalki)"@en ;
+    fa:connects <http://example.org/floodaid/resource/Town/jehangira>,
+        <http://example.org/floodaid/resource/Village/mughalki> ;
+    fa:isSynthetic false ;
+    fa:lengthKm 8.47 ;
+    fa:travelTime 11.3 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap Nowshera Road Network (Swabi-Jehangira Rd)" .
+
+<http://example.org/floodaid/resource/Bridge/bridge_kabul_kheshgi_amangarh> a fa:Bridge,
+        owl:NamedIndividual ;
+    rdfs:label "Kabul River Bridge (Kheshgi - Amangarh)"@en ;
+    fa:connects <http://example.org/floodaid/resource/Village/amangarh>,
+        <http://example.org/floodaid/resource/Village/kheshgi> ;
+    fa:isSynthetic false ;
+    fa:lengthKm 5.99 ;
+    fa:travelTime 9.0 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap Nowshera Road Network (Kheshgi Bridge)" .
+
+<http://example.org/floodaid/resource/Bridge/bridge_kabul_nowshera_pir_sabaq> a fa:Bridge,
+        owl:NamedIndividual ;
+    rdfs:label "Kabul River Bridge (Nowshera - Pir Sabaq)"@en ;
+    fa:connects <http://example.org/floodaid/resource/Town/nowshera_city>,
+        <http://example.org/floodaid/resource/Village/pir_sabaq> ;
+    fa:isSynthetic false ;
+    fa:lengthKm 6.68 ;
+    fa:travelTime 10.0 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap Nowshera Road Network (Pir Sabaq Bridge)" .
+
+<http://example.org/floodaid/resource/Bridge/bridge_kabul_nowshera_risalpur> a fa:Bridge,
+        owl:NamedIndividual ;
+    rdfs:label "Kabul River Bridge (Nowshera - Risalpur)"@en ;
+    fa:connects <http://example.org/floodaid/resource/Town/nowshera_city>,
+        <http://example.org/floodaid/resource/Town/risalpur> ;
+    fa:isSynthetic false ;
+    fa:lengthKm 6.63 ;
+    fa:travelTime 8.8 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap Nowshera Road Network (Mardan-Nowshera Rd)" .
+
+<http://example.org/floodaid/resource/Bridge/bridge_kabul_pabbi_banda> a fa:Bridge,
+        owl:NamedIndividual ;
+    rdfs:label "Kabul River Bridge (Pabbi - Banda Sheikh Ismail)"@en ;
+    fa:connects <http://example.org/floodaid/resource/Town/pabbi>,
+        <http://example.org/floodaid/resource/Village/banda_sheikh_ismail> ;
+    fa:isSynthetic false ;
+    fa:lengthKm 8.90 ;
+    fa:travelTime 13.3 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap Nowshera Road Network (Pabbi-Charsadda Rd)" .
+
+<http://example.org/floodaid/resource/Bridge/bridge_kalan_kheshgi> a fa:Bridge,
+        owl:NamedIndividual ;
+    rdfs:label "Kabul River Foot/Vehicle Bridge (Nowshera Kalan - Kheshgi)"@en ;
+    fa:connects <http://example.org/floodaid/resource/Town/nowshera_kalan>,
+        <http://example.org/floodaid/resource/Village/kheshgi> ;
+    fa:isSynthetic false ;
+    fa:lengthKm 9.36 ;
+    fa:travelTime 16.0 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap Nowshera Road Network (Nowshera Kalan Link)" .
+
+<http://example.org/floodaid/resource/Bridge/bridge_manki_nizampur> a fa:Bridge,
+        owl:NamedIndividual ;
+    rdfs:label "Nizampur Nullah Bridge (Manki Sharif - Nizampur)"@en ;
+    fa:connects <http://example.org/floodaid/resource/Town/manki_sharif>,
+        <http://example.org/floodaid/resource/Town/nizampur> ;
+    fa:isSynthetic false ;
+    fa:lengthKm 21.98 ;
+    fa:travelTime 29.3 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap Nowshera Road Network (Nizampur Rd)" .
+
+<http://example.org/floodaid/resource/Bridge/bridge_pir_sabaq_misri> a fa:Bridge,
+        owl:NamedIndividual ;
+    rdfs:label "Kalpani Nullah Bridge (Pir Sabaq - Misri Banda)"@en ;
+    fa:connects <http://example.org/floodaid/resource/Village/misri_banda>,
+        <http://example.org/floodaid/resource/Village/pir_sabaq> ;
+    fa:isSynthetic false ;
+    fa:lengthKm 9.63 ;
+    fa:travelTime 14.4 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap Nowshera Road Network (North Bank Rd)" .
+
+<http://example.org/floodaid/resource/Bridge/bridge_shaidu_mughalki> a fa:Bridge,
+        owl:NamedIndividual ;
+    rdfs:label "Kabul River Crossing (Shaidu - Mughalki)"@en ;
+    fa:connects <http://example.org/floodaid/resource/Town/shaidu>,
+        <http://example.org/floodaid/resource/Village/mughalki> ;
+    fa:isSynthetic false ;
+    fa:lengthKm 5.38 ;
+    fa:travelTime 9.2 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap Nowshera Road Network (Shaidu-Mughalki Link)" .
+
+<http://example.org/floodaid/resource/FloodEvent/pakistan_floods_2010> a fa:FloodEvent,
+        owl:NamedIndividual ;
+    rdfs:label "2010 Pakistan Floods (Nowshera Impact)"@en ;
+    fa:hasSeverity fa:Critical ;
+    fa:isSynthetic false ;
+    fa:overflowedFrom <http://example.org/floodaid/resource/River/kabul_river> ;
+    dct:source "NDMA / PDMA KP 2010 Flood Report" .
+
+<http://example.org/floodaid/resource/FloodEvent/pakistan_floods_2022> a fa:FloodEvent,
+        owl:NamedIndividual ;
+    rdfs:label "2022 Pakistan Floods (Nowshera Impact)"@en ;
+    fa:hasSeverity fa:Critical ;
+    fa:isSynthetic false ;
+    fa:overflowedFrom <http://example.org/floodaid/resource/River/kabul_river> ;
+    dct:source "NDMA / PDMA KP / USAID Fact Sheet #8 (2022)" .
+
+<http://example.org/floodaid/resource/Hospital/hosp_cmh_nowshera> a fa:Hospital,
+        owl:NamedIndividual ;
+    rdfs:label "CMH Nowshera"@en ;
+    fa:isSynthetic false ;
+    fa:locatedIn <http://example.org/floodaid/resource/Town/nowshera_city> ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap (way/319129156)" ;
+    wgs84:lat 34.001587 ;
+    wgs84:long 71.984710 .
+
+<http://example.org/floodaid/resource/Hospital/hosp_dhq_nowshera> a fa:Hospital,
+        owl:NamedIndividual ;
+    rdfs:label "DHQ Hospital Nowshera"@en ;
+    fa:isSynthetic false ;
+    fa:locatedIn <http://example.org/floodaid/resource/Town/nowshera_kalan> ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap (node/4273483395)" ;
+    wgs84:lat 34.010921 ;
+    wgs84:long 71.975374 .
+
+<http://example.org/floodaid/resource/Hospital/hosp_qhamc_nowshera> a fa:Hospital,
+        owl:NamedIndividual ;
+    rdfs:label "Qazi Hussain Ahmed Medical Complex"@en ;
+    fa:isSynthetic false ;
+    fa:locatedIn <http://example.org/floodaid/resource/Town/nowshera_city> ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap (way/1232604528)" ;
+    wgs84:lat 34.013881 ;
+    wgs84:long 71.990266 .
+
+<http://example.org/floodaid/resource/Hospital/hosp_rhc_akora> a fa:Hospital,
+        owl:NamedIndividual ;
+    rdfs:label "RHC Hospital Akora Khattak"@en ;
+    fa:isSynthetic false ;
+    fa:locatedIn <http://example.org/floodaid/resource/Town/akora_khattak> ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "KP Health Dept / OSM (osm:kp_health_nowshera)" ;
+    wgs84:lat 33.996100 ;
+    wgs84:long 72.142200 .
+
+<http://example.org/floodaid/resource/Hospital/hosp_thq_pabbi> a fa:Hospital,
+        owl:NamedIndividual ;
+    rdfs:label "THQ Satellite Hospital Pabbi"@en ;
+    fa:isSynthetic false ;
+    fa:locatedIn <http://example.org/floodaid/resource/Town/pabbi> ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "KP Health Dept / OSM (osm:kp_health_nowshera)" ;
+    wgs84:lat 34.012100 ;
+    wgs84:long 71.786400 .
+
+<http://example.org/floodaid/resource/MedicalTeam/team_med_01> a fa:MedicalTeam,
+        owl:NamedIndividual ;
+    rdfs:label "KP Health Mobile Med-1"@en ;
+    fa:assignedTo <http://example.org/floodaid/resource/Town/nowshera_city> ;
+    fa:isSynthetic true ;
+    fa:operatesVehicle <http://example.org/floodaid/resource/Ambulance/amb_nws_01> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:source "FloodAid-KR Synthetic Operational Layer (seed=42)" .
+
+<http://example.org/floodaid/resource/MedicalTeam/team_med_02> a fa:MedicalTeam,
+        owl:NamedIndividual ;
+    rdfs:label "KP Health Mobile Med-2"@en ;
+    fa:assignedTo <http://example.org/floodaid/resource/Village/azakhel> ;
+    fa:isSynthetic true ;
+    fa:operatesVehicle <http://example.org/floodaid/resource/Ambulance/amb_pabbi_01> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:source "FloodAid-KR Synthetic Operational Layer (seed=42)" .
+
+<http://example.org/floodaid/resource/RescueTeam/team_rescue_alpha> a fa:RescueTeam,
+        owl:NamedIndividual ;
+    rdfs:label "Rescue 1122 Team Alpha"@en ;
+    fa:assignedTo <http://example.org/floodaid/resource/Town/nowshera_kalan> ;
+    fa:isSynthetic true ;
+    fa:operatesVehicle <http://example.org/floodaid/resource/Boat/boat_nws_01> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:source "FloodAid-KR Synthetic Operational Layer (seed=42)" .
+
+<http://example.org/floodaid/resource/RescueTeam/team_rescue_bravo> a fa:RescueTeam,
+        owl:NamedIndividual ;
+    rdfs:label "Rescue 1122 Team Bravo"@en ;
+    fa:assignedTo <http://example.org/floodaid/resource/Town/pabbi> ;
+    fa:isSynthetic true ;
+    fa:operatesVehicle <http://example.org/floodaid/resource/Truck/truck_pabbi_01> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:source "FloodAid-KR Synthetic Operational Layer (seed=42)" .
+
+<http://example.org/floodaid/resource/RescueTeam/team_rescue_charlie> a fa:RescueTeam,
+        owl:NamedIndividual ;
+    rdfs:label "PDMA Rescue Team Charlie"@en ;
+    fa:assignedTo <http://example.org/floodaid/resource/Town/jehangira> ;
+    fa:isSynthetic true ;
+    fa:operatesVehicle <http://example.org/floodaid/resource/Truck/truck_jeh_01> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:source "FloodAid-KR Synthetic Operational Layer (seed=42)" .
+
+<http://example.org/floodaid/resource/RescueTeam/team_rescue_delta> a fa:RescueTeam,
+        owl:NamedIndividual ;
+    rdfs:label "Rescue 1122 Logistics Delta"@en ;
+    fa:assignedTo <http://example.org/floodaid/resource/Town/akora_khattak> ;
+    fa:isSynthetic true ;
+    fa:operatesVehicle <http://example.org/floodaid/resource/Truck/truck_nws_01> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:source "FloodAid-KR Synthetic Operational Layer (seed=42)" .
+
+<http://example.org/floodaid/resource/River/bara_river> a fa:River,
+        owl:NamedIndividual ;
+    rdfs:label "Bara River"@en,
+        "دریائے باڑہ"@ur ;
+    fa:isSynthetic false ;
+    dct:source "OpenStreetMap; Wikidata" .
+
+<http://example.org/floodaid/resource/River/indus_river> a fa:River,
+        owl:NamedIndividual ;
+    rdfs:label "Indus River"@en,
+        "دریائے سندھ"@ur ;
+    fa:isSynthetic false ;
+    dct:source "OpenStreetMap; Wikidata" .
+
+<http://example.org/floodaid/resource/Road/road_akora_shaidu> a fa:Road,
+        owl:NamedIndividual ;
+    rdfs:label "Akora Khattak - Shaidu Bypass"@en ;
+    fa:connects <http://example.org/floodaid/resource/Town/akora_khattak>,
+        <http://example.org/floodaid/resource/Town/shaidu> ;
+    fa:isSynthetic false ;
+    fa:lengthKm 4.61 ;
+    fa:travelTime 5.0 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap Nowshera Road Network (GT Road Bypass)" .
+
+<http://example.org/floodaid/resource/Road/road_amangarh_manki> a fa:Road,
+        owl:NamedIndividual ;
+    rdfs:label "Amangarh - Manki Sharif Road"@en ;
+    fa:connects <http://example.org/floodaid/resource/Town/manki_sharif>,
+        <http://example.org/floodaid/resource/Village/amangarh> ;
+    fa:isSynthetic false ;
+    fa:lengthKm 10.01 ;
+    fa:travelTime 12.0 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap Nowshera Road Network (Manki Rd)" .
+
+<http://example.org/floodaid/resource/Road/road_azakhel_cherat> a fa:Road,
+        owl:NamedIndividual ;
+    rdfs:label "Azakhel - Cherat Road"@en ;
+    fa:connects <http://example.org/floodaid/resource/Town/cherat>,
+        <http://example.org/floodaid/resource/Village/azakhel> ;
+    fa:isSynthetic false ;
+    fa:lengthKm 9.87 ;
+    fa:travelTime 14.8 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap Nowshera Road Network (Cherat Link)" .
+
+<http://example.org/floodaid/resource/Road/road_azakhel_wazir> a fa:Road,
+        owl:NamedIndividual ;
+    rdfs:label "Azakhel - Wazir Garhi Link"@en ;
+    fa:connects <http://example.org/floodaid/resource/Village/azakhel>,
+        <http://example.org/floodaid/resource/Village/wazir_garhi> ;
+    fa:isSynthetic false ;
+    fa:lengthKm 10.61 ;
+    fa:travelTime 14.1 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap Nowshera Road Network (Pabbi Valley Link)" .
+
+<http://example.org/floodaid/resource/Road/road_banda_risalpur> a fa:Road,
+        owl:NamedIndividual ;
+    rdfs:label "Banda Sheikh Ismail - Risalpur Road"@en ;
+    fa:connects <http://example.org/floodaid/resource/Town/risalpur>,
+        <http://example.org/floodaid/resource/Village/banda_sheikh_ismail> ;
+    fa:isSynthetic false ;
+    fa:lengthKm 25.45 ;
+    fa:travelTime 27.8 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap Nowshera Road Network (M-1 North Link)" .
+
+<http://example.org/floodaid/resource/Road/road_cherat_manki> a fa:Road,
+        owl:NamedIndividual ;
+    rdfs:label "Cherat - Manki Sharif Road"@en ;
+    fa:connects <http://example.org/floodaid/resource/Town/cherat>,
+        <http://example.org/floodaid/resource/Town/manki_sharif> ;
+    fa:isSynthetic false ;
+    fa:lengthKm 8.56 ;
+    fa:travelTime 12.8 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap Nowshera Road Network (Manki-Cherat Rd)" .
+
+<http://example.org/floodaid/resource/Road/road_cherat_nizampur> a fa:Road,
+        owl:NamedIndividual ;
+    rdfs:label "Cherat - Nizampur Mountain Track"@en ;
+    fa:connects <http://example.org/floodaid/resource/Town/cherat>,
+        <http://example.org/floodaid/resource/Town/nizampur> ;
+    fa:isSynthetic false ;
+    fa:lengthKm 20.68 ;
+    fa:travelTime 41.4 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap Nowshera Road Network (Cherat-Nizampur Track)" .
+
+<http://example.org/floodaid/resource/Road/road_jalozai_azakhel> a fa:Road,
+        owl:NamedIndividual ;
+    rdfs:label "Jalozai - Azakhel Link Road"@en ;
+    fa:connects <http://example.org/floodaid/resource/Village/azakhel>,
+        <http://example.org/floodaid/resource/Village/jalozai> ;
+    fa:isSynthetic false ;
+    fa:lengthKm 1.20 ;
+    fa:travelTime 1.6 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap Nowshera Road Network (Azakhel-Jalozai Rd)" .
+
+<http://example.org/floodaid/resource/Road/road_jalozai_cherat> a fa:Road,
+        owl:NamedIndividual ;
+    rdfs:label "Cherat Hill Road: Jalozai - Cherat"@en ;
+    fa:connects <http://example.org/floodaid/resource/Town/cherat>,
+        <http://example.org/floodaid/resource/Village/jalozai> ;
+    fa:isSynthetic false ;
+    fa:lengthKm 9.87 ;
+    fa:travelTime 14.8 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap Nowshera Road Network (Cherat Rd)" .
+
+<http://example.org/floodaid/resource/Road/road_jehangira_nizampur> a fa:Road,
+        owl:NamedIndividual ;
+    rdfs:label "Jehangira - Nizampur River Road"@en ;
+    fa:connects <http://example.org/floodaid/resource/Town/jehangira>,
+        <http://example.org/floodaid/resource/Town/nizampur> ;
+    fa:isSynthetic false ;
+    fa:lengthKm 30.60 ;
+    fa:travelTime 40.8 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap Nowshera Road Network (Indus Bank Rd)" .
+
+<http://example.org/floodaid/resource/Road/road_kaka_akora> a fa:Road,
+        owl:NamedIndividual ;
+    rdfs:label "Ziarat Kaka Sahib - Akora Khattak Road"@en ;
+    fa:connects <http://example.org/floodaid/resource/Town/akora_khattak>,
+        <http://example.org/floodaid/resource/Village/ziarat_kaka_sahib> ;
+    fa:isSynthetic false ;
+    fa:lengthKm 15.54 ;
+    fa:travelTime 20.7 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap Nowshera Road Network (South Foothills Rd)" .
+
+<http://example.org/floodaid/resource/Road/road_kaka_nizampur> a fa:Road,
+        owl:NamedIndividual ;
+    rdfs:label "Ziarat Kaka Sahib - Nizampur Road"@en ;
+    fa:connects <http://example.org/floodaid/resource/Town/nizampur>,
+        <http://example.org/floodaid/resource/Village/ziarat_kaka_sahib> ;
+    fa:isSynthetic false ;
+    fa:lengthKm 19.30 ;
+    fa:travelTime 29.0 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap Nowshera Road Network (Nizampur Rd)" .
+
+<http://example.org/floodaid/resource/Road/road_kalan_amangarh_bypass> a fa:Road,
+        owl:NamedIndividual ;
+    rdfs:label "Nowshera Bypass: Amangarh - Nowshera City"@en ;
+    fa:connects <http://example.org/floodaid/resource/Town/nowshera_city>,
+        <http://example.org/floodaid/resource/Village/amangarh> ;
+    fa:isSynthetic false ;
+    fa:lengthKm 5.99 ;
+    fa:travelTime 6.5 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap Nowshera Road Network (Nowshera Bypass)" .
+
+<http://example.org/floodaid/resource/Road/road_kalan_manki> a fa:Road,
+        owl:NamedIndividual ;
+    rdfs:label "Nowshera Kalan - Manki Sharif Feeder"@en ;
+    fa:connects <http://example.org/floodaid/resource/Town/manki_sharif>,
+        <http://example.org/floodaid/resource/Town/nowshera_kalan> ;
+    fa:isSynthetic false ;
+    fa:lengthKm 9.42 ;
+    fa:travelTime 12.6 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap Nowshera Road Network (Manki Feeder)" .
+
+<http://example.org/floodaid/resource/Road/road_khairabad_jehangira> a fa:Road,
+        owl:NamedIndividual ;
+    rdfs:label "Khairabad - Jehangira Direct Road"@en ;
+    fa:connects <http://example.org/floodaid/resource/Town/jehangira>,
+        <http://example.org/floodaid/resource/Village/khairabad> ;
+    fa:isSynthetic false ;
+    fa:lengthKm 6.99 ;
+    fa:travelTime 7.6 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap Nowshera Road Network (N-5 Express)" .
+
+<http://example.org/floodaid/resource/Road/road_khairabad_nizampur> a fa:Road,
+        owl:NamedIndividual ;
+    rdfs:label "Khairabad - Nizampur Road"@en ;
+    fa:connects <http://example.org/floodaid/resource/Town/nizampur>,
+        <http://example.org/floodaid/resource/Village/khairabad> ;
+    fa:isSynthetic false ;
+    fa:lengthKm 29.00 ;
+    fa:travelTime 38.7 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap Nowshera Road Network (Nizampur-Khairabad Rd)" .
+
+<http://example.org/floodaid/resource/Road/road_kheshgi_pir_sabaq> a fa:Road,
+        owl:NamedIndividual ;
+    rdfs:label "Kheshgi - Pir Sabaq North Link"@en ;
+    fa:connects <http://example.org/floodaid/resource/Village/kheshgi>,
+        <http://example.org/floodaid/resource/Village/pir_sabaq> ;
+    fa:isSynthetic false ;
+    fa:lengthKm 15.66 ;
+    fa:travelTime 20.9 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap Nowshera Road Network (North Floodplain Rd)" .
+
+<http://example.org/floodaid/resource/Road/road_m1_banda_kheshgi> a fa:Road,
+        owl:NamedIndividual ;
+    rdfs:label "North Bank Road: Banda Sheikh Ismail - Kheshgi"@en ;
+    fa:connects <http://example.org/floodaid/resource/Village/banda_sheikh_ismail>,
+        <http://example.org/floodaid/resource/Village/kheshgi> ;
+    fa:isSynthetic false ;
+    fa:lengthKm 16.61 ;
+    fa:travelTime 18.1 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap Nowshera Road Network (Charsadda-Risalpur Rd)" .
+
+<http://example.org/floodaid/resource/Road/road_m1_kheshgi_risalpur> a fa:Road,
+        owl:NamedIndividual ;
+    rdfs:label "Risalpur Link Road: Kheshgi - Risalpur"@en ;
+    fa:connects <http://example.org/floodaid/resource/Town/risalpur>,
+        <http://example.org/floodaid/resource/Village/kheshgi> ;
+    fa:isSynthetic false ;
+    fa:lengthKm 9.80 ;
+    fa:travelTime 10.7 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap Nowshera Road Network (Risalpur Rd)" .
+
+<http://example.org/floodaid/resource/Road/road_m1_misri_mughalki> a fa:Road,
+        owl:NamedIndividual ;
+    rdfs:label "North Bank Road: Misri Banda - Mughalki"@en ;
+    fa:connects <http://example.org/floodaid/resource/Village/misri_banda>,
+        <http://example.org/floodaid/resource/Village/mughalki> ;
+    fa:isSynthetic false ;
+    fa:lengthKm 4.83 ;
+    fa:travelTime 5.8 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap Nowshera Road Network (North Bank Rd)" .
+
+<http://example.org/floodaid/resource/Road/road_m1_risalpur_misri> a fa:Road,
+        owl:NamedIndividual ;
+    rdfs:label "M-1 Service Road: Risalpur - Misri Banda"@en ;
+    fa:connects <http://example.org/floodaid/resource/Town/risalpur>,
+        <http://example.org/floodaid/resource/Village/misri_banda> ;
+    fa:isSynthetic false ;
+    fa:lengthKm 17.04 ;
+    fa:travelTime 15.7 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap Nowshera Road Network (M-1 Corridor)" .
+
+<http://example.org/floodaid/resource/Road/road_m1_risalpur_pir_sabaq> a fa:Road,
+        owl:NamedIndividual ;
+    rdfs:label "North Bank Road: Risalpur - Pir Sabaq"@en ;
+    fa:connects <http://example.org/floodaid/resource/Town/risalpur>,
+        <http://example.org/floodaid/resource/Village/pir_sabaq> ;
+    fa:isSynthetic false ;
+    fa:lengthKm 8.01 ;
+    fa:travelTime 9.6 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap Nowshera Road Network (Risalpur-Pir Sabaq Rd)" .
+
+<http://example.org/floodaid/resource/Road/road_manki_kaka> a fa:Road,
+        owl:NamedIndividual ;
+    rdfs:label "Manki Sharif - Ziarat Kaka Sahib Road"@en ;
+    fa:connects <http://example.org/floodaid/resource/Town/manki_sharif>,
+        <http://example.org/floodaid/resource/Village/ziarat_kaka_sahib> ;
+    fa:isSynthetic false ;
+    fa:lengthKm 7.34 ;
+    fa:travelTime 9.8 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap Nowshera Road Network (Kaka Sahib Link)" .
+
+<http://example.org/floodaid/resource/Road/road_n5_akora_khairabad> a fa:Road,
+        owl:NamedIndividual ;
+    rdfs:label "GT Road (N-5): Akora Khattak - Khairabad"@en ;
+    fa:connects <http://example.org/floodaid/resource/Town/akora_khattak>,
+        <http://example.org/floodaid/resource/Village/khairabad> ;
+    fa:isSynthetic false ;
+    fa:lengthKm 2.69 ;
+    fa:travelTime 2.9 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap Nowshera Road Network (N-5 GT Road)" .
+
+<http://example.org/floodaid/resource/Road/road_n5_amangarh_nowshera_kalan> a fa:Road,
+        owl:NamedIndividual ;
+    rdfs:label "GT Road (N-5): Amangarh - Nowshera Kalan"@en ;
+    fa:connects <http://example.org/floodaid/resource/Town/nowshera_kalan>,
+        <http://example.org/floodaid/resource/Village/amangarh> ;
+    fa:isSynthetic false ;
+    fa:lengthKm 5.20 ;
+    fa:travelTime 5.7 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap Nowshera Road Network (N-5 GT Road)" .
+
+<http://example.org/floodaid/resource/Road/road_n5_azakhel_amangarh> a fa:Road,
+        owl:NamedIndividual ;
+    rdfs:label "GT Road (N-5): Azakhel - Amangarh"@en ;
+    fa:connects <http://example.org/floodaid/resource/Village/amangarh>,
+        <http://example.org/floodaid/resource/Village/azakhel> ;
+    fa:isSynthetic false ;
+    fa:lengthKm 11.06 ;
+    fa:travelTime 11.1 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap Nowshera Road Network (N-5 GT Road)" .
+
+<http://example.org/floodaid/resource/Road/road_n5_kalan_nowshera> a fa:Road,
+        owl:NamedIndividual ;
+    rdfs:label "GT Road (N-5): Nowshera Kalan - Nowshera"@en ;
+    fa:connects <http://example.org/floodaid/resource/Town/nowshera_city>,
+        <http://example.org/floodaid/resource/Town/nowshera_kalan> ;
+    fa:isSynthetic false ;
+    fa:lengthKm 1.20 ;
+    fa:travelTime 1.6 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap Nowshera Road Network (N-5 GT Road)" .
+
+<http://example.org/floodaid/resource/Road/road_n5_khairabad_shaidu> a fa:Road,
+        owl:NamedIndividual ;
+    rdfs:label "GT Road (N-5): Khairabad - Shaidu"@en ;
+    fa:connects <http://example.org/floodaid/resource/Town/shaidu>,
+        <http://example.org/floodaid/resource/Village/khairabad> ;
+    fa:isSynthetic false ;
+    fa:lengthKm 4.97 ;
+    fa:travelTime 5.4 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap Nowshera Road Network (N-5 GT Road)" .
+
+<http://example.org/floodaid/resource/Road/road_n5_nowshera_akora> a fa:Road,
+        owl:NamedIndividual ;
+    rdfs:label "GT Road (N-5): Nowshera - Akora Khattak"@en ;
+    fa:connects <http://example.org/floodaid/resource/Town/akora_khattak>,
+        <http://example.org/floodaid/resource/Town/nowshera_city> ;
+    fa:isSynthetic false ;
+    fa:lengthKm 18.87 ;
+    fa:travelTime 18.9 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap Nowshera Road Network (N-5 GT Road)" .
+
+<http://example.org/floodaid/resource/Road/road_n5_pabbi_azakhel> a fa:Road,
+        owl:NamedIndividual ;
+    rdfs:label "GT Road (N-5): Pabbi - Azakhel"@en ;
+    fa:connects <http://example.org/floodaid/resource/Town/pabbi>,
+        <http://example.org/floodaid/resource/Village/azakhel> ;
+    fa:isSynthetic false ;
+    fa:lengthKm 10.79 ;
+    fa:travelTime 10.8 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap Nowshera Road Network (N-5 GT Road)" .
+
+<http://example.org/floodaid/resource/Road/road_n5_shaidu_jehangira> a fa:Road,
+        owl:NamedIndividual ;
+    rdfs:label "GT Road (N-5): Shaidu - Jehangira"@en ;
+    fa:connects <http://example.org/floodaid/resource/Town/jehangira>,
+        <http://example.org/floodaid/resource/Town/shaidu> ;
+    fa:isSynthetic false ;
+    fa:lengthKm 3.13 ;
+    fa:travelTime 3.4 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap Nowshera Road Network (N-5 GT Road)" .
+
+<http://example.org/floodaid/resource/Road/road_n5_taru_pabbi> a fa:Road,
+        owl:NamedIndividual ;
+    rdfs:label "GT Road (N-5): Taru Jabba - Pabbi"@en ;
+    fa:connects <http://example.org/floodaid/resource/Town/pabbi>,
+        <http://example.org/floodaid/resource/Village/taru_jabba> ;
+    fa:isSynthetic false ;
+    fa:lengthKm 6.01 ;
+    fa:travelTime 6.0 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap Nowshera Road Network (N-5 GT Road)" .
+
+<http://example.org/floodaid/resource/Road/road_nowshera_kaka> a fa:Road,
+        owl:NamedIndividual ;
+    rdfs:label "Kaka Sahib Road: Nowshera - Ziarat Kaka Sahib"@en ;
+    fa:connects <http://example.org/floodaid/resource/Town/nowshera_city>,
+        <http://example.org/floodaid/resource/Village/ziarat_kaka_sahib> ;
+    fa:isSynthetic false ;
+    fa:lengthKm 13.48 ;
+    fa:travelTime 18.0 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap Nowshera Road Network (Kaka Sahib Rd)" .
+
+<http://example.org/floodaid/resource/Road/road_nowshera_khairabad> a fa:Road,
+        owl:NamedIndividual ;
+    rdfs:label "Nowshera - Khairabad Southern Bypass"@en ;
+    fa:connects <http://example.org/floodaid/resource/Town/nowshera_city>,
+        <http://example.org/floodaid/resource/Village/khairabad> ;
+    fa:isSynthetic false ;
+    fa:lengthKm 18.51 ;
+    fa:travelTime 20.2 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap Nowshera Road Network (Southern Bypass)" .
+
+<http://example.org/floodaid/resource/Road/road_nowshera_manki> a fa:Road,
+        owl:NamedIndividual ;
+    rdfs:label "Nowshera - Manki Sharif Road"@en ;
+    fa:connects <http://example.org/floodaid/resource/Town/manki_sharif>,
+        <http://example.org/floodaid/resource/Town/nowshera_city> ;
+    fa:isSynthetic false ;
+    fa:lengthKm 10.06 ;
+    fa:travelTime 12.1 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap Nowshera Road Network (Manki Rd)" .
+
+<http://example.org/floodaid/resource/Road/road_pabbi_jalozai> a fa:Road,
+        owl:NamedIndividual ;
+    rdfs:label "Pabbi - Jalozai Direct Road"@en ;
+    fa:connects <http://example.org/floodaid/resource/Town/pabbi>,
+        <http://example.org/floodaid/resource/Village/jalozai> ;
+    fa:isSynthetic false ;
+    fa:lengthKm 10.79 ;
+    fa:travelTime 12.9 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap Nowshera Road Network (Cherat Rd)" .
+
+<http://example.org/floodaid/resource/Road/road_pabbi_wazir> a fa:Road,
+        owl:NamedIndividual ;
+    rdfs:label "Pabbi South Road: Pabbi - Wazir Garhi"@en ;
+    fa:connects <http://example.org/floodaid/resource/Town/pabbi>,
+        <http://example.org/floodaid/resource/Village/wazir_garhi> ;
+    fa:isSynthetic false ;
+    fa:lengthKm 4.52 ;
+    fa:travelTime 6.0 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap Nowshera Road Network (Cherat Rd)" .
+
+<http://example.org/floodaid/resource/Road/road_pir_sabaq_akora> a fa:Road,
+        owl:NamedIndividual ;
+    rdfs:label "Pir Sabaq - Akora Khattak Link"@en ;
+    fa:connects <http://example.org/floodaid/resource/Town/akora_khattak>,
+        <http://example.org/floodaid/resource/Village/pir_sabaq> ;
+    fa:isSynthetic false ;
+    fa:lengthKm 12.84 ;
+    fa:travelTime 19.3 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap Nowshera Road Network (Kabul River East Link)" .
+
+<http://example.org/floodaid/resource/Road/road_taru_banda> a fa:Road,
+        owl:NamedIndividual ;
+    rdfs:label "Taru Jabba - Banda Sheikh Ismail Feeder"@en ;
+    fa:connects <http://example.org/floodaid/resource/Village/banda_sheikh_ismail>,
+        <http://example.org/floodaid/resource/Village/taru_jabba> ;
+    fa:isSynthetic false ;
+    fa:lengthKm 8.79 ;
+    fa:travelTime 11.7 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap Nowshera Road Network (Pabbi North Feeder)" .
+
+<http://example.org/floodaid/resource/Road/road_taru_jalozai> a fa:Road,
+        owl:NamedIndividual ;
+    rdfs:label "Taru Jabba - Jalozai Western Feeder"@en ;
+    fa:connects <http://example.org/floodaid/resource/Village/jalozai>,
+        <http://example.org/floodaid/resource/Village/taru_jabba> ;
+    fa:isSynthetic false ;
+    fa:lengthKm 15.91 ;
+    fa:travelTime 21.2 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap Nowshera Road Network (Western Feeder)" .
+
+<http://example.org/floodaid/resource/Road/road_wazir_jalozai> a fa:Road,
+        owl:NamedIndividual ;
+    rdfs:label "Jalozai Road: Wazir Garhi - Jalozai"@en ;
+    fa:connects <http://example.org/floodaid/resource/Village/jalozai>,
+        <http://example.org/floodaid/resource/Village/wazir_garhi> ;
+    fa:isSynthetic false ;
+    fa:lengthKm 10.61 ;
+    fa:travelTime 12.7 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap Nowshera Road Network (Cherat Rd)" .
+
+<http://example.org/floodaid/resource/SupplyItem/sup_food_jehangira> a fa:SupplyItem,
+        owl:NamedIndividual ;
+    rdfs:label "Emergency Food Packs (Jehangira)"@en ;
+    fa:isSynthetic true ;
+    fa:stockQuantity 1500 ;
+    fa:storedAt <http://example.org/floodaid/resource/Depot/depot_jehangira_east> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:source "FloodAid-KR Synthetic Operational Layer (seed=42)" .
+
+<http://example.org/floodaid/resource/SupplyItem/sup_food_nowshera> a fa:SupplyItem,
+        owl:NamedIndividual ;
+    rdfs:label "Emergency Food Packs (Nowshera HQ)"@en ;
+    fa:isSynthetic true ;
+    fa:stockQuantity 2400 ;
+    fa:storedAt <http://example.org/floodaid/resource/Depot/depot_nowshera_hq> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:source "FloodAid-KR Synthetic Operational Layer (seed=42)" .
+
+<http://example.org/floodaid/resource/SupplyItem/sup_food_pabbi> a fa:SupplyItem,
+        owl:NamedIndividual ;
+    rdfs:label "Emergency Food Packs (Pabbi)"@en ;
+    fa:isSynthetic true ;
+    fa:stockQuantity 1200 ;
+    fa:storedAt <http://example.org/floodaid/resource/Depot/depot_pabbi_station> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:source "FloodAid-KR Synthetic Operational Layer (seed=42)" .
+
+<http://example.org/floodaid/resource/SupplyItem/sup_med_jehangira> a fa:SupplyItem,
+        owl:NamedIndividual ;
+    rdfs:label "Emergency Medical Kits (Jehangira)"@en ;
+    fa:isSynthetic true ;
+    fa:stockQuantity 350 ;
+    fa:storedAt <http://example.org/floodaid/resource/Depot/depot_jehangira_east> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:source "FloodAid-KR Synthetic Operational Layer (seed=42)" .
+
+<http://example.org/floodaid/resource/SupplyItem/sup_med_nowshera> a fa:SupplyItem,
+        owl:NamedIndividual ;
+    rdfs:label "Emergency Medical Kits (Nowshera HQ)"@en ;
+    fa:isSynthetic true ;
+    fa:stockQuantity 600 ;
+    fa:storedAt <http://example.org/floodaid/resource/Depot/depot_nowshera_hq> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:source "FloodAid-KR Synthetic Operational Layer (seed=42)" .
+
+<http://example.org/floodaid/resource/SupplyItem/sup_med_pabbi> a fa:SupplyItem,
+        owl:NamedIndividual ;
+    rdfs:label "Emergency Medical Kits (Pabbi)"@en ;
+    fa:isSynthetic true ;
+    fa:stockQuantity 300 ;
+    fa:storedAt <http://example.org/floodaid/resource/Depot/depot_pabbi_station> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:source "FloodAid-KR Synthetic Operational Layer (seed=42)" .
+
+<http://example.org/floodaid/resource/SupplyItem/sup_tents_jehangira> a fa:SupplyItem,
+        owl:NamedIndividual ;
+    rdfs:label "Family Tents (Jehangira)"@en ;
+    fa:isSynthetic true ;
+    fa:stockQuantity 280 ;
+    fa:storedAt <http://example.org/floodaid/resource/Depot/depot_jehangira_east> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:source "FloodAid-KR Synthetic Operational Layer (seed=42)" .
+
+<http://example.org/floodaid/resource/SupplyItem/sup_tents_nowshera> a fa:SupplyItem,
+        owl:NamedIndividual ;
+    rdfs:label "Family Tents (Nowshera HQ)"@en ;
+    fa:isSynthetic true ;
+    fa:stockQuantity 450 ;
+    fa:storedAt <http://example.org/floodaid/resource/Depot/depot_nowshera_hq> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:source "FloodAid-KR Synthetic Operational Layer (seed=42)" .
+
+<http://example.org/floodaid/resource/SupplyItem/sup_tents_pabbi> a fa:SupplyItem,
+        owl:NamedIndividual ;
+    rdfs:label "Family Tents (Pabbi)"@en ;
+    fa:isSynthetic true ;
+    fa:stockQuantity 220 ;
+    fa:storedAt <http://example.org/floodaid/resource/Depot/depot_pabbi_station> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:source "FloodAid-KR Synthetic Operational Layer (seed=42)" .
+
+<http://example.org/floodaid/resource/Truck/truck_nws_02> a fa:Truck,
+        owl:NamedIndividual ;
+    rdfs:label "Rescue Truck NWS-02"@en ;
+    fa:basedAt <http://example.org/floodaid/resource/Depot/depot_nowshera_hq> ;
+    fa:capacity 5000 ;
+    fa:fuelRange 380.0 ;
+    fa:isSynthetic true ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:source "FloodAid-KR Synthetic Operational Layer (seed=42)" .
+
+<http://example.org/floodaid/resource/Ambulance/amb_nws_01> a fa:Ambulance,
+        owl:NamedIndividual ;
+    rdfs:label "Rescue 1122 Ambulance A1"@en ;
+    fa:basedAt <http://example.org/floodaid/resource/Depot/depot_nowshera_hq> ;
+    fa:capacity 4 ;
+    fa:fuelRange 300.0 ;
+    fa:isSynthetic true ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:source "FloodAid-KR Synthetic Operational Layer (seed=42)" .
+
+<http://example.org/floodaid/resource/Ambulance/amb_pabbi_01> a fa:Ambulance,
+        owl:NamedIndividual ;
+    rdfs:label "Rescue 1122 Ambulance A2"@en ;
+    fa:basedAt <http://example.org/floodaid/resource/Depot/depot_pabbi_station> ;
+    fa:capacity 4 ;
+    fa:fuelRange 280.0 ;
+    fa:isSynthetic true ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:source "FloodAid-KR Synthetic Operational Layer (seed=42)" .
+
+<http://example.org/floodaid/resource/Boat/boat_nws_01> a fa:Boat,
+        owl:NamedIndividual ;
+    rdfs:label "Rescue Boat NWS-B1"@en ;
+    fa:basedAt <http://example.org/floodaid/resource/Depot/depot_nowshera_hq> ;
+    fa:capacity 12 ;
+    fa:fuelRange 60.0 ;
+    fa:isSynthetic true ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:source "FloodAid-KR Synthetic Operational Layer (seed=42)" .
+
+<http://example.org/floodaid/resource/Province/khyber_pakhtunkhwa> a fa:Province,
+        owl:NamedIndividual ;
+    rdfs:label "Khyber Pakhtunkhwa"@en,
+        "خیبر پختونخوا"@ur ;
+    fa:isSynthetic false ;
+    fa:population 40856097 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "PBS 2023 Census; OpenStreetMap (relation/1995020)" ;
+    wgs84:lat 34.015100 ;
+    wgs84:long 71.524900 .
+
+<http://example.org/floodaid/resource/Shelter/shelter_ghs_pir_sabaq> a fa:Shelter,
+        owl:NamedIndividual ;
+    rdfs:label "Govt High School Pir Sabaq Shelter"@en ;
+    fa:capacity 280 ;
+    fa:isSynthetic false ;
+    fa:locatedIn <http://example.org/floodaid/resource/Village/pir_sabaq> ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "PDMA KP / OSM (osm:nowshera_school)" ;
+    wgs84:lat 34.026500 ;
+    wgs84:long 72.041000 .
+
+<http://example.org/floodaid/resource/Shelter/shelter_ghs_risalpur> a fa:Shelter,
+        owl:NamedIndividual ;
+    rdfs:label "Govt High School Risalpur Shelter"@en ;
+    fa:capacity 400 ;
+    fa:isSynthetic false ;
+    fa:locatedIn <http://example.org/floodaid/resource/Town/risalpur> ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "PDMA KP / OSM (osm:nowshera_school)" ;
+    wgs84:lat 34.065200 ;
+    wgs84:long 71.988000 .
+
+<http://example.org/floodaid/resource/Truck/truck_jeh_01> a fa:Truck,
+        owl:NamedIndividual ;
+    rdfs:label "PDMA Truck JEH-01"@en ;
+    fa:basedAt <http://example.org/floodaid/resource/Depot/depot_jehangira_east> ;
+    fa:capacity 4500 ;
+    fa:fuelRange 400.0 ;
+    fa:isSynthetic true ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:source "FloodAid-KR Synthetic Operational Layer (seed=42)" .
+
+<http://example.org/floodaid/resource/Truck/truck_nws_01> a fa:Truck,
+        owl:NamedIndividual ;
+    rdfs:label "Rescue Truck NWS-01"@en ;
+    fa:basedAt <http://example.org/floodaid/resource/Depot/depot_nowshera_hq> ;
+    fa:capacity 5000 ;
+    fa:fuelRange 420.0 ;
+    fa:isSynthetic true ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:source "FloodAid-KR Synthetic Operational Layer (seed=42)" .
+
+<http://example.org/floodaid/resource/Truck/truck_pabbi_01> a fa:Truck,
+        owl:NamedIndividual ;
+    rdfs:label "Relief Truck PAB-01"@en ;
+    fa:basedAt <http://example.org/floodaid/resource/Depot/depot_pabbi_station> ;
+    fa:capacity 4000 ;
+    fa:fuelRange 350.0 ;
+    fa:isSynthetic true ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:source "FloodAid-KR Synthetic Operational Layer (seed=42)" .
+
+<http://example.org/floodaid/resource/VulnerableGroup/vg_akora_khattak> a fa:VulnerableGroup,
+        owl:NamedIndividual ;
+    rdfs:label "Riverine Vulnerable Group (Akora Khattak)"@en ;
+    fa:isSynthetic true ;
+    fa:vulnerableCount 3400 ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:source "FloodAid-KR Synthetic Operational Layer (seed=42)" .
+
+<http://example.org/floodaid/resource/VulnerableGroup/vg_amangarh> a fa:VulnerableGroup,
+        owl:NamedIndividual ;
+    rdfs:label "Industrial Settlement Families (Amangarh)"@en ;
+    fa:isSynthetic true ;
+    fa:vulnerableCount 3100 ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:source "FloodAid-KR Synthetic Operational Layer (seed=42)" .
+
+<http://example.org/floodaid/resource/VulnerableGroup/vg_azakhel> a fa:VulnerableGroup,
+        owl:NamedIndividual ;
+    rdfs:label "Vulnerable Households (Azakhel)"@en ;
+    fa:isSynthetic true ;
+    fa:vulnerableCount 2400 ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:source "FloodAid-KR Synthetic Operational Layer (seed=42)" .
+
+<http://example.org/floodaid/resource/VulnerableGroup/vg_banda_sheikh> a fa:VulnerableGroup,
+        owl:NamedIndividual ;
+    rdfs:label "Rural Elderly & Children (Banda Sheikh Ismail)"@en ;
+    fa:isSynthetic true ;
+    fa:vulnerableCount 1850 ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:source "FloodAid-KR Synthetic Operational Layer (seed=42)" .
+
+<http://example.org/floodaid/resource/VulnerableGroup/vg_kheshgi> a fa:VulnerableGroup,
+        owl:NamedIndividual ;
+    rdfs:label "Kabul Floodplain Families (Kheshgi)"@en ;
+    fa:isSynthetic true ;
+    fa:vulnerableCount 2600 ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:source "FloodAid-KR Synthetic Operational Layer (seed=42)" .
+
+<http://example.org/floodaid/resource/VulnerableGroup/vg_misri_banda> a fa:VulnerableGroup,
+        owl:NamedIndividual ;
+    rdfs:label "North Bank Vulnerable Group (Misri Banda)"@en ;
+    fa:isSynthetic true ;
+    fa:vulnerableCount 1950 ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:source "FloodAid-KR Synthetic Operational Layer (seed=42)" .
+
+<http://example.org/floodaid/resource/VulnerableGroup/vg_mughalki> a fa:VulnerableGroup,
+        owl:NamedIndividual ;
+    rdfs:label "Kabul-Indus Confluence Group (Mughalki)"@en ;
+    fa:isSynthetic true ;
+    fa:vulnerableCount 1600 ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:source "FloodAid-KR Synthetic Operational Layer (seed=42)" .
+
+<http://example.org/floodaid/resource/VulnerableGroup/vg_nowshera_kalan> a fa:VulnerableGroup,
+        owl:NamedIndividual ;
+    rdfs:label "Riverbank Vulnerable Households (Nowshera Kalan)"@en ;
+    fa:isSynthetic true ;
+    fa:vulnerableCount 4800 ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:source "FloodAid-KR Synthetic Operational Layer (seed=42)" .
+
+<http://example.org/floodaid/resource/VulnerableGroup/vg_pabbi> a fa:VulnerableGroup,
+        owl:NamedIndividual ;
+    rdfs:label "Low-Lying Families (Pabbi)"@en ;
+    fa:isSynthetic true ;
+    fa:vulnerableCount 4100 ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:source "FloodAid-KR Synthetic Operational Layer (seed=42)" .
+
+<http://example.org/floodaid/resource/VulnerableGroup/vg_pir_sabaq> a fa:VulnerableGroup,
+        owl:NamedIndividual ;
+    rdfs:label "Elderly & Children (Pir Sabaq)"@en ;
+    fa:isSynthetic true ;
+    fa:vulnerableCount 2900 ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:source "FloodAid-KR Synthetic Operational Layer (seed=42)" .
+
+<http://example.org/floodaid/resource/River/kabul_river> a fa:River,
+        owl:NamedIndividual ;
+    rdfs:label "Kabul River"@en,
+        "دریائے کابل"@ur ;
+    fa:isSynthetic false ;
+    dct:source "OpenStreetMap; Wikidata" .
+
+<http://example.org/floodaid/resource/Shelter/shelter_ghs_jehangira> a fa:Shelter,
+        owl:NamedIndividual ;
+    rdfs:label "Govt High School Jehangira Shelter"@en ;
+    fa:capacity 450 ;
+    fa:isSynthetic false ;
+    fa:locatedIn <http://example.org/floodaid/resource/Town/jehangira> ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "PDMA KP / OSM (osm:nowshera_school)" ;
+    wgs84:lat 33.960100 ;
+    wgs84:long 72.199500 .
+
+<http://example.org/floodaid/resource/District/nowshera> a fa:District,
+        owl:NamedIndividual ;
+    rdfs:label "Nowshera District"@en,
+        "ضلع نوشہرہ"@ur ;
+    fa:isSynthetic false ;
+    fa:partOf <http://example.org/floodaid/resource/Province/khyber_pakhtunkhwa> ;
+    fa:population 1740705 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "PBS 2023 Census; OpenStreetMap (node/90536341)" ;
+    wgs84:lat 34.015600 ;
+    wgs84:long 71.981300 .
+
+<http://example.org/floodaid/resource/Shelter/shelter_gdgc_jalozai> a fa:Shelter,
+        owl:NamedIndividual ;
+    rdfs:label "Govt Degree Girls College Jalozai Shelter"@en ;
+    fa:capacity 650 ;
+    fa:isSynthetic false ;
+    fa:locatedIn <http://example.org/floodaid/resource/Village/jalozai> ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap (way/1138062232)" ;
+    wgs84:lat 33.928148 ;
+    wgs84:long 71.810250 .
+
+<http://example.org/floodaid/resource/Village/mughalki> a fa:Village,
+        owl:NamedIndividual ;
+    rdfs:label "Mughalki"@en,
+        "مغلکی"@ur ;
+    fa:hasVulnerableGroup <http://example.org/floodaid/resource/VulnerableGroup/vg_mughalki> ;
+    fa:isSynthetic false ;
+    fa:nearestShelter <http://example.org/floodaid/resource/Shelter/shelter_khairabad_camp> ;
+    fa:partOf <http://example.org/floodaid/resource/UnionCouncil/uc_jehangira> ;
+    fa:population 16500 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap; PBS 2023 Census (node/868379807)" ;
+    wgs84:lat 34.015342 ;
+    wgs84:long 72.166363 .
+
+<http://example.org/floodaid/resource/Shelter/shelter_ghs_pabbi> a fa:Shelter,
+        owl:NamedIndividual ;
+    rdfs:label "Govt High School Pabbi Shelter"@en ;
+    fa:capacity 350 ;
+    fa:isSynthetic false ;
+    fa:locatedIn <http://example.org/floodaid/resource/Town/pabbi> ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "PDMA KP / OSM (osm:nowshera_school)" ;
+    wgs84:lat 34.014500 ;
+    wgs84:long 71.783200 .
+
+<http://example.org/floodaid/resource/Town/cherat> a fa:Town,
+        owl:NamedIndividual ;
+    rdfs:label "Cherat"@en,
+        "چراٹ"@ur ;
+    fa:isSynthetic false ;
+    fa:nearestShelter <http://example.org/floodaid/resource/Shelter/shelter_gdgc_jalozai> ;
+    fa:partOf <http://example.org/floodaid/resource/UnionCouncil/uc_nowshera> ;
+    fa:population 14200 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap; PBS 2023 Census (way/72106877)" ;
+    wgs84:lat 33.905598 ;
+    wgs84:long 71.910690 .
+
+<http://example.org/floodaid/resource/Town/shaidu> a fa:Town,
+        owl:NamedIndividual ;
+    rdfs:label "Shaidu"@en,
+        "شیدو"@ur ;
+    fa:isSynthetic false ;
+    fa:nearestShelter <http://example.org/floodaid/resource/Shelter/shelter_ghs_jehangira> ;
+    fa:partOf <http://example.org/floodaid/resource/UnionCouncil/uc_jehangira> ;
+    fa:population 31200 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap; PBS 2023 Census (node/868379829)" ;
+    wgs84:lat 33.978138 ;
+    wgs84:long 72.182953 .
+
+<http://example.org/floodaid/resource/Village/banda_sheikh_ismail> a fa:Village,
+        owl:NamedIndividual ;
+    rdfs:label "Banda Sheikh Ismail"@en,
+        "بانڈہ شیخ إسماعيل"@ur ;
+    fa:hasVulnerableGroup <http://example.org/floodaid/resource/VulnerableGroup/vg_banda_sheikh> ;
+    fa:isSynthetic false ;
+    fa:nearestShelter <http://example.org/floodaid/resource/Shelter/shelter_ghs_pabbi> ;
+    fa:partOf <http://example.org/floodaid/resource/UnionCouncil/uc_pabbi> ;
+    fa:population 22700 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap; PBS 2023 Census (node/8547975248)" ;
+    wgs84:lat 34.076454 ;
+    wgs84:long 71.759243 .
+
+<http://example.org/floodaid/resource/Village/misri_banda> a fa:Village,
+        owl:NamedIndividual ;
+    rdfs:label "Misri Banda"@en,
+        "مصری بانڈہ"@ur ;
+    fa:hasVulnerableGroup <http://example.org/floodaid/resource/VulnerableGroup/vg_misri_banda> ;
+    fa:isSynthetic false ;
+    fa:nearestShelter <http://example.org/floodaid/resource/Shelter/shelter_khairabad_camp> ;
+    fa:partOf <http://example.org/floodaid/resource/UnionCouncil/uc_jehangira> ;
+    fa:population 21600 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap; PBS 2023 Census (node/8574278151)" ;
+    wgs84:lat 34.012867 ;
+    wgs84:long 72.123540 .
+
+<http://example.org/floodaid/resource/Village/taru_jabba> a fa:Village,
+        owl:NamedIndividual ;
+    rdfs:label "Taru Jabba"@en,
+        "تارو جبہ"@ur ;
+    fa:isSynthetic false ;
+    fa:nearestShelter <http://example.org/floodaid/resource/Shelter/shelter_ghs_pabbi> ;
+    fa:partOf <http://example.org/floodaid/resource/UnionCouncil/uc_pabbi> ;
+    fa:population 42100 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap; PBS 2023 Census (node/13301788539)" ;
+    wgs84:lat 34.017187 ;
+    wgs84:long 71.727712 .
+
+<http://example.org/floodaid/resource/Village/wazir_garhi> a fa:Village,
+        owl:NamedIndividual ;
+    rdfs:label "Wazir Garhi"@en,
+        "وزیرگڑھی"@ur ;
+    fa:isSynthetic false ;
+    fa:nearestShelter <http://example.org/floodaid/resource/Shelter/shelter_ghs_pabbi> ;
+    fa:partOf <http://example.org/floodaid/resource/UnionCouncil/uc_pabbi> ;
+    fa:population 19800 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap; PBS 2023 Census (node/8909408241)" ;
+    wgs84:lat 33.984454 ;
+    wgs84:long 71.760994 .
+
+<http://example.org/floodaid/resource/Village/ziarat_kaka_sahib> a fa:Village,
+        owl:NamedIndividual ;
+    rdfs:label "Ziarat Kaka Sahib"@en,
+        "زیارت کاکا صاحب"@ur ;
+    fa:isSynthetic false ;
+    fa:nearestShelter <http://example.org/floodaid/resource/Shelter/shelter_gghs_nowshera_kalan> ;
+    fa:partOf <http://example.org/floodaid/resource/UnionCouncil/uc_nowshera> ;
+    fa:population 24300 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap; PBS 2023 Census (node/866466041)" ;
+    wgs84:lat 33.927031 ;
+    wgs84:long 72.035740 .
+
+<http://example.org/floodaid/resource/Depot/depot_jehangira_east> a fa:Depot,
+        owl:NamedIndividual ;
+    rdfs:label "PDMA Jehangira East Relief Depot"@en ;
+    fa:isSynthetic false ;
+    fa:locatedIn <http://example.org/floodaid/resource/Town/jehangira> ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap; PDMA KP (node/2653607928)" ;
+    wgs84:lat 33.958326 ;
+    wgs84:long 72.197153 .
+
+<http://example.org/floodaid/resource/Shelter/shelter_khairabad_camp> a fa:Shelter,
+        owl:NamedIndividual ;
+    rdfs:label "Khairabad Emergency Relief Camp"@en ;
+    fa:capacity 800 ;
+    fa:isSynthetic false ;
+    fa:locatedIn <http://example.org/floodaid/resource/Village/khairabad> ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap (way/881964527)" ;
+    wgs84:lat 33.976079 ;
+    wgs84:long 72.138815 .
+
+<http://example.org/floodaid/resource/Town/nizampur> a fa:Town,
+        owl:NamedIndividual ;
+    rdfs:label "Nizampur"@en,
+        "نظام پور"@ur ;
+    fa:isSynthetic false ;
+    fa:nearestShelter <http://example.org/floodaid/resource/Shelter/shelter_khairabad_camp> ;
+    fa:partOf <http://example.org/floodaid/resource/UnionCouncil/uc_jehangira> ;
+    fa:population 33800 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap; PBS 2023 Census (way/253023782)" ;
+    wgs84:lat 33.785129 ;
+    wgs84:long 72.023121 .
+
+<http://example.org/floodaid/resource/Village/amangarh> a fa:Village,
+        owl:NamedIndividual ;
+    rdfs:label "Amangarh"@en,
+        "امان گڑھ"@ur ;
+    fa:hasVulnerableGroup <http://example.org/floodaid/resource/VulnerableGroup/vg_amangarh> ;
+    fa:isSynthetic false ;
+    fa:nearestShelter <http://example.org/floodaid/resource/Shelter/shelter_gghs_nowshera_kalan> ;
+    fa:partOf <http://example.org/floodaid/resource/UnionCouncil/uc_nowshera> ;
+    fa:population 38200 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap; PBS 2023 Census (node/8573263259)" ;
+    wgs84:lat 34.005989 ;
+    wgs84:long 71.929268 .
+
+<http://example.org/floodaid/resource/Village/kheshgi> a fa:Village,
+        owl:NamedIndividual ;
+    rdfs:label "Kheshgi"@en,
+        "خشگی پایاں"@ur ;
+    fa:hasVulnerableGroup <http://example.org/floodaid/resource/VulnerableGroup/vg_kheshgi> ;
+    fa:isSynthetic false ;
+    fa:nearestShelter <http://example.org/floodaid/resource/Shelter/shelter_gghs_nowshera_kalan> ;
+    fa:partOf <http://example.org/floodaid/resource/UnionCouncil/uc_nowshera> ;
+    fa:population 31500 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap; PBS 2023 Census (node/864682613)" ;
+    wgs84:lat 34.043778 ;
+    wgs84:long 71.901693 .
+
+<http://example.org/floodaid/resource/Depot/depot_pabbi_station> a fa:Depot,
+        owl:NamedIndividual ;
+    rdfs:label "Rescue 1122 Pabbi Relief Depot"@en ;
+    fa:isSynthetic false ;
+    fa:locatedIn <http://example.org/floodaid/resource/Town/pabbi> ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap; Rescue 1122 KP (node/307527622)" ;
+    wgs84:lat 34.013374 ;
+    wgs84:long 71.780929 .
+
+<http://example.org/floodaid/resource/Shelter/shelter_gghs_nowshera_kalan> a fa:Shelter,
+        owl:NamedIndividual ;
+    rdfs:label "Govt Girls High School Nowshera Kalan Shelter"@en ;
+    fa:capacity 500 ;
+    fa:isSynthetic false ;
+    fa:locatedIn <http://example.org/floodaid/resource/Town/nowshera_kalan> ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap (node/4273483396)" ;
+    wgs84:lat 34.011162 ;
+    wgs84:long 71.975063 .
+
+<http://example.org/floodaid/resource/Town/manki_sharif> a fa:Town,
+        owl:NamedIndividual ;
+    rdfs:label "Manki Sharif"@en,
+        "مانکی"@ur ;
+    fa:isSynthetic false ;
+    fa:nearestShelter <http://example.org/floodaid/resource/Shelter/shelter_gghs_nowshera_kalan> ;
+    fa:partOf <http://example.org/floodaid/resource/UnionCouncil/uc_nowshera> ;
+    fa:population 29700 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap; PBS 2023 Census (node/5736891371)" ;
+    wgs84:lat 33.941734 ;
+    wgs84:long 71.972988 .
+
+<http://example.org/floodaid/resource/Town/risalpur> a fa:Town,
+        owl:NamedIndividual ;
+    rdfs:label "Risalpur"@en,
+        "رسالپور‎"@ur ;
+    fa:isSynthetic false ;
+    fa:nearestShelter <http://example.org/floodaid/resource/Shelter/shelter_ghs_risalpur> ;
+    fa:partOf <http://example.org/floodaid/resource/UnionCouncil/uc_nowshera> ;
+    fa:population 44800 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap; PBS 2023 Census (node/90551000)" ;
+    wgs84:lat 34.064351 ;
+    wgs84:long 71.985231 .
+
+<http://example.org/floodaid/resource/UnionCouncil/uc_pabbi> a fa:UnionCouncil,
+        owl:NamedIndividual ;
+    rdfs:label "Pabbi Tehsil Union Councils"@en,
+        "تحصیل پبی"@ur ;
+    fa:isSynthetic false ;
+    fa:partOf <http://example.org/floodaid/resource/District/nowshera> ;
+    fa:population 521800 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "PBS 2023 Census (node/307527622)" ;
+    wgs84:lat 34.013400 ;
+    wgs84:long 71.780900 .
+
+<http://example.org/floodaid/resource/Village/azakhel> a fa:Village,
+        owl:NamedIndividual ;
+    rdfs:label "Azakhel"@en,
+        "عزت خیل"@ur ;
+    fa:hasVulnerableGroup <http://example.org/floodaid/resource/VulnerableGroup/vg_azakhel> ;
+    fa:isSynthetic false ;
+    fa:nearestShelter <http://example.org/floodaid/resource/Shelter/shelter_gdgc_jalozai> ;
+    fa:partOf <http://example.org/floodaid/resource/UnionCouncil/uc_pabbi> ;
+    fa:population 35600 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap; PBS 2023 Census (way/1145038451)" ;
+    wgs84:lat 33.957960 ;
+    wgs84:long 71.849772 .
+
+<http://example.org/floodaid/resource/Village/jalozai> a fa:Village,
+        owl:NamedIndividual ;
+    rdfs:label "Jalozai"@en,
+        "جلوزئی"@ur ;
+    fa:isSynthetic false ;
+    fa:nearestShelter <http://example.org/floodaid/resource/Shelter/shelter_gdgc_jalozai> ;
+    fa:partOf <http://example.org/floodaid/resource/UnionCouncil/uc_pabbi> ;
+    fa:population 28900 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap; PBS 2023 Census (way/1145038451)" ;
+    wgs84:lat 33.957960 ;
+    wgs84:long 71.849772 .
+
+<http://example.org/floodaid/resource/Village/khairabad> a fa:Village,
+        owl:NamedIndividual ;
+    rdfs:label "Khairabad"@en,
+        "خیرآباد"@ur ;
+    fa:isSynthetic false ;
+    fa:nearestShelter <http://example.org/floodaid/resource/Shelter/shelter_khairabad_camp> ;
+    fa:partOf <http://example.org/floodaid/resource/UnionCouncil/uc_jehangira> ;
+    fa:population 27300 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap; PBS 2023 Census (way/881964527)" ;
+    wgs84:lat 33.976079 ;
+    wgs84:long 72.138815 .
+
+<http://example.org/floodaid/resource/Village/pir_sabaq> a fa:Village,
+        owl:NamedIndividual ;
+    rdfs:label "Pir Sabaq"@en,
+        "پیر سباق"@ur ;
+    fa:hasVulnerableGroup <http://example.org/floodaid/resource/VulnerableGroup/vg_pir_sabaq> ;
+    fa:isSynthetic false ;
+    fa:nearestShelter <http://example.org/floodaid/resource/Shelter/shelter_ghs_pir_sabaq> ;
+    fa:partOf <http://example.org/floodaid/resource/UnionCouncil/uc_nowshera> ;
+    fa:population 26400 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap; PBS 2023 Census (node/868356907)" ;
+    wgs84:lat 34.025870 ;
+    wgs84:long 72.039334 .
+
+<http://example.org/floodaid/resource/Depot/depot_nowshera_hq> a fa:Depot,
+        owl:NamedIndividual ;
+    rdfs:label "Rescue 1122 Nowshera HQ & Junction Depot"@en ;
+    fa:isSynthetic false ;
+    fa:locatedIn <http://example.org/floodaid/resource/Town/nowshera_city> ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap; Rescue 1122 KP (node/863716247)" ;
+    wgs84:lat 34.000228 ;
+    wgs84:long 72.005460 .
+
+<http://example.org/floodaid/resource/Town/jehangira> a fa:Town,
+        owl:NamedIndividual ;
+    rdfs:label "Jehangira"@en,
+        "جہانگیرا"@ur ;
+    fa:isSynthetic false ;
+    fa:nearestShelter <http://example.org/floodaid/resource/Shelter/shelter_ghs_jehangira> ;
+    fa:partOf <http://example.org/floodaid/resource/UnionCouncil/uc_jehangira> ;
+    fa:population 56900 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap; PBS 2023 Census (node/2653607928)" ;
+    wgs84:lat 33.958326 ;
+    wgs84:long 72.197153 .
+
+<http://example.org/floodaid/resource/Town/nowshera_kalan> a fa:Town,
+        owl:NamedIndividual ;
+    rdfs:label "Nowshera Kalan"@en,
+        "نوشہرہ کلاں"@ur ;
+    fa:hasVulnerableGroup <http://example.org/floodaid/resource/VulnerableGroup/vg_nowshera_kalan> ;
+    fa:isSynthetic false ;
+    fa:nearestShelter <http://example.org/floodaid/resource/Shelter/shelter_gghs_nowshera_kalan> ;
+    fa:partOf <http://example.org/floodaid/resource/UnionCouncil/uc_nowshera> ;
+    fa:population 68400 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap; PBS 2023 Census (node/4273483396)" ;
+    wgs84:lat 34.011162 ;
+    wgs84:long 71.975063 .
+
+<http://example.org/floodaid/resource/UnionCouncil/uc_jehangira> a fa:UnionCouncil,
+        owl:NamedIndividual ;
+    rdfs:label "Jehangira Tehsil Union Councils"@en,
+        "تحصیل جہانگیرا"@ur ;
+    fa:isSynthetic false ;
+    fa:partOf <http://example.org/floodaid/resource/District/nowshera> ;
+    fa:population 403505 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "PBS 2023 Census (node/2653607928)" ;
+    wgs84:lat 33.958300 ;
+    wgs84:long 72.197200 .
+
+<http://example.org/floodaid/resource/Town/akora_khattak> a fa:Town,
+        owl:NamedIndividual ;
+    rdfs:label "Akora Khattak"@en,
+        "اکوڑا خٹک"@ur ;
+    fa:hasVulnerableGroup <http://example.org/floodaid/resource/VulnerableGroup/vg_akora_khattak> ;
+    fa:isSynthetic false ;
+    fa:nearestShelter <http://example.org/floodaid/resource/Shelter/shelter_khairabad_camp> ;
+    fa:partOf <http://example.org/floodaid/resource/UnionCouncil/uc_jehangira> ;
+    fa:population 52400 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap; PBS 2023 Census (node/13301788545)" ;
+    wgs84:lat 33.994682 ;
+    wgs84:long 72.147148 .
+
+<http://example.org/floodaid/resource/Town/pabbi> a fa:Town,
+        owl:NamedIndividual ;
+    rdfs:label "Pabbi"@en,
+        "پبی"@ur ;
+    fa:hasVulnerableGroup <http://example.org/floodaid/resource/VulnerableGroup/vg_pabbi> ;
+    fa:isSynthetic false ;
+    fa:nearestShelter <http://example.org/floodaid/resource/Shelter/shelter_ghs_pabbi> ;
+    fa:partOf <http://example.org/floodaid/resource/UnionCouncil/uc_pabbi> ;
+    fa:population 64800 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap; PBS 2023 Census (node/307527622)" ;
+    wgs84:lat 34.013374 ;
+    wgs84:long 71.780929 .
+
+<http://example.org/floodaid/resource/UnionCouncil/uc_nowshera> a fa:UnionCouncil,
+        owl:NamedIndividual ;
+    rdfs:label "Nowshera Tehsil Union Councils"@en,
+        "تحصیل نوشہرہ"@ur ;
+    fa:isSynthetic false ;
+    fa:partOf <http://example.org/floodaid/resource/District/nowshera> ;
+    fa:population 815400 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "PBS 2023 Census (node/90536341)" ;
+    wgs84:lat 34.015600 ;
+    wgs84:long 71.981300 .
+
+<http://example.org/floodaid/resource/Town/nowshera_city> a fa:Town,
+        owl:NamedIndividual ;
+    rdfs:label "Nowshera"@en,
+        "نوشہرہ"@ur ;
+    fa:isSynthetic false ;
+    fa:nearestShelter <http://example.org/floodaid/resource/Shelter/shelter_gghs_nowshera_kalan> ;
+    fa:partOf <http://example.org/floodaid/resource/UnionCouncil/uc_nowshera> ;
+    fa:population 134500 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap; PBS 2023 Census (node/90536341)" ;
+    wgs84:lat 34.015561 ;
+    wgs84:long 71.981283 .
+

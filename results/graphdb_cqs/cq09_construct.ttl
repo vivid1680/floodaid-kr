@@ -1,0 +1,283 @@
+@prefix fa: <http://example.org/floodaid/ontology#> .
+@prefix res: <http://example.org/floodaid/resource/> .
+@prefix gscen: <http://example.org/floodaid/graph/scenario/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wgs84: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix wdt: <http://www.wikidata.org/prop/direct/> .
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdf4j: <http://rdf4j.org/schema/rdf4j#> .
+@prefix sesame: <http://www.openrdf.org/schema/sesame#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix fn: <http://www.w3.org/2005/xpath-functions#> .
+
+<http://example.org/floodaid/resource/Road/road_akora_shaidu> a fa:Road;
+  rdfs:label "Akora Khattak - Shaidu Bypass"@en;
+  fa:connects <http://example.org/floodaid/resource/Town/akora_khattak>, <https://sws.geonames.org/1184752/>,
+    wd:Q2475251, <http://example.org/floodaid/resource/Town/shaidu>, dbr:Akora_Khattak;
+  fa:travelTime 5.0;
+  fa:lengthKm 4.61 .
+
+<http://example.org/floodaid/resource/Road/road_amangarh_manki> a fa:Road;
+  rdfs:label "Amangarh - Manki Sharif Road"@en;
+  fa:connects <http://example.org/floodaid/resource/Town/manki_sharif>, <http://example.org/floodaid/resource/Village/amangarh>;
+  fa:travelTime 12.0;
+  fa:lengthKm 10.01 .
+
+<http://example.org/floodaid/resource/Road/road_azakhel_cherat> a fa:Road;
+  rdfs:label "Azakhel - Cherat Road"@en;
+  fa:connects <http://example.org/floodaid/resource/Village/azakhel>, wd:Q4832125, <https://sws.geonames.org/1181327/>,
+    wd:Q3695863, <http://example.org/floodaid/resource/Town/cherat>, dbr:Cherat;
+  fa:travelTime 14.8;
+  fa:lengthKm 9.87 .
+
+<http://example.org/floodaid/resource/Road/road_azakhel_wazir> a fa:Road;
+  rdfs:label "Azakhel - Wazir Garhi Link"@en;
+  fa:connects <http://example.org/floodaid/resource/Village/wazir_garhi>, wd:Q4832125,
+    <http://example.org/floodaid/resource/Village/azakhel>;
+  fa:travelTime 14.1;
+  fa:lengthKm 10.61 .
+
+<http://example.org/floodaid/resource/Road/road_banda_risalpur> a fa:Road;
+  rdfs:label "Banda Sheikh Ismail - Risalpur Road"@en;
+  fa:connects <http://example.org/floodaid/resource/Town/risalpur>, <https://sws.geonames.org/1448637/>,
+    wd:Q1740709, <http://example.org/floodaid/resource/Village/banda_sheikh_ismail>, dbr:Risalpur;
+  fa:travelTime 27.8;
+  fa:lengthKm 25.45 .
+
+<http://example.org/floodaid/resource/Road/road_cherat_manki> a fa:Road;
+  rdfs:label "Cherat - Manki Sharif Road"@en;
+  fa:connects <http://example.org/floodaid/resource/Town/manki_sharif>, <https://sws.geonames.org/1181327/>,
+    wd:Q3695863, <http://example.org/floodaid/resource/Town/cherat>, dbr:Cherat;
+  fa:travelTime 12.8;
+  fa:lengthKm 8.56 .
+
+<http://example.org/floodaid/resource/Road/road_cherat_nizampur> a fa:Road;
+  rdfs:label "Cherat - Nizampur Mountain Track"@en;
+  fa:connects <http://example.org/floodaid/resource/Town/nizampur>, <https://sws.geonames.org/1181327/>,
+    wd:Q3695863, <http://example.org/floodaid/resource/Town/cherat>, dbr:Cherat;
+  fa:travelTime 41.4;
+  fa:lengthKm 20.68 .
+
+<http://example.org/floodaid/resource/Road/road_jalozai_azakhel> a fa:Road;
+  rdfs:label "Jalozai - Azakhel Link Road"@en;
+  fa:connects <http://example.org/floodaid/resource/Village/azakhel>, wd:Q4832125, <http://example.org/floodaid/resource/Village/jalozai>,
+    wd:Q1679782;
+  fa:travelTime 1.6;
+  fa:lengthKm 1.2 .
+
+<http://example.org/floodaid/resource/Road/road_jalozai_cherat> a fa:Road;
+  rdfs:label "Cherat Hill Road: Jalozai - Cherat"@en;
+  fa:connects <http://example.org/floodaid/resource/Town/cherat>, <https://sws.geonames.org/1181327/>,
+    wd:Q3695863, <http://example.org/floodaid/resource/Village/jalozai>, wd:Q1679782,
+    dbr:Cherat;
+  fa:travelTime 14.8;
+  fa:lengthKm 9.87 .
+
+<http://example.org/floodaid/resource/Road/road_jehangira_nizampur> a fa:Road;
+  rdfs:label "Jehangira - Nizampur River Road"@en;
+  fa:connects <http://example.org/floodaid/resource/Town/jehangira>, <https://sws.geonames.org/1176452/>,
+    wd:Q4159993, <http://example.org/floodaid/resource/Town/nizampur>, dbr:Jehangira;
+  fa:travelTime 40.8;
+  fa:lengthKm 30.6 .
+
+<http://example.org/floodaid/resource/Road/road_kaka_akora> a fa:Road;
+  rdfs:label "Ziarat Kaka Sahib - Akora Khattak Road"@en;
+  fa:connects <http://example.org/floodaid/resource/Town/akora_khattak>, <https://sws.geonames.org/1184752/>,
+    wd:Q2475251, <http://example.org/floodaid/resource/Village/ziarat_kaka_sahib>, wd:Q67519843,
+    dbr:Akora_Khattak;
+  fa:travelTime 20.7;
+  fa:lengthKm 15.54 .
+
+<http://example.org/floodaid/resource/Road/road_kaka_nizampur> a fa:Road;
+  rdfs:label "Ziarat Kaka Sahib - Nizampur Road"@en;
+  fa:connects <http://example.org/floodaid/resource/Town/nizampur>, <http://example.org/floodaid/resource/Village/ziarat_kaka_sahib>,
+    wd:Q67519843;
+  fa:travelTime 29.0;
+  fa:lengthKm 19.3 .
+
+<http://example.org/floodaid/resource/Road/road_kalan_amangarh_bypass> a fa:Road;
+  rdfs:label "Nowshera Bypass: Amangarh - Nowshera City"@en;
+  fa:connects <http://example.org/floodaid/resource/Village/amangarh>, <https://sws.geonames.org/1168864/>,
+    wd:Q2003745, <http://example.org/floodaid/resource/Town/nowshera_city>, <http://dbpedia.org/resource/Nowshera,_Pakistan>;
+  fa:travelTime 6.5;
+  fa:lengthKm 5.99 .
+
+<http://example.org/floodaid/resource/Road/road_khairabad_jehangira> a fa:Road;
+  rdfs:label "Khairabad - Jehangira Direct Road"@en;
+  fa:connects <http://example.org/floodaid/resource/Town/jehangira>, <https://sws.geonames.org/1176452/>,
+    wd:Q4159993, <http://example.org/floodaid/resource/Village/khairabad>, dbr:Jehangira;
+  fa:travelTime 7.6;
+  fa:lengthKm 6.99 .
+
+<http://example.org/floodaid/resource/Road/road_khairabad_nizampur> a fa:Road;
+  rdfs:label "Khairabad - Nizampur Road"@en;
+  fa:connects <http://example.org/floodaid/resource/Town/nizampur>, <http://example.org/floodaid/resource/Village/khairabad>;
+  fa:travelTime 38.7;
+  fa:lengthKm 29.0 .
+
+<http://example.org/floodaid/resource/Road/road_m1_misri_mughalki> a fa:Road;
+  rdfs:label "North Bank Road: Misri Banda - Mughalki"@en;
+  fa:connects <http://example.org/floodaid/resource/Village/misri_banda>, <http://example.org/floodaid/resource/Village/mughalki>;
+  fa:travelTime 5.8;
+  fa:lengthKm 4.83 .
+
+<http://example.org/floodaid/resource/Road/road_m1_risalpur_misri> a fa:Road;
+  rdfs:label "M-1 Service Road: Risalpur - Misri Banda"@en;
+  fa:connects <http://example.org/floodaid/resource/Village/misri_banda>, <https://sws.geonames.org/1448637/>,
+    wd:Q1740709, <http://example.org/floodaid/resource/Town/risalpur>, dbr:Risalpur;
+  fa:travelTime 15.7;
+  fa:lengthKm 17.04 .
+
+<http://example.org/floodaid/resource/Road/road_manki_kaka> a fa:Road;
+  rdfs:label "Manki Sharif - Ziarat Kaka Sahib Road"@en;
+  fa:connects <http://example.org/floodaid/resource/Town/manki_sharif>, <http://example.org/floodaid/resource/Village/ziarat_kaka_sahib>,
+    wd:Q67519843;
+  fa:travelTime 9.8;
+  fa:lengthKm 7.34 .
+
+<http://example.org/floodaid/resource/Road/road_n5_akora_khairabad> a fa:Road;
+  rdfs:label "GT Road (N-5): Akora Khattak - Khairabad"@en;
+  fa:connects <http://example.org/floodaid/resource/Town/akora_khattak>, <https://sws.geonames.org/1184752/>,
+    wd:Q2475251, <http://example.org/floodaid/resource/Village/khairabad>, dbr:Akora_Khattak;
+  fa:travelTime 2.9;
+  fa:lengthKm 2.69 .
+
+<http://example.org/floodaid/resource/Road/road_n5_azakhel_amangarh> a fa:Road;
+  rdfs:label "GT Road (N-5): Azakhel - Amangarh"@en;
+  fa:connects <http://example.org/floodaid/resource/Village/amangarh>, <http://example.org/floodaid/resource/Village/azakhel>,
+    wd:Q4832125;
+  fa:travelTime 11.1;
+  fa:lengthKm 11.06 .
+
+<http://example.org/floodaid/resource/Road/road_n5_khairabad_shaidu> a fa:Road;
+  rdfs:label "GT Road (N-5): Khairabad - Shaidu"@en;
+  fa:connects <http://example.org/floodaid/resource/Town/shaidu>, <http://example.org/floodaid/resource/Village/khairabad>;
+  fa:travelTime 5.4;
+  fa:lengthKm 4.97 .
+
+<http://example.org/floodaid/resource/Road/road_n5_nowshera_akora> a fa:Road;
+  rdfs:label "GT Road (N-5): Nowshera - Akora Khattak"@en;
+  fa:connects <http://example.org/floodaid/resource/Town/akora_khattak>, <https://sws.geonames.org/1184752/>,
+    wd:Q2475251, <http://example.org/floodaid/resource/Town/nowshera_city>, <https://sws.geonames.org/1168864/>,
+    wd:Q2003745, dbr:Akora_Khattak, <http://dbpedia.org/resource/Nowshera,_Pakistan>;
+  fa:travelTime 18.9;
+  fa:lengthKm 18.87 .
+
+<http://example.org/floodaid/resource/Road/road_n5_pabbi_azakhel> a fa:Road;
+  rdfs:label "GT Road (N-5): Pabbi - Azakhel"@en;
+  fa:connects <http://example.org/floodaid/resource/Town/pabbi>, <https://sws.geonames.org/1168680/>,
+    wd:Q3045006, <http://example.org/floodaid/resource/Village/azakhel>, wd:Q4832125,
+    dbr:Pabbi;
+  fa:travelTime 10.8;
+  fa:lengthKm 10.79 .
+
+<http://example.org/floodaid/resource/Road/road_n5_shaidu_jehangira> a fa:Road;
+  rdfs:label "GT Road (N-5): Shaidu - Jehangira"@en;
+  fa:connects <http://example.org/floodaid/resource/Town/jehangira>, <https://sws.geonames.org/1176452/>,
+    wd:Q4159993, <http://example.org/floodaid/resource/Town/shaidu>, dbr:Jehangira;
+  fa:travelTime 3.4;
+  fa:lengthKm 3.13 .
+
+<http://example.org/floodaid/resource/Road/road_n5_taru_pabbi> a fa:Road;
+  rdfs:label "GT Road (N-5): Taru Jabba - Pabbi"@en;
+  fa:connects <http://example.org/floodaid/resource/Village/taru_jabba>, <https://sws.geonames.org/1168680/>,
+    wd:Q3045006, <http://example.org/floodaid/resource/Town/pabbi>, dbr:Pabbi;
+  fa:travelTime 6.0;
+  fa:lengthKm 6.01 .
+
+<http://example.org/floodaid/resource/Road/road_nowshera_kaka> a fa:Road;
+  rdfs:label "Kaka Sahib Road: Nowshera - Ziarat Kaka Sahib"@en;
+  fa:connects <http://example.org/floodaid/resource/Town/nowshera_city>, <https://sws.geonames.org/1168864/>,
+    wd:Q2003745, <http://example.org/floodaid/resource/Village/ziarat_kaka_sahib>, wd:Q67519843,
+    <http://dbpedia.org/resource/Nowshera,_Pakistan>;
+  fa:travelTime 18.0;
+  fa:lengthKm 13.48 .
+
+<http://example.org/floodaid/resource/Road/road_nowshera_khairabad> a fa:Road;
+  rdfs:label "Nowshera - Khairabad Southern Bypass"@en;
+  fa:connects <http://example.org/floodaid/resource/Town/nowshera_city>, <https://sws.geonames.org/1168864/>,
+    wd:Q2003745, <http://example.org/floodaid/resource/Village/khairabad>, <http://dbpedia.org/resource/Nowshera,_Pakistan>;
+  fa:travelTime 20.2;
+  fa:lengthKm 18.51 .
+
+<http://example.org/floodaid/resource/Road/road_nowshera_manki> a fa:Road;
+  rdfs:label "Nowshera - Manki Sharif Road"@en;
+  fa:connects <http://example.org/floodaid/resource/Town/nowshera_city>, <https://sws.geonames.org/1168864/>,
+    wd:Q2003745, <http://dbpedia.org/resource/Nowshera,_Pakistan>, <http://example.org/floodaid/resource/Town/manki_sharif>;
+  fa:travelTime 12.1;
+  fa:lengthKm 10.06 .
+
+<http://example.org/floodaid/resource/Road/road_pabbi_jalozai> a fa:Road;
+  rdfs:label "Pabbi - Jalozai Direct Road"@en;
+  fa:connects <http://example.org/floodaid/resource/Town/pabbi>, <https://sws.geonames.org/1168680/>,
+    wd:Q3045006, <http://example.org/floodaid/resource/Village/jalozai>, wd:Q1679782,
+    dbr:Pabbi;
+  fa:travelTime 12.9;
+  fa:lengthKm 10.79 .
+
+<http://example.org/floodaid/resource/Road/road_pabbi_wazir> a fa:Road;
+  rdfs:label "Pabbi South Road: Pabbi - Wazir Garhi"@en;
+  fa:connects <http://example.org/floodaid/resource/Village/wazir_garhi>, <https://sws.geonames.org/1168680/>,
+    wd:Q3045006, <http://example.org/floodaid/resource/Town/pabbi>, dbr:Pabbi;
+  fa:travelTime 6.0;
+  fa:lengthKm 4.52 .
+
+<http://example.org/floodaid/resource/Road/road_taru_banda> a fa:Road;
+  rdfs:label "Taru Jabba - Banda Sheikh Ismail Feeder"@en;
+  fa:connects <http://example.org/floodaid/resource/Village/banda_sheikh_ismail>, <http://example.org/floodaid/resource/Village/taru_jabba>;
+  fa:travelTime 11.7;
+  fa:lengthKm 8.79 .
+
+<http://example.org/floodaid/resource/Road/road_taru_jalozai> a fa:Road;
+  rdfs:label "Taru Jabba - Jalozai Western Feeder"@en;
+  fa:connects <http://example.org/floodaid/resource/Village/taru_jabba>, wd:Q1679782,
+    <http://example.org/floodaid/resource/Village/jalozai>;
+  fa:travelTime 21.2;
+  fa:lengthKm 15.91 .
+
+<http://example.org/floodaid/resource/Road/road_wazir_jalozai> a fa:Road;
+  rdfs:label "Jalozai Road: Wazir Garhi - Jalozai"@en;
+  fa:connects <http://example.org/floodaid/resource/Village/wazir_garhi>, wd:Q1679782,
+    <http://example.org/floodaid/resource/Village/jalozai>;
+  fa:travelTime 12.7;
+  fa:lengthKm 10.61 .
+
+<http://example.org/floodaid/resource/Bridge/bridge_bara_taru_wazir> a fa:Bridge;
+  rdfs:label "Bara River Bridge (Taru Jabba - Wazir Garhi)"@en;
+  fa:connects <http://example.org/floodaid/resource/Village/taru_jabba>, <http://example.org/floodaid/resource/Village/wazir_garhi>;
+  fa:travelTime 8.7;
+  fa:lengthKm 5.81 .
+
+<http://example.org/floodaid/resource/Bridge/bridge_kabul_jehangira_mughalki> a fa:Bridge;
+  rdfs:label "Kabul River Bridge (Jehangira - Mughalki)"@en;
+  fa:connects <http://example.org/floodaid/resource/Town/jehangira>, <https://sws.geonames.org/1176452/>,
+    wd:Q4159993, <http://example.org/floodaid/resource/Village/mughalki>, dbr:Jehangira;
+  fa:travelTime 11.3;
+  fa:lengthKm 8.47 .
+
+<http://example.org/floodaid/resource/Bridge/bridge_kabul_nowshera_risalpur> a fa:Bridge;
+  rdfs:label "Kabul River Bridge (Nowshera - Risalpur)"@en;
+  fa:connects <http://example.org/floodaid/resource/Town/nowshera_city>, <https://sws.geonames.org/1168864/>,
+    wd:Q2003745, <http://example.org/floodaid/resource/Town/risalpur>, <https://sws.geonames.org/1448637/>,
+    wd:Q1740709, <http://dbpedia.org/resource/Nowshera,_Pakistan>, dbr:Risalpur;
+  fa:travelTime 8.8;
+  fa:lengthKm 6.63 .
+
+<http://example.org/floodaid/resource/Bridge/bridge_kabul_pabbi_banda> a fa:Bridge;
+  rdfs:label "Kabul River Bridge (Pabbi - Banda Sheikh Ismail)"@en;
+  fa:connects <http://example.org/floodaid/resource/Town/pabbi>, <https://sws.geonames.org/1168680/>,
+    wd:Q3045006, <http://example.org/floodaid/resource/Village/banda_sheikh_ismail>, dbr:Pabbi;
+  fa:travelTime 13.3;
+  fa:lengthKm 8.9 .
+
+<http://example.org/floodaid/resource/Bridge/bridge_manki_nizampur> a fa:Bridge;
+  rdfs:label "Nizampur Nullah Bridge (Manki Sharif - Nizampur)"@en;
+  fa:connects <http://example.org/floodaid/resource/Town/manki_sharif>, <http://example.org/floodaid/resource/Town/nizampur>;
+  fa:travelTime 29.3;
+  fa:lengthKm 21.98 .

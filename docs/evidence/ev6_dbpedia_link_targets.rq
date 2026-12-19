@@ -1,0 +1,19 @@
+PREFIX dbr: <http://dbpedia.org/resource/>
+PREFIX dbo: <http://dbpedia.org/ontology/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+# Verify DBpedia resources for Nowshera, Kabul River, and 2010/2022 Pakistan floods
+SELECT ?res ?label ?abstract WHERE {
+  VALUES ?res {
+    dbr:Nowshera_District
+    dbr:Nowshera,_Khyber_Pakhtunkhwa
+    dbr:Pabbi
+    dbr:Jehangira
+    dbr:Akora_Khattak
+    dbr:Kabul_River
+    dbr:2022_Pakistan_floods
+    dbr:2010_Pakistan_floods
+  }
+  OPTIONAL { ?res rdfs:label ?label . FILTER(LANG(?label) = "en") }
+  OPTIONAL { ?res dbo:abstract ?abstract . FILTER(LANG(?abstract) = "en") }
+}

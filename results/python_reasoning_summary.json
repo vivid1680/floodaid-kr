@@ -1,0 +1,187 @@
+[
+  {
+    "scenario": "S1",
+    "consistent": true,
+    "inferred": {
+      "BlockedLink": [
+        "bridge_shaidu_mughalki",
+        "road_cherat_nizampur"
+      ],
+      "CutOffArea": [],
+      "SingleAccessArea": [],
+      "HighPriorityArea": [
+        "nowshera_kalan"
+      ],
+      "PriorityCutOffArea": [],
+      "IsolatedHospital": [],
+      "OverloadedShelter_SWRL": [],
+      "NeedsAlternativeShelter_SWRL": []
+    },
+    "sparql_cwa_cutoffs": [],
+    "owa_cwa_match": true,
+    "owlrl_derived_triples": 1189
+  },
+  {
+    "scenario": "S2",
+    "consistent": true,
+    "inferred": {
+      "BlockedLink": [
+        "bridge_kabul_kheshgi_amangarh",
+        "bridge_kabul_nowshera_pir_sabaq",
+        "bridge_kalan_kheshgi",
+        "bridge_shaidu_mughalki",
+        "road_kheshgi_pir_sabaq"
+      ],
+      "CutOffArea": [],
+      "SingleAccessArea": [],
+      "HighPriorityArea": [
+        "nowshera_kalan"
+      ],
+      "PriorityCutOffArea": [],
+      "IsolatedHospital": [],
+      "OverloadedShelter_SWRL": [],
+      "NeedsAlternativeShelter_SWRL": []
+    },
+    "sparql_cwa_cutoffs": [],
+    "owa_cwa_match": true,
+    "owlrl_derived_triples": null
+  },
+  {
+    "scenario": "S3",
+    "consistent": true,
+    "inferred": {
+      "BlockedLink": [
+        "bridge_kabul_akora_misri",
+        "bridge_kabul_kheshgi_amangarh",
+        "bridge_kabul_nowshera_pir_sabaq",
+        "bridge_kalan_kheshgi",
+        "bridge_pir_sabaq_misri",
+        "bridge_shaidu_mughalki",
+        "road_kalan_manki",
+        "road_kheshgi_pir_sabaq",
+        "road_m1_banda_kheshgi",
+        "road_m1_kheshgi_risalpur",
+        "road_m1_risalpur_pir_sabaq",
+        "road_n5_amangarh_nowshera_kalan",
+        "road_n5_kalan_nowshera",
+        "road_pir_sabaq_akora"
+      ],
+      "CutOffArea": [
+        "kheshgi",
+        "nowshera_kalan",
+        "pir_sabaq"
+      ],
+      "SingleAccessArea": [],
+      "HighPriorityArea": [
+        "kheshgi",
+        "nowshera_kalan",
+        "pir_sabaq"
+      ],
+      "PriorityCutOffArea": [
+        "kheshgi",
+        "nowshera_kalan",
+        "pir_sabaq"
+      ],
+      "IsolatedHospital": [
+        "hosp_dhq_nowshera"
+      ],
+      "OverloadedShelter_SWRL": [
+        "shelter_gghs_nowshera_kalan",
+        "shelter_ghs_pabbi",
+        "shelter_ghs_pir_sabaq"
+      ],
+      "NeedsAlternativeShelter_SWRL": [
+        "kheshgi",
+        "nowshera_kalan",
+        "pir_sabaq"
+      ]
+    },
+    "sparql_cwa_cutoffs": [
+      "kheshgi",
+      "nowshera_kalan",
+      "pir_sabaq"
+    ],
+    "owa_cwa_match": true,
+    "owlrl_derived_triples": 1193
+  },
+  {
+    "scenario": "S4",
+    "consistent": true,
+    "inferred": {
+      "BlockedLink": [
+        "bridge_kabul_akora_misri",
+        "bridge_kabul_kheshgi_amangarh",
+        "bridge_kabul_nowshera_pir_sabaq",
+        "bridge_kabul_nowshera_risalpur",
+        "bridge_kabul_pabbi_banda",
+        "bridge_kalan_kheshgi",
+        "bridge_pir_sabaq_misri"
+      ],
+      "CutOffArea": [],
+      "SingleAccessArea": [],
+      "HighPriorityArea": [
+        "nowshera_kalan"
+      ],
+      "PriorityCutOffArea": [],
+      "IsolatedHospital": [],
+      "OverloadedShelter_SWRL": [],
+      "NeedsAlternativeShelter_SWRL": []
+    },
+    "sparql_cwa_cutoffs": [],
+    "owa_cwa_match": true,
+    "owlrl_derived_triples": null
+  },
+  {
+    "scenario": "S5",
+    "consistent": true,
+    "inferred": {
+      "BlockedLink": [
+        "bridge_kabul_kheshgi_amangarh",
+        "bridge_kabul_nowshera_pir_sabaq",
+        "bridge_kalan_kheshgi",
+        "bridge_pir_sabaq_misri",
+        "road_kheshgi_pir_sabaq",
+        "road_m1_banda_kheshgi",
+        "road_m1_kheshgi_risalpur",
+        "road_m1_risalpur_pir_sabaq",
+        "road_pir_sabaq_akora"
+      ],
+      "CutOffArea": [
+        "kheshgi",
+        "pir_sabaq"
+      ],
+      "SingleAccessArea": [],
+      "HighPriorityArea": [
+        "kheshgi",
+        "nowshera_kalan",
+        "pir_sabaq"
+      ],
+      "PriorityCutOffArea": [
+        "kheshgi",
+        "pir_sabaq"
+      ],
+      "IsolatedHospital": [],
+      "OverloadedShelter_SWRL": [
+        "shelter_gghs_nowshera_kalan",
+        "shelter_ghs_pabbi",
+        "shelter_ghs_pir_sabaq"
+      ],
+      "NeedsAlternativeShelter_SWRL": [
+        "kheshgi",
+        "pir_sabaq"
+      ]
+    },
+    "sparql_cwa_cutoffs": [
+      "kheshgi",
+      "pir_sabaq"
+    ],
+    "owa_cwa_match": true,
+    "owlrl_derived_triples": null
+  },
+  {
+    "scenario": "S6",
+    "consistent": false,
+    "error": "OwlReadyInconsistentOntologyError (detected by HermiT)",
+    "sparql_cwa_cutoffs": []
+  }
+]

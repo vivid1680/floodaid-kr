@@ -1,0 +1,174 @@
+{
+  "head": {
+    "vars": [
+      "alertType",
+      "facilityLabel",
+      "areaLabel",
+      "detail"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "alertType": {
+          "type": "literal",
+          "value": "IsolatedHospital"
+        },
+        "facilityLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "DHQ Hospital Nowshera"
+        },
+        "areaLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Nowshera Kalan"
+        },
+        "detail": {
+          "type": "literal",
+          "value": "All road links to host area blocked in S3"
+        }
+      },
+      {
+        "alertType": {
+          "type": "literal",
+          "value": "OverloadedShelter"
+        },
+        "facilityLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Govt Girls High School Nowshera Kalan Shelter"
+        },
+        "areaLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Nowshera Kalan"
+        },
+        "detail": {
+          "type": "literal",
+          "value": "Occupancy 640 / Capacity 500"
+        }
+      },
+      {
+        "alertType": {
+          "type": "literal",
+          "value": "OverloadedShelter"
+        },
+        "facilityLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Govt High School Pabbi Shelter"
+        },
+        "areaLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Pabbi"
+        },
+        "detail": {
+          "type": "literal",
+          "value": "Occupancy 470 / Capacity 350"
+        }
+      },
+      {
+        "alertType": {
+          "type": "literal",
+          "value": "OverloadedShelter"
+        },
+        "facilityLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Govt High School Pabbi Shelter"
+        },
+        "areaLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Pabbi"
+        },
+        "detail": {
+          "type": "literal",
+          "value": "Occupancy 470 / Capacity 350"
+        }
+      },
+      {
+        "alertType": {
+          "type": "literal",
+          "value": "OverloadedShelter"
+        },
+        "facilityLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Govt High School Pabbi Shelter"
+        },
+        "areaLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Pabbi"
+        },
+        "detail": {
+          "type": "literal",
+          "value": "Occupancy 470 / Capacity 350"
+        }
+      },
+      {
+        "alertType": {
+          "type": "literal",
+          "value": "OverloadedShelter"
+        },
+        "facilityLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Govt High School Pabbi Shelter"
+        },
+        "areaLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Pabbi"
+        },
+        "detail": {
+          "type": "literal",
+          "value": "Occupancy 470 / Capacity 350"
+        }
+      },
+      {
+        "alertType": {
+          "type": "literal",
+          "value": "OverloadedShelter"
+        },
+        "facilityLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Govt High School Pir Sabaq Shelter"
+        },
+        "areaLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Pir Sabaq"
+        },
+        "detail": {
+          "type": "literal",
+          "value": "Occupancy 360 / Capacity 280"
+        }
+      },
+      {
+        "alertType": {
+          "type": "literal",
+          "value": "OverloadedShelter"
+        },
+        "facilityLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Govt High School Pir Sabaq Shelter"
+        },
+        "areaLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Pir Sabaq"
+        },
+        "detail": {
+          "type": "literal",
+          "value": "Occupancy 360 / Capacity 280"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+PREFIX wd: <http://www.wikidata.org/entity/>
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX schema: <http://schema.org/>
+
+SELECT DISTINCT ?item ?label ?desc ?geonames ?coord ?enwiki WHERE {
+  VALUES ?searchLabel {
+    "Nowshera District"@en
+    "Nowshera"@en
+    "Pabbi"@en
+    "Jehangira"@en
+    "Akora Khattak"@en
+    "Risalpur"@en
+    "Cherat"@en
+    "Peshawar District"@en
+    "Charsadda District"@en
+    "Mardan District"@en
+    "Swabi District"@en
+    "Kohat District"@en
+    "Attock District"@en
+    "Kabul River"@en
+    "Bara River"@en
+    "Indus River"@en
+    "2022 Pakistan floods"@en
+    "2010 Pakistan floods"@en
+  }
+  ?item rdfs:label ?searchLabel .
+  ?item wdt:P17 wd:Q843 .
+  BIND(?searchLabel AS ?label)
+  OPTIONAL { ?item wdt:P1566 ?geonames . }
+  OPTIONAL { ?item wdt:P625 ?coord . }
+  OPTIONAL {
+    ?enwiki schema:about ?item ;
+            schema:isPartOf <https://en.wikipedia.org/> .
+  }
+  SERVICE wikibase:label {
+    bd:serviceParam wikibase:language "en" .
+    ?item schema:description ?desc .
+  }
+}
+ORDER BY ?label

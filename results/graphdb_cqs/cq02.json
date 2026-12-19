@@ -1,0 +1,93 @@
+{
+  "head": {
+    "vars": [
+      "area",
+      "areaLabel",
+      "nearestShelterLabel",
+      "shelterCapacity",
+      "shelterOccupancy"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "area": {
+          "type": "uri",
+          "value": "http://example.org/floodaid/resource/Village/kheshgi"
+        },
+        "areaLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Kheshgi"
+        },
+        "nearestShelterLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Govt Girls High School Nowshera Kalan Shelter"
+        },
+        "shelterCapacity": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "500"
+        },
+        "shelterOccupancy": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "640"
+        }
+      },
+      {
+        "area": {
+          "type": "uri",
+          "value": "http://example.org/floodaid/resource/Town/nowshera_kalan"
+        },
+        "areaLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Nowshera Kalan"
+        },
+        "nearestShelterLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Govt Girls High School Nowshera Kalan Shelter"
+        },
+        "shelterCapacity": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "500"
+        },
+        "shelterOccupancy": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "640"
+        }
+      },
+      {
+        "area": {
+          "type": "uri",
+          "value": "http://example.org/floodaid/resource/Village/pir_sabaq"
+        },
+        "areaLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Pir Sabaq"
+        },
+        "nearestShelterLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Govt High School Pir Sabaq Shelter"
+        },
+        "shelterCapacity": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "280"
+        },
+        "shelterOccupancy": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "360"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix fa: <http://example.org/floodaid/ontology#> .
+@prefix geo: <http://www.opengis.net/ont/geosparql#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix sosa: <http://www.w3.org/ns/sosa/> .
+@prefix time: <http://www.w3.org/2006/time#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.org/floodaid/dataset/linkset-dbpedia> a void:Linkset ;
+    dct:title "FloodAid-KR to DBpedia Linkset"@en ;
+    void:linkPredicate owl:sameAs ;
+    void:objectsTarget <http://dbpedia.org/> ;
+    void:subjectsTarget <http://example.org/floodaid/dataset/floodaid-kr> ;
+    void:triples 19 .
+
+<http://example.org/floodaid/dataset/linkset-geonames> a void:Linkset ;
+    dct:title "FloodAid-KR to GeoNames Linkset"@en ;
+    void:linkPredicate owl:sameAs ;
+    void:objectsTarget <https://www.geonames.org/> ;
+    void:subjectsTarget <http://example.org/floodaid/dataset/floodaid-kr> ;
+    void:triples 17 .
+
+<http://example.org/floodaid/dataset/linkset-wikidata> a void:Linkset ;
+    dct:title "FloodAid-KR to Wikidata Linkset"@en ;
+    void:linkPredicate owl:sameAs ;
+    void:objectsTarget <http://www.wikidata.org/> ;
+    void:subjectsTarget <http://example.org/floodaid/dataset/floodaid-kr> ;
+    void:triples 24 .
+
+<http://example.org/floodaid/dataset/floodaid-kr> a void:Dataset,
+        dcat:Dataset ;
+    dct:creator "Abdul Rehman, Haseeb Syed, Nohail Faraz (GIKI AI311 Fall 2026)" ;
+    dct:description "5-star Linked Open Data knowledge graph for flood relief planning in Nowshera District, Khyber Pakhtunkhwa, Pakistan, integrating OpenStreetMap, PBS 2023 Census, NDMA/PDMA flood records, and a flagged operational scenario overlay."@en ;
+    dct:issued "2026-12-19"^^xsd:date ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:title "FloodAid-KR: Nowshera Flood Relief Knowledge Graph"@en ;
+    void:classes 41 ;
+    void:properties 30 ;
+    void:sparqlEndpoint <http://localhost:7200/repositories/floodaid> ;
+    void:subset <http://example.org/floodaid/dataset/linkset-dbpedia>,
+        <http://example.org/floodaid/dataset/linkset-geonames>,
+        <http://example.org/floodaid/dataset/linkset-wikidata> ;
+    void:triples 1951 ;
+    void:uriSpace "http://example.org/floodaid/resource/" ;
+    void:vocabulary fa:,
+        geo:,
+        time:,
+        prov:,
+        sosa: ;
+    dcat:keyword "Nowshera"@en,
+        "flood relief"@en,
+        "knowledge graph"@en .
+

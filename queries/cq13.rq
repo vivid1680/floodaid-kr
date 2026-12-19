@@ -1,0 +1,28 @@
+PREFIX fa:    <http://example.org/floodaid/ontology#>
+PREFIX res:   <http://example.org/floodaid/resource/>
+PREFIX gscen: <http://example.org/floodaid/graph/scenario/>
+PREFIX rdfs:  <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX dct:   <http://purl.org/dc/terms/>
+PREFIX owl:   <http://www.w3.org/2002/07/owl#>
+PREFIX skos:  <http://www.w3.org/2004/02/skos/core#>
+PREFIX wgs84: <http://www.w3.org/2003/01/geo/wgs84_pos#>
+PREFIX wd:    <http://www.wikidata.org/entity/>
+PREFIX wdt:   <http://www.wikidata.org/prop/direct/>
+PREFIX dbr:   <http://dbpedia.org/resource/>
+PREFIX dbo:   <http://dbpedia.org/ontology/>
+
+# CQ13 (Federated - DBpedia): Retrieve historical abstracts and summaries from DBpedia
+# for the real 2010 and 2022 Pakistan floods linked via skos:closeMatch.
+# Exercises: SPARQL 1.1 Federated Query (SERVICE <https://dbpedia.org/sparql>)
+SELECT ?localLabel ?dbpEvent ?dbpLabel (SUBSTR(?abstract, 1, 260) AS ?summary)
+WHERE {
+  ?ev a fa:FloodEvent ;
+      rdfs:label ?localLabel ;
+      skos:closeMatch ?dbpEvent .
+  FILTER(STRSTARTS(STR(?dbpEvent), "http://dbpedia.org/resource/"))
+  SERVICE <https://dbpedia.org/sparql> {
+    OPTIONAL { ?dbpEvent rdfs:label ?dbpLabel . FILTER(LANG(?dbpLabel) = "en") }
+    OPTIONAL { ?dbpEvent dbo:abstract ?abstract . FILTER(LANG(?abstract) = "en") }
+  }
+}
+LIMIT 10

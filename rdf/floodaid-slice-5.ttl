@@ -1,0 +1,419 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix fa: <http://example.org/floodaid/ontology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wgs84: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.org/floodaid/resource/Bridge/bridge_kabul_nowshera_pir_sabaq> a fa:Bridge,
+        owl:NamedIndividual ;
+    rdfs:label "Kabul River Bridge (Nowshera - Pir Sabaq)"@en ;
+    fa:connects <http://example.org/floodaid/resource/Town/nowshera_city>,
+        <http://example.org/floodaid/resource/Village/pir_sabaq> ;
+    fa:isSynthetic false ;
+    fa:lengthKm 6.68 ;
+    fa:travelTime 10.0 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap Nowshera Road Network (Pir Sabaq Bridge)" .
+
+<http://example.org/floodaid/resource/Bridge/bridge_kabul_nowshera_risalpur> a fa:Bridge,
+        owl:NamedIndividual ;
+    rdfs:label "Kabul River Bridge (Nowshera - Risalpur)"@en ;
+    fa:connects <http://example.org/floodaid/resource/Town/nowshera_city>,
+        <http://example.org/floodaid/resource/Town/risalpur> ;
+    fa:isSynthetic false ;
+    fa:lengthKm 6.63 ;
+    fa:travelTime 8.8 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap Nowshera Road Network (Mardan-Nowshera Rd)" .
+
+<http://example.org/floodaid/resource/FloodEvent/pakistan_floods_2010> a fa:FloodEvent,
+        owl:NamedIndividual ;
+    rdfs:label "2010 Pakistan Floods (Nowshera Impact)"@en ;
+    fa:hasSeverity fa:Critical ;
+    fa:isSynthetic false ;
+    fa:overflowedFrom <http://example.org/floodaid/resource/River/kabul_river> ;
+    dct:source "NDMA / PDMA KP 2010 Flood Report" .
+
+<http://example.org/floodaid/resource/FloodEvent/pakistan_floods_2022> a fa:FloodEvent,
+        owl:NamedIndividual ;
+    rdfs:label "2022 Pakistan Floods (Nowshera Impact)"@en ;
+    fa:hasSeverity fa:Critical ;
+    fa:isSynthetic false ;
+    fa:overflowedFrom <http://example.org/floodaid/resource/River/kabul_river> ;
+    dct:source "NDMA / PDMA KP / USAID Fact Sheet #8 (2022)" .
+
+<http://example.org/floodaid/resource/Hospital/hosp_cmh_nowshera> a fa:Hospital,
+        owl:NamedIndividual ;
+    rdfs:label "CMH Nowshera"@en ;
+    fa:isSynthetic false ;
+    fa:locatedIn <http://example.org/floodaid/resource/Town/nowshera_city> ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap (way/319129156)" ;
+    wgs84:lat 34.001587 ;
+    wgs84:long 71.984710 .
+
+<http://example.org/floodaid/resource/Hospital/hosp_dhq_nowshera> a fa:Hospital,
+        owl:NamedIndividual ;
+    rdfs:label "DHQ Hospital Nowshera"@en ;
+    fa:isSynthetic false ;
+    fa:locatedIn <http://example.org/floodaid/resource/Town/nowshera_kalan> ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap (node/4273483395)" ;
+    wgs84:lat 34.010921 ;
+    wgs84:long 71.975374 .
+
+<http://example.org/floodaid/resource/Hospital/hosp_qhamc_nowshera> a fa:Hospital,
+        owl:NamedIndividual ;
+    rdfs:label "Qazi Hussain Ahmed Medical Complex"@en ;
+    fa:isSynthetic false ;
+    fa:locatedIn <http://example.org/floodaid/resource/Town/nowshera_city> ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap (way/1232604528)" ;
+    wgs84:lat 34.013881 ;
+    wgs84:long 71.990266 .
+
+<http://example.org/floodaid/resource/MedicalTeam/team_med_01> a fa:MedicalTeam,
+        owl:NamedIndividual ;
+    rdfs:label "KP Health Mobile Med-1"@en ;
+    fa:assignedTo <http://example.org/floodaid/resource/Town/nowshera_city> ;
+    fa:isSynthetic true ;
+    fa:operatesVehicle <http://example.org/floodaid/resource/Ambulance/amb_nws_01> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:source "FloodAid-KR Synthetic Operational Layer (seed=42)" .
+
+<http://example.org/floodaid/resource/RescueTeam/team_rescue_alpha> a fa:RescueTeam,
+        owl:NamedIndividual ;
+    rdfs:label "Rescue 1122 Team Alpha"@en ;
+    fa:assignedTo <http://example.org/floodaid/resource/Town/nowshera_kalan> ;
+    fa:isSynthetic true ;
+    fa:operatesVehicle <http://example.org/floodaid/resource/Boat/boat_nws_01> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:source "FloodAid-KR Synthetic Operational Layer (seed=42)" .
+
+<http://example.org/floodaid/resource/River/bara_river> a fa:River,
+        owl:NamedIndividual ;
+    rdfs:label "Bara River"@en,
+        "دریائے باڑہ"@ur ;
+    fa:isSynthetic false ;
+    dct:source "OpenStreetMap; Wikidata" .
+
+<http://example.org/floodaid/resource/River/indus_river> a fa:River,
+        owl:NamedIndividual ;
+    rdfs:label "Indus River"@en,
+        "دریائے سندھ"@ur ;
+    fa:isSynthetic false ;
+    dct:source "OpenStreetMap; Wikidata" .
+
+<http://example.org/floodaid/resource/Road/road_kalan_amangarh_bypass> a fa:Road,
+        owl:NamedIndividual ;
+    rdfs:label "Nowshera Bypass: Amangarh - Nowshera City"@en ;
+    fa:connects <http://example.org/floodaid/resource/Town/nowshera_city>,
+        <http://example.org/floodaid/resource/Village/amangarh> ;
+    fa:isSynthetic false ;
+    fa:lengthKm 5.99 ;
+    fa:travelTime 6.5 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap Nowshera Road Network (Nowshera Bypass)" .
+
+<http://example.org/floodaid/resource/Road/road_m1_risalpur_pir_sabaq> a fa:Road,
+        owl:NamedIndividual ;
+    rdfs:label "North Bank Road: Risalpur - Pir Sabaq"@en ;
+    fa:connects <http://example.org/floodaid/resource/Town/risalpur>,
+        <http://example.org/floodaid/resource/Village/pir_sabaq> ;
+    fa:isSynthetic false ;
+    fa:lengthKm 8.01 ;
+    fa:travelTime 9.6 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap Nowshera Road Network (Risalpur-Pir Sabaq Rd)" .
+
+<http://example.org/floodaid/resource/Road/road_n5_amangarh_nowshera_kalan> a fa:Road,
+        owl:NamedIndividual ;
+    rdfs:label "GT Road (N-5): Amangarh - Nowshera Kalan"@en ;
+    fa:connects <http://example.org/floodaid/resource/Town/nowshera_kalan>,
+        <http://example.org/floodaid/resource/Village/amangarh> ;
+    fa:isSynthetic false ;
+    fa:lengthKm 5.20 ;
+    fa:travelTime 5.7 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap Nowshera Road Network (N-5 GT Road)" .
+
+<http://example.org/floodaid/resource/Road/road_n5_kalan_nowshera> a fa:Road,
+        owl:NamedIndividual ;
+    rdfs:label "GT Road (N-5): Nowshera Kalan - Nowshera"@en ;
+    fa:connects <http://example.org/floodaid/resource/Town/nowshera_city>,
+        <http://example.org/floodaid/resource/Town/nowshera_kalan> ;
+    fa:isSynthetic false ;
+    fa:lengthKm 1.20 ;
+    fa:travelTime 1.6 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap Nowshera Road Network (N-5 GT Road)" .
+
+<http://example.org/floodaid/resource/SupplyItem/sup_food_nowshera> a fa:SupplyItem,
+        owl:NamedIndividual ;
+    rdfs:label "Emergency Food Packs (Nowshera HQ)"@en ;
+    fa:isSynthetic true ;
+    fa:stockQuantity 2400 ;
+    fa:storedAt <http://example.org/floodaid/resource/Depot/depot_nowshera_hq> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:source "FloodAid-KR Synthetic Operational Layer (seed=42)" .
+
+<http://example.org/floodaid/resource/SupplyItem/sup_med_nowshera> a fa:SupplyItem,
+        owl:NamedIndividual ;
+    rdfs:label "Emergency Medical Kits (Nowshera HQ)"@en ;
+    fa:isSynthetic true ;
+    fa:stockQuantity 600 ;
+    fa:storedAt <http://example.org/floodaid/resource/Depot/depot_nowshera_hq> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:source "FloodAid-KR Synthetic Operational Layer (seed=42)" .
+
+<http://example.org/floodaid/resource/SupplyItem/sup_tents_nowshera> a fa:SupplyItem,
+        owl:NamedIndividual ;
+    rdfs:label "Family Tents (Nowshera HQ)"@en ;
+    fa:isSynthetic true ;
+    fa:stockQuantity 450 ;
+    fa:storedAt <http://example.org/floodaid/resource/Depot/depot_nowshera_hq> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:source "FloodAid-KR Synthetic Operational Layer (seed=42)" .
+
+<http://example.org/floodaid/resource/Truck/truck_nws_01> a fa:Truck,
+        owl:NamedIndividual ;
+    rdfs:label "Rescue Truck NWS-01"@en ;
+    fa:basedAt <http://example.org/floodaid/resource/Depot/depot_nowshera_hq> ;
+    fa:capacity 5000 ;
+    fa:fuelRange 420.0 ;
+    fa:isSynthetic true ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:source "FloodAid-KR Synthetic Operational Layer (seed=42)" .
+
+<http://example.org/floodaid/resource/Truck/truck_nws_02> a fa:Truck,
+        owl:NamedIndividual ;
+    rdfs:label "Rescue Truck NWS-02"@en ;
+    fa:basedAt <http://example.org/floodaid/resource/Depot/depot_nowshera_hq> ;
+    fa:capacity 5000 ;
+    fa:fuelRange 380.0 ;
+    fa:isSynthetic true ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:source "FloodAid-KR Synthetic Operational Layer (seed=42)" .
+
+<http://example.org/floodaid/resource/UnionCouncil/uc_jehangira> a fa:UnionCouncil,
+        owl:NamedIndividual ;
+    rdfs:label "Jehangira Tehsil Union Councils"@en,
+        "تحصیل جہانگیرا"@ur ;
+    fa:isSynthetic false ;
+    fa:partOf <http://example.org/floodaid/resource/District/nowshera> ;
+    fa:population 403505 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "PBS 2023 Census (node/2653607928)" ;
+    wgs84:lat 33.958300 ;
+    wgs84:long 72.197200 .
+
+<http://example.org/floodaid/resource/UnionCouncil/uc_pabbi> a fa:UnionCouncil,
+        owl:NamedIndividual ;
+    rdfs:label "Pabbi Tehsil Union Councils"@en,
+        "تحصیل پبی"@ur ;
+    fa:isSynthetic false ;
+    fa:partOf <http://example.org/floodaid/resource/District/nowshera> ;
+    fa:population 521800 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "PBS 2023 Census (node/307527622)" ;
+    wgs84:lat 34.013400 ;
+    wgs84:long 71.780900 .
+
+<http://example.org/floodaid/resource/Ambulance/amb_nws_01> a fa:Ambulance,
+        owl:NamedIndividual ;
+    rdfs:label "Rescue 1122 Ambulance A1"@en ;
+    fa:basedAt <http://example.org/floodaid/resource/Depot/depot_nowshera_hq> ;
+    fa:capacity 4 ;
+    fa:fuelRange 300.0 ;
+    fa:isSynthetic true ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:source "FloodAid-KR Synthetic Operational Layer (seed=42)" .
+
+<http://example.org/floodaid/resource/Boat/boat_nws_01> a fa:Boat,
+        owl:NamedIndividual ;
+    rdfs:label "Rescue Boat NWS-B1"@en ;
+    fa:basedAt <http://example.org/floodaid/resource/Depot/depot_nowshera_hq> ;
+    fa:capacity 12 ;
+    fa:fuelRange 60.0 ;
+    fa:isSynthetic true ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:source "FloodAid-KR Synthetic Operational Layer (seed=42)" .
+
+<http://example.org/floodaid/resource/Province/khyber_pakhtunkhwa> a fa:Province,
+        owl:NamedIndividual ;
+    rdfs:label "Khyber Pakhtunkhwa"@en,
+        "خیبر پختونخوا"@ur ;
+    fa:isSynthetic false ;
+    fa:population 40856097 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "PBS 2023 Census; OpenStreetMap (relation/1995020)" ;
+    wgs84:lat 34.015100 ;
+    wgs84:long 71.524900 .
+
+<http://example.org/floodaid/resource/Shelter/shelter_ghs_pir_sabaq> a fa:Shelter,
+        owl:NamedIndividual ;
+    rdfs:label "Govt High School Pir Sabaq Shelter"@en ;
+    fa:capacity 280 ;
+    fa:isSynthetic false ;
+    fa:locatedIn <http://example.org/floodaid/resource/Village/pir_sabaq> ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "PDMA KP / OSM (osm:nowshera_school)" ;
+    wgs84:lat 34.026500 ;
+    wgs84:long 72.041000 .
+
+<http://example.org/floodaid/resource/Shelter/shelter_ghs_risalpur> a fa:Shelter,
+        owl:NamedIndividual ;
+    rdfs:label "Govt High School Risalpur Shelter"@en ;
+    fa:capacity 400 ;
+    fa:isSynthetic false ;
+    fa:locatedIn <http://example.org/floodaid/resource/Town/risalpur> ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "PDMA KP / OSM (osm:nowshera_school)" ;
+    wgs84:lat 34.065200 ;
+    wgs84:long 71.988000 .
+
+<http://example.org/floodaid/resource/VulnerableGroup/vg_amangarh> a fa:VulnerableGroup,
+        owl:NamedIndividual ;
+    rdfs:label "Industrial Settlement Families (Amangarh)"@en ;
+    fa:isSynthetic true ;
+    fa:vulnerableCount 3100 ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:source "FloodAid-KR Synthetic Operational Layer (seed=42)" .
+
+<http://example.org/floodaid/resource/VulnerableGroup/vg_nowshera_kalan> a fa:VulnerableGroup,
+        owl:NamedIndividual ;
+    rdfs:label "Riverbank Vulnerable Households (Nowshera Kalan)"@en ;
+    fa:isSynthetic true ;
+    fa:vulnerableCount 4800 ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:source "FloodAid-KR Synthetic Operational Layer (seed=42)" .
+
+<http://example.org/floodaid/resource/VulnerableGroup/vg_pir_sabaq> a fa:VulnerableGroup,
+        owl:NamedIndividual ;
+    rdfs:label "Elderly & Children (Pir Sabaq)"@en ;
+    fa:isSynthetic true ;
+    fa:vulnerableCount 2900 ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:source "FloodAid-KR Synthetic Operational Layer (seed=42)" .
+
+<http://example.org/floodaid/resource/River/kabul_river> a fa:River,
+        owl:NamedIndividual ;
+    rdfs:label "Kabul River"@en,
+        "دریائے کابل"@ur ;
+    fa:isSynthetic false ;
+    dct:source "OpenStreetMap; Wikidata" .
+
+<http://example.org/floodaid/resource/Village/amangarh> a fa:Village,
+        owl:NamedIndividual ;
+    rdfs:label "Amangarh"@en,
+        "امان گڑھ"@ur ;
+    fa:hasVulnerableGroup <http://example.org/floodaid/resource/VulnerableGroup/vg_amangarh> ;
+    fa:isSynthetic false ;
+    fa:nearestShelter <http://example.org/floodaid/resource/Shelter/shelter_gghs_nowshera_kalan> ;
+    fa:partOf <http://example.org/floodaid/resource/UnionCouncil/uc_nowshera> ;
+    fa:population 38200 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap; PBS 2023 Census (node/8573263259)" ;
+    wgs84:lat 34.005989 ;
+    wgs84:long 71.929268 .
+
+<http://example.org/floodaid/resource/District/nowshera> a fa:District,
+        owl:NamedIndividual ;
+    rdfs:label "Nowshera District"@en,
+        "ضلع نوشہرہ"@ur ;
+    fa:isSynthetic false ;
+    fa:partOf <http://example.org/floodaid/resource/Province/khyber_pakhtunkhwa> ;
+    fa:population 1740705 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "PBS 2023 Census; OpenStreetMap (node/90536341)" ;
+    wgs84:lat 34.015600 ;
+    wgs84:long 71.981300 .
+
+<http://example.org/floodaid/resource/Shelter/shelter_gghs_nowshera_kalan> a fa:Shelter,
+        owl:NamedIndividual ;
+    rdfs:label "Govt Girls High School Nowshera Kalan Shelter"@en ;
+    fa:capacity 500 ;
+    fa:isSynthetic false ;
+    fa:locatedIn <http://example.org/floodaid/resource/Town/nowshera_kalan> ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap (node/4273483396)" ;
+    wgs84:lat 34.011162 ;
+    wgs84:long 71.975063 .
+
+<http://example.org/floodaid/resource/Town/risalpur> a fa:Town,
+        owl:NamedIndividual ;
+    rdfs:label "Risalpur"@en,
+        "رسالپور‎"@ur ;
+    fa:isSynthetic false ;
+    fa:nearestShelter <http://example.org/floodaid/resource/Shelter/shelter_ghs_risalpur> ;
+    fa:partOf <http://example.org/floodaid/resource/UnionCouncil/uc_nowshera> ;
+    fa:population 44800 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap; PBS 2023 Census (node/90551000)" ;
+    wgs84:lat 34.064351 ;
+    wgs84:long 71.985231 .
+
+<http://example.org/floodaid/resource/Village/pir_sabaq> a fa:Village,
+        owl:NamedIndividual ;
+    rdfs:label "Pir Sabaq"@en,
+        "پیر سباق"@ur ;
+    fa:hasVulnerableGroup <http://example.org/floodaid/resource/VulnerableGroup/vg_pir_sabaq> ;
+    fa:isSynthetic false ;
+    fa:nearestShelter <http://example.org/floodaid/resource/Shelter/shelter_ghs_pir_sabaq> ;
+    fa:partOf <http://example.org/floodaid/resource/UnionCouncil/uc_nowshera> ;
+    fa:population 26400 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap; PBS 2023 Census (node/868356907)" ;
+    wgs84:lat 34.025870 ;
+    wgs84:long 72.039334 .
+
+<http://example.org/floodaid/resource/Town/nowshera_kalan> a fa:Town,
+        owl:NamedIndividual ;
+    rdfs:label "Nowshera Kalan"@en,
+        "نوشہرہ کلاں"@ur ;
+    fa:hasVulnerableGroup <http://example.org/floodaid/resource/VulnerableGroup/vg_nowshera_kalan> ;
+    fa:isSynthetic false ;
+    fa:nearestShelter <http://example.org/floodaid/resource/Shelter/shelter_gghs_nowshera_kalan> ;
+    fa:partOf <http://example.org/floodaid/resource/UnionCouncil/uc_nowshera> ;
+    fa:population 68400 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap; PBS 2023 Census (node/4273483396)" ;
+    wgs84:lat 34.011162 ;
+    wgs84:long 71.975063 .
+
+<http://example.org/floodaid/resource/UnionCouncil/uc_nowshera> a fa:UnionCouncil,
+        owl:NamedIndividual ;
+    rdfs:label "Nowshera Tehsil Union Councils"@en,
+        "تحصیل نوشہرہ"@ur ;
+    fa:isSynthetic false ;
+    fa:partOf <http://example.org/floodaid/resource/District/nowshera> ;
+    fa:population 815400 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "PBS 2023 Census (node/90536341)" ;
+    wgs84:lat 34.015600 ;
+    wgs84:long 71.981300 .
+
+<http://example.org/floodaid/resource/Depot/depot_nowshera_hq> a fa:Depot,
+        owl:NamedIndividual ;
+    rdfs:label "Rescue 1122 Nowshera HQ & Junction Depot"@en ;
+    fa:isSynthetic false ;
+    fa:locatedIn <http://example.org/floodaid/resource/Town/nowshera_city> ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap; Rescue 1122 KP (node/863716247)" ;
+    wgs84:lat 34.000228 ;
+    wgs84:long 72.005460 .
+
+<http://example.org/floodaid/resource/Town/nowshera_city> a fa:Town,
+        owl:NamedIndividual ;
+    rdfs:label "Nowshera"@en,
+        "نوشہرہ"@ur ;
+    fa:isSynthetic false ;
+    fa:nearestShelter <http://example.org/floodaid/resource/Shelter/shelter_gghs_nowshera_kalan> ;
+    fa:partOf <http://example.org/floodaid/resource/UnionCouncil/uc_nowshera> ;
+    fa:population 134500 ;
+    dct:license <https://opendatacommons.org/licenses/odbl/1-0/> ;
+    dct:source "OpenStreetMap; PBS 2023 Census (node/90536341)" ;
+    wgs84:lat 34.015561 ;
+    wgs84:long 71.981283 .
+

@@ -1,0 +1,44 @@
+PREFIX fa:    <http://example.org/floodaid/ontology#>
+PREFIX res:   <http://example.org/floodaid/resource/>
+PREFIX gscen: <http://example.org/floodaid/graph/scenario/>
+PREFIX rdfs:  <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX dct:   <http://purl.org/dc/terms/>
+PREFIX owl:   <http://www.w3.org/2002/07/owl#>
+PREFIX skos:  <http://www.w3.org/2004/02/skos/core#>
+PREFIX wgs84: <http://www.w3.org/2003/01/geo/wgs84_pos#>
+PREFIX wd:    <http://www.wikidata.org/entity/>
+PREFIX wdt:   <http://www.wikidata.org/prop/direct/>
+PREFIX dbr:   <http://dbpedia.org/resource/>
+PREFIX dbo:   <http://dbpedia.org/ontology/>
+
+# CQ3: Which ten areas have the highest urgency score in Scenario S3, and what facts explain their rank?
+# Exercises: Ordering, LIMIT, OPTIONAL vulnerable groups, provenance
+SELECT DISTINCT ?areaLabel ?population ?floodLevel ?urgencyScore ?vulnerableCount ?isCutOff
+WHERE {
+  ?area a ?cls ;
+        rdfs:label ?areaLabel ;
+        fa:population ?population .
+  FILTER(STRSTARTS(STR(?area), "http://example.org/floodaid/resource/"))
+  FILTER(?cls IN (fa:Town, fa:Village) && LANG(?areaLabel) = "en")
+  GRAPH gscen:S3 {
+    ?area fa:urgencyScore ?urgencyScore .
+    ?obs a fa:FloodObservation ;
+         fa:observationOf ?area ;
+         fa:floodLevel ?floodLevel .
+  }
+  OPTIONAL {
+    ?area fa:hasVulnerableGroup ?vg .
+    ?vg fa:vulnerableCount ?vulnerableCount .
+  }
+  BIND(
+    IF(
+      NOT EXISTS {
+        ?l fa:connects ?area .
+        FILTER NOT EXISTS { GRAPH gscen:S3 { ?l fa:blockedBy ?e . } }
+      },
+      "Yes", "No"
+    ) AS ?isCutOff
+  )
+}
+ORDER BY DESC(?urgencyScore)
+LIMIT 10

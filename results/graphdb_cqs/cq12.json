@@ -1,0 +1,123 @@
+{
+  "mode": "python_federated_join",
+  "rows": [
+    {
+      "districtLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Attock District"
+      },
+      "wdEntity": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q2283119"
+      },
+      "wdPop": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+        "type": "literal",
+        "value": "2170423"
+      },
+      "wdCoord": {
+        "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type": "literal",
+        "value": "Point(72.31111112 33.8738889)"
+      }
+    },
+    {
+      "districtLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Charsadda District"
+      },
+      "wdEntity": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q2379089"
+      },
+      "wdPop": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+        "type": "literal",
+        "value": "1616198"
+      },
+      "wdCoord": {
+        "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type": "literal",
+        "value": "Point(71.69037 34.25102)"
+      }
+    },
+    {
+      "districtLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Kohat District"
+      },
+      "wdEntity": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q1250340"
+      },
+      "wdPop": {
+        "value": ""
+      },
+      "wdCoord": {
+        "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type": "literal",
+        "value": "Point(71.166666666 33.333333333)"
+      }
+    },
+    {
+      "districtLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Mardan District"
+      },
+      "wdEntity": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q2379056"
+      },
+      "wdPop": {
+        "value": ""
+      },
+      "wdCoord": {
+        "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type": "literal",
+        "value": "Point(72.25 34.25)"
+      }
+    },
+    {
+      "districtLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Peshawar District"
+      },
+      "wdEntity": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q549467"
+      },
+      "wdPop": {
+        "value": ""
+      },
+      "wdCoord": {
+        "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type": "literal",
+        "value": "Point(71.75 34.0)"
+      }
+    },
+    {
+      "districtLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Swabi District"
+      },
+      "wdEntity": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q281247"
+      },
+      "wdPop": {
+        "value": ""
+      },
+      "wdCoord": {
+        "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type": "literal",
+        "value": "Point(72.466666666 34.116666666)"
+      }
+    }
+  ]
+}

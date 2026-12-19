@@ -1,0 +1,146 @@
+{
+  "head": {
+    "vars": [
+      "areaLabel",
+      "population",
+      "vulnerableCount",
+      "urgencyS3"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "areaLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Amangarh"
+        },
+        "population": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "38200"
+        },
+        "vulnerableCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "3100"
+        },
+        "urgencyS3": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "type": "literal",
+          "value": "0.509"
+        }
+      },
+      {
+        "areaLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Pir Sabaq"
+        },
+        "population": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "26400"
+        },
+        "vulnerableCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2900"
+        },
+        "urgencyS3": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "type": "literal",
+          "value": "0.759"
+        }
+      },
+      {
+        "areaLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Kheshgi"
+        },
+        "population": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "31500"
+        },
+        "vulnerableCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2600"
+        },
+        "urgencyS3": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "type": "literal",
+          "value": "0.743"
+        }
+      },
+      {
+        "areaLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Misri Banda"
+        },
+        "population": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "21600"
+        },
+        "vulnerableCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1950"
+        },
+        "urgencyS3": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "type": "literal",
+          "value": "0.495"
+        }
+      },
+      {
+        "areaLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Banda Sheikh Ismail"
+        },
+        "population": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "22700"
+        },
+        "vulnerableCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1850"
+        },
+        "urgencyS3": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "type": "literal",
+          "value": "0.438"
+        }
+      },
+      {
+        "areaLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Mughalki"
+        },
+        "population": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "16500"
+        },
+        "vulnerableCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1600"
+        },
+        "urgencyS3": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "type": "literal",
+          "value": "0.475"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,940 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dct="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+>
+  <rdf:Description rdf:nodeID="Ne4afc0dfe2164952aaf2bba8f5e8119c">
+    <rdf:first rdf:resource="http://example.org/floodaid/ontology#Ambulance"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#IsolatedHospital">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Isolated Hospital</rdfs:label>
+    <rdfs:comment xml:lang="en">A hospital located in an area inferred to be a CutOffArea.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/floodaid/ontology#Hospital"/>
+    <owl:equivalentClass rdf:nodeID="Nfe2ef313e53f42e093df0709df1bec1b"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#Low">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/floodaid/ontology#SeverityLevel"/>
+    <rdfs:label xml:lang="en">Low</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#FloodEvent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Flood Event</rdfs:label>
+    <rdfs:comment xml:lang="en">A real or scenario flood event affecting areas and transport links.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2006/time#TemporalEntity"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#fuelRange">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">fuel range (km)</rdfs:label>
+    <rdfs:comment xml:lang="en">Maximum operational range of a vehicle in kilometers.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/floodaid/ontology#Vehicle"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#River">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">River</rdfs:label>
+    <rdfs:comment xml:lang="en">A river or major waterway capable of overflowing during floods.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.opengis.net/ont/geosparql#Feature"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8112190197684a7f8d4a7d0a43aa4d9f">
+    <rdf:first rdf:nodeID="N7b13bce81a7e4162bb8c362ac3629a79"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6b462a43d3cb4fe0b1e3c85ea6ac78f4">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="Nf1c187d993b54f0d838cea243808e033"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#Truck">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Truck</rdfs:label>
+    <rdfs:comment xml:lang="en">A heavy relief truck for carrying bulk supplies.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/floodaid/ontology#Vehicle"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#ReliefTeam">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Relief Team</rdfs:label>
+    <rdfs:comment xml:lang="en">An emergency response team deployed during floods.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N01d54f079b1c42e2842d3ebb202f31d2">
+    <rdf:first rdf:resource="http://example.org/floodaid/ontology#Depot"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#overflowedFrom">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">overflowed from</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a flood event to the river that overflowed.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/floodaid/ontology#FloodEvent"/>
+    <rdfs:range rdf:resource="http://example.org/floodaid/ontology#River"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc427055e35a242ce95120fec708e5588">
+    <rdf:first rdf:resource="http://example.org/floodaid/ontology#Area"/>
+    <rdf:rest rdf:nodeID="Nef102807de74408abbfe20f1758bdba3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#Moderate">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/floodaid/ontology#SeverityLevel"/>
+    <rdfs:label xml:lang="en">Moderate</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#floodLevel">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">flood level (m)</rdfs:label>
+    <rdfs:comment xml:lang="en">Observed or scenario flood water depth in meters.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/floodaid/ontology#FloodObservation"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N70763020f863499d8ca3b480325d47cb">
+    <rdf:first rdf:resource="http://example.org/floodaid/ontology#VulnerableGroup"/>
+    <rdf:rest rdf:nodeID="N9bf57f1e97bc4b0b9981ffab2fb8f00c"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#storedAt">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">stored at</rdfs:label>
+    <rdfs:comment xml:lang="en">Functional link from a supply stock item to the depot where it is stored.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/floodaid/ontology#SupplyItem"/>
+    <rdfs:range rdf:resource="http://example.org/floodaid/ontology#Depot"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#Boat">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Boat</rdfs:label>
+    <rdfs:comment xml:lang="en">A rescue boat capable of navigating flooded zones.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/floodaid/ontology#Vehicle"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#Area">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Area</rdfs:label>
+    <rdfs:comment xml:lang="en">A geographic or administrative area in the flood-relief region.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.opengis.net/ont/geosparql#Feature"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N20808bb2439e401bad5c38da5b75ddd8">
+    <rdf:first rdf:resource="http://example.org/floodaid/ontology#ReliefTeam"/>
+    <rdf:rest rdf:nodeID="N8b0a2ced2a36490c85c57bc6b3ae88bd"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd62a0e2a581c4b94b4c4bd0ab366d588">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="N719817b19a914ff48fc5742ae0adc555"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne87c21cafce34217895e314feabb1417">
+    <rdf:first rdf:nodeID="N823047502bac4b0aaf9d0fe064f01746"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#Bridge">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Bridge</rdfs:label>
+    <rdfs:comment xml:lang="en">A bridge crossing a river or nullah between two areas.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/floodaid/ontology#TransportLink"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#stockQuantity">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">stock quantity</rdfs:label>
+    <rdfs:comment xml:lang="en">Available units of a relief supply item at a depot.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/floodaid/ontology#SupplyItem"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#partOfScenario">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">part of scenario</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a flood event to the flood scenario it belongs to.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/floodaid/ontology#FloodEvent"/>
+    <rdfs:range rdf:resource="http://example.org/floodaid/ontology#FloodScenario"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2a900cbec12a4373881e2b660d2adad3">
+    <rdf:first rdf:nodeID="Nf6b58d91a8e842e5b21ef0d850b6aba1"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#population">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">population</rdfs:label>
+    <rdfs:comment xml:lang="en">Resident population of an area (PBS 2023 Census).</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/floodaid/ontology#Area"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <dct:title xml:lang="en">FloodAid-KR Flood Relief Ontology (T-Box)</dct:title>
+    <dct:description xml:lang="en">OWL 2 T-Box ontology for flood relief planning, road accessibility reasoning, and resource coordination in Nowshera District, Khyber Pakhtunkhwa, Pakistan.</dct:description>
+    <dct:creator>Abdul Rehman, Haseeb Syed, Nohail Faraz (GIKI AI311 Fall 2026)</dct:creator>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionInfo>1.0.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#ReliefFacility">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Relief Facility</rdfs:label>
+    <rdfs:comment xml:lang="en">Any operational relief facility, defined as the union of Shelter, Hospital, and Depot.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/floodaid/ontology#Facility"/>
+    <owl:equivalentClass rdf:nodeID="Na47f35ac3ced49688c385fc097454650"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#nearestShelter">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">nearest shelter</rdfs:label>
+    <rdfs:comment xml:lang="en">Functional link from an area to its primary designated nearest shelter.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/floodaid/ontology#Area"/>
+    <rdfs:range rdf:resource="http://example.org/floodaid/ontology#Shelter"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N066751e55c9e48e8986f1b3ab1935a59">
+    <rdf:first rdf:resource="http://example.org/floodaid/ontology#Boat"/>
+    <rdf:rest rdf:nodeID="Ne4afc0dfe2164952aaf2bba8f5e8119c"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#Ambulance">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Ambulance</rdfs:label>
+    <rdfs:comment xml:lang="en">An emergency medical ambulance.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/floodaid/ontology#Vehicle"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N584fb172e36341feb1ea6dedd6ebd2fa">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:complementOf rdf:resource="http://example.org/floodaid/ontology#BlockedLink"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfc3ba59ce0d84f7c95dfd414a8e21497">
+    <rdf:first rdf:resource="http://example.org/floodaid/ontology#Road"/>
+    <rdf:rest rdf:nodeID="Nd3c65d572cbc461d9bbc482e1e402433"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#OverloadedShelter">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Overloaded Shelter</rdfs:label>
+    <rdfs:comment xml:lang="en">A shelter whose current occupancy exceeds its capacity (inferred via SWRL rule).</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/floodaid/ontology#Shelter"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3771b29786ec44feb3a0b361ff08c67f">
+    <rdf:first rdf:resource="http://example.org/floodaid/ontology#Critical"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#DataSource">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Data Source</rdfs:label>
+    <rdfs:comment xml:lang="en">A provenance record describing the origin and licence of data in the graph.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#Entity"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0d42fa14064c4fcbb9a6e1c2651d136b">
+    <rdf:first rdf:resource="http://example.org/floodaid/ontology#Village"/>
+    <rdf:rest rdf:nodeID="N79b21310308e400b93b11c329289f751"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#Town">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Town</rdfs:label>
+    <rdfs:comment xml:lang="en">An urban or semi-urban town settlement.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/floodaid/ontology#Area"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne0b1d6113fbc4436869d1bf2f606ba90">
+    <rdf:first rdf:resource="http://example.org/floodaid/ontology#HighPriorityArea"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#MedicalTeam">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Medical Team</rdfs:label>
+    <rdfs:comment xml:lang="en">A relief team providing emergency medical care.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/floodaid/ontology#ReliefTeam"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0f6471670d2547c99e8dde2a0b68052b">
+    <rdf:first rdf:resource="http://example.org/floodaid/ontology#Critical"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N79b21310308e400b93b11c329289f751">
+    <rdf:first rdf:resource="http://example.org/floodaid/ontology#Town"/>
+    <rdf:rest rdf:nodeID="Nee2be3e1891a42829eb4964a330c0388"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#vulnerableCount">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">vulnerable count</rdfs:label>
+    <rdfs:comment xml:lang="en">Number of vulnerable individuals in a vulnerable group.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/floodaid/ontology#VulnerableGroup"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc6486ed92dd443c49200f78ef69d1af8">
+    <rdf:first rdf:resource="http://example.org/floodaid/ontology#FloodScenario"/>
+    <rdf:rest rdf:nodeID="N7f167fd9953d47ae83e4c5e5f85ff7b8"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#Facility">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Facility</rdfs:label>
+    <rdfs:comment xml:lang="en">A physical facility relevant to flood relief operations.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.opengis.net/ont/geosparql#Feature"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfe2ef313e53f42e093df0709df1bec1b">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="Ne5b68ff39bba40e2839ebe8b1625be41"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na6b3df1c488f4165b138daef3b35a5f9">
+    <rdf:first rdf:nodeID="N1a15012da49b43cb854318372b5ee9c7"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7f167fd9953d47ae83e4c5e5f85ff7b8">
+    <rdf:first rdf:resource="http://example.org/floodaid/ontology#FloodEvent"/>
+    <rdf:rest rdf:nodeID="N5dc62cd9a2044ee983dd7bdafb85def1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#VulnerableGroup">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Vulnerable Group</rdfs:label>
+    <rdfs:comment xml:lang="en">A vulnerable population group (e.g., elderly, children, disabled) residing in an area.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1ffa9e606fc347aabc27b94b587b6538">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="Nfbdcd53d53f54e4eafd461bcc5fec9a5"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#High">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/floodaid/ontology#SeverityLevel"/>
+    <rdfs:label xml:lang="en">High</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne3f514f32e384dd58094581f60b87ad3">
+    <rdf:first rdf:resource="http://example.org/floodaid/ontology#Area"/>
+    <rdf:rest rdf:nodeID="Nf287e64e273c43c5925354b8e509db78"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#Shelter">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Shelter</rdfs:label>
+    <rdfs:comment xml:lang="en">A designated or candidate emergency relief shelter (e.g., school, community hall).</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/floodaid/ontology#Facility"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.opengis.net/ont/geosparql#Feature">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">GeoSPARQL Feature</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf1c187d993b54f0d838cea243808e033">
+    <rdf:first rdf:resource="http://example.org/floodaid/ontology#MedicalTeam"/>
+    <rdf:rest rdf:nodeID="N682845c200e4449dae5b57c37469079f"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#carries">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">carries</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a vehicle to a supply item it carries.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/floodaid/ontology#Vehicle"/>
+    <rdfs:range rdf:resource="http://example.org/floodaid/ontology#SupplyItem"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#Settlement">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Settlement</rdfs:label>
+    <rdfs:comment xml:lang="en">A populated settlement, defined as the union of Village and Town.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/floodaid/ontology#Area"/>
+    <owl:equivalentClass rdf:nodeID="N5c219bb6819743c38cd6a0cd7f9639a7"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0198729f396c4e5b8a0cb4b58d17061f">
+    <rdf:first rdf:resource="http://example.org/floodaid/ontology#TransportLink"/>
+    <rdf:rest rdf:nodeID="N1ea86da24d754e74971d6686e0bdcd33"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N94885650112043dc8853b516b34215cd">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/floodaid/ontology#hasRoadAccess"/>
+    <owl:allValuesFrom rdf:resource="http://example.org/floodaid/ontology#BlockedLink"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N65e480ffa0cc4649bc2ce4cdee2c7e9b">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="N6af7c0182bc54ec989f2d18dd485465c"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#WellConnectedArea">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Well-Connected Area</rdfs:label>
+    <rdfs:comment xml:lang="en">An area served by at least two distinct transport links.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/floodaid/ontology#Area"/>
+    <owl:equivalentClass rdf:nodeID="N735eedf7a91f4444b51b590e8d1ccd4f"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf6b58d91a8e842e5b21ef0d850b6aba1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/floodaid/ontology#hasRoadAccess"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onClass rdf:resource="http://example.org/floodaid/ontology#TransportLink"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#partOf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+    <rdfs:label xml:lang="en">part of</rdfs:label>
+    <rdfs:comment xml:lang="en">Transitive administrative containment (e.g., Village partOf UnionCouncil partOf District).</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/floodaid/ontology#Area"/>
+    <rdfs:range rdf:resource="http://example.org/floodaid/ontology#Area"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#BlockedLink">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Blocked Link</rdfs:label>
+    <rdfs:comment xml:lang="en">A transport link that is blocked by at least one flood event.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/floodaid/ontology#TransportLink"/>
+    <owl:equivalentClass rdf:nodeID="N1ffa9e606fc347aabc27b94b587b6538"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#connects">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">connects</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a transport link (road or bridge) to an area it connects.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/floodaid/ontology#TransportLink"/>
+    <rdfs:range rdf:resource="http://example.org/floodaid/ontology#Area"/>
+    <owl:inverseOf rdf:resource="http://example.org/floodaid/ontology#hasRoadAccess"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#affectedBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">affected by</rdfs:label>
+    <rdfs:comment xml:lang="en">Links an area to a flood event affecting it.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/floodaid/ontology#Area"/>
+    <rdfs:range rdf:resource="http://example.org/floodaid/ontology#FloodEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#hasVulnerableGroup">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has vulnerable group</rdfs:label>
+    <rdfs:comment xml:lang="en">Links an area to a vulnerable population group located there.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/floodaid/ontology#Area"/>
+    <rdfs:range rdf:resource="http://example.org/floodaid/ontology#VulnerableGroup"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#AccessibleArea">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Accessible Area</rdfs:label>
+    <rdfs:comment xml:lang="en">An area with at least one open transport link.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/floodaid/ontology#Area"/>
+    <owl:equivalentClass rdf:nodeID="Nd62a0e2a581c4b94b4c4bd0ab366d588"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#urgencyScore">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">urgency score</rdfs:label>
+    <rdfs:comment xml:lang="en">Normalized flood relief urgency score in [0.0, 1.0].</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/floodaid/ontology#Area"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7285ab4cfb25424e8dbba1ea0b24bf01">
+    <rdf:first rdf:nodeID="N467b84d0e31b4e12a415eadc65e639cf"/>
+    <rdf:rest rdf:nodeID="N94dc70fc98bb486783d99db3dcb74ed9"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6493c592f650419c9c5b0c2f55439d37">
+    <rdf:first rdf:resource="http://example.org/floodaid/ontology#Shelter"/>
+    <rdf:rest rdf:nodeID="N64739f2845014374961be67776bd23c4"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/ns/sosa/Observation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">SOSA Observation</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#NeedsAlternativeShelter">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Needs Alternative Shelter</rdfs:label>
+    <rdfs:comment xml:lang="en">A CutOffArea whose nearestShelter is an OverloadedShelter (inferred via SWRL rule).</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/floodaid/ontology#CutOffArea"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#Hospital">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Hospital</rdfs:label>
+    <rdfs:comment xml:lang="en">A medical hospital or health facility.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/floodaid/ontology#Facility"/>
+    <owl:equivalentClass rdf:resource="http://schema.org/Hospital"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#blockedBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">blocked by</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a transport link to a flood event that renders it impassable.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/floodaid/ontology#TransportLink"/>
+    <rdfs:range rdf:resource="http://example.org/floodaid/ontology#FloodEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#lengthKm">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">length (km)</rdfs:label>
+    <rdfs:comment xml:lang="en">Physical length of a road or bridge link in kilometers.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/floodaid/ontology#TransportLink"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N26e1ceea4b0a42a19d3e8c11f52e5af5">
+    <rdf:first rdf:resource="http://example.org/floodaid/ontology#High"/>
+    <rdf:rest rdf:nodeID="N0f6471670d2547c99e8dde2a0b68052b"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N467b84d0e31b4e12a415eadc65e639cf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/floodaid/ontology#hasRoadAccess"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/floodaid/ontology#TransportLink"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#hasSeverity">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">has severity</rdfs:label>
+    <rdfs:comment xml:lang="en">Functional link from a flood event to its enumerated SeverityLevel.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/floodaid/ontology#FloodEvent"/>
+    <rdfs:range rdf:resource="http://example.org/floodaid/ontology#SeverityLevel"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#SingleAccessArea">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Single-Access Area</rdfs:label>
+    <rdfs:comment xml:lang="en">An area connected by exactly one transport link (high cut-off vulnerability).</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/floodaid/ontology#Area"/>
+    <owl:equivalentClass rdf:nodeID="N65e480ffa0cc4649bc2ce4cdee2c7e9b"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne5b68ff39bba40e2839ebe8b1625be41">
+    <rdf:first rdf:resource="http://example.org/floodaid/ontology#Hospital"/>
+    <rdf:rest rdf:nodeID="Ne87c21cafce34217895e314feabb1417"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#isSynthetic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">is synthetic</rdfs:label>
+    <rdfs:comment xml:lang="en">Provenance flag marking operational overlay values synthesized for scenarios.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#SeverityLevel">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Severity Level</rdfs:label>
+    <rdfs:comment xml:lang="en">Enumerated flood severity level: Low, Moderate, High, or Critical.</rdfs:comment>
+    <owl:equivalentClass rdf:nodeID="Na0848231d619492aa2b09c5b993288b6"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#SupplyItem">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Supply Item</rdfs:label>
+    <rdfs:comment xml:lang="en">A relief supply stock item (e.g., food packs, tents, medicine) stored at a depot.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N64739f2845014374961be67776bd23c4">
+    <rdf:first rdf:resource="http://example.org/floodaid/ontology#Hospital"/>
+    <rdf:rest rdf:nodeID="N42ae1f7d48c8484fbfd045c6ff211bdd"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#Road">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Road</rdfs:label>
+    <rdfs:comment xml:lang="en">A road segment connecting two areas.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/floodaid/ontology#TransportLink"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#operatesVehicle">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
+    <rdfs:label xml:lang="en">operates vehicle</rdfs:label>
+    <rdfs:comment xml:lang="en">Inverse-functional link from a relief team to a vehicle it operates (each vehicle has at most one operating team).</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/floodaid/ontology#ReliefTeam"/>
+    <rdfs:range rdf:resource="http://example.org/floodaid/ontology#Vehicle"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#observationOf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">observation of</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a flood observation to the area where flood depth was measured.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/floodaid/ontology#FloodObservation"/>
+    <rdfs:range rdf:resource="http://example.org/floodaid/ontology#Area"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#basedAt">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">based at</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a vehicle to the depot where it is stationed.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/floodaid/ontology#Vehicle"/>
+    <rdfs:range rdf:resource="http://example.org/floodaid/ontology#Depot"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2003/01/geo/wgs84_pos#long">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#exactMatch">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#Province">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Province</rdfs:label>
+    <rdfs:comment xml:lang="en">A provincial administrative division (e.g., Khyber Pakhtunkhwa).</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/floodaid/ontology#Area"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#HighPriorityArea">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">High-Priority Area</rdfs:label>
+    <rdfs:comment xml:lang="en">An area with an urgencyScore greater than or equal to 0.60.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/floodaid/ontology#Area"/>
+    <owl:equivalentClass rdf:nodeID="N2153a57a80344b81841715dc552e1b6c"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#UnionCouncil">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Union Council</rdfs:label>
+    <rdfs:comment xml:lang="en">An administrative union council subdivision of a tehsil/district.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/floodaid/ontology#Area"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1a15012da49b43cb854318372b5ee9c7">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/floodaid/ontology#blockedBy"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/floodaid/ontology#FloodEvent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#FloodObservation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Flood Observation</rdfs:label>
+    <rdfs:comment xml:lang="en">An observation recording flood water depth at a specific area.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/sosa/Observation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#hasRoadAccess">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has road access</rdfs:label>
+    <rdfs:comment xml:lang="en">Inverse of connects; links an area to a transport link serving it.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/floodaid/ontology#Area"/>
+    <rdfs:range rdf:resource="http://example.org/floodaid/ontology#TransportLink"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#Depot">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Depot</rdfs:label>
+    <rdfs:comment xml:lang="en">A logistics depot or Rescue 1122 station storing relief supplies and vehicles.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/floodaid/ontology#Facility"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#TransportLink">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Transport Link</rdfs:label>
+    <rdfs:comment xml:lang="en">A road or bridge link connecting two areas in the transport network.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.opengis.net/ont/geosparql#Feature"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N343d04ca4d5d47b7bbff956fb1e055ef">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/floodaid/ontology#hasRoadAccess"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="http://example.org/floodaid/ontology#TransportLink"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8b0a2ced2a36490c85c57bc6b3ae88bd">
+    <rdf:first rdf:resource="http://example.org/floodaid/ontology#SupplyItem"/>
+    <rdf:rest rdf:nodeID="Nc6486ed92dd443c49200f78ef69d1af8"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#Village">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Village</rdfs:label>
+    <rdfs:comment xml:lang="en">A rural village settlement within a union council.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/floodaid/ontology#Area"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nef102807de74408abbfe20f1758bdba3">
+    <rdf:first rdf:nodeID="N3829de56545e4bb4bf046f44d7c3b3fa"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3829de56545e4bb4bf046f44d7c3b3fa">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/floodaid/ontology#urgencyScore"/>
+    <owl:someValuesFrom rdf:nodeID="N978220ab200444e8b067b4e0e1047aa4"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9abc3de54ea247ecbe658edf3e511e7e">
+    <rdf:first rdf:resource="http://example.org/floodaid/ontology#Vehicle"/>
+    <rdf:rest rdf:nodeID="N20808bb2439e401bad5c38da5b75ddd8"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1da5c9f0d71d4663ab342967912910f3">
+    <rdf:first rdf:resource="http://example.org/floodaid/ontology#Facility"/>
+    <rdf:rest rdf:nodeID="Nd0cefbc1606d4dd88845432473c4a3b1"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N823047502bac4b0aaf9d0fe064f01746">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/floodaid/ontology#locatedIn"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/floodaid/ontology#CutOffArea"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na20b06c5d5d449e08851fdf696071fc6">
+    <rdf:first rdf:resource="http://example.org/floodaid/ontology#Truck"/>
+    <rdf:rest rdf:nodeID="N066751e55c9e48e8986f1b3ab1935a59"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#travelTime">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">travel time (min)</rdfs:label>
+    <rdfs:comment xml:lang="en">Normal travel time along a transport link in minutes.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/floodaid/ontology#TransportLink"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N682845c200e4449dae5b57c37469079f">
+    <rdf:first rdf:resource="http://example.org/floodaid/ontology#RescueTeam"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N74a11b2d9dbd4228aab680bc754cfd66">
+    <rdf:first rdf:resource="http://example.org/floodaid/ontology#Hospital"/>
+    <rdf:rest rdf:nodeID="N01d54f079b1c42e2842d3ebb202f31d2"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/source">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nee2be3e1891a42829eb4964a330c0388">
+    <rdf:first rdf:resource="http://example.org/floodaid/ontology#UnionCouncil"/>
+    <rdf:rest rdf:nodeID="Nc4f3036a300f45caa6302de65e048be2"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4ee85081bfe3492d9c9d1ba7f1017dab">
+    <rdf:first rdf:resource="http://example.org/floodaid/ontology#Low"/>
+    <rdf:rest rdf:nodeID="Nf8c96e7b6bc745fc999531b584e85a98"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#occupancy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">occupancy</rdfs:label>
+    <rdfs:comment xml:lang="en">Current number of displaced persons occupying a shelter.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/floodaid/ontology#Shelter"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6af7c0182bc54ec989f2d18dd485465c">
+    <rdf:first rdf:resource="http://example.org/floodaid/ontology#Area"/>
+    <rdf:rest rdf:nodeID="N2a900cbec12a4373881e2b660d2adad3"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N75f009659efb43acb519d36238a0d556">
+    <rdf:first rdf:resource="http://example.org/floodaid/ontology#Area"/>
+    <rdf:rest rdf:nodeID="Nf29d0b1c41644a3897a69634ae11b89d"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf8c96e7b6bc745fc999531b584e85a98">
+    <rdf:first rdf:resource="http://example.org/floodaid/ontology#Moderate"/>
+    <rdf:rest rdf:nodeID="N26e1ceea4b0a42a19d3e8c11f52e5af5"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf91c0b96219f46e09db73fb5e838e201">
+    <rdf:first rdf:resource="http://example.org/floodaid/ontology#CutOffArea"/>
+    <rdf:rest rdf:nodeID="Ne0b1d6113fbc4436869d1bf2f606ba90"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#servedBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">served by</rdfs:label>
+    <rdfs:comment xml:lang="en">Inverse of assignedTo; links an area to a relief team serving it.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/floodaid/ontology#Area"/>
+    <rdfs:range rdf:resource="http://example.org/floodaid/ontology#ReliefTeam"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#District">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">District</rdfs:label>
+    <rdfs:comment xml:lang="en">An administrative district (e.g., Nowshera District).</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/floodaid/ontology#Area"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfbdcd53d53f54e4eafd461bcc5fec9a5">
+    <rdf:first rdf:resource="http://example.org/floodaid/ontology#TransportLink"/>
+    <rdf:rest rdf:nodeID="Na6b3df1c488f4165b138daef3b35a5f9"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#OpenLink">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Open Link</rdfs:label>
+    <rdfs:comment xml:lang="en">A transport link that is not a BlockedLink (open for relief traffic).</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/floodaid/ontology#TransportLink"/>
+    <owl:equivalentClass rdf:nodeID="N1940b4e71238488888c631bf41b4fd78"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#CutOffArea">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Cut-Off Area</rdfs:label>
+    <rdfs:comment xml:lang="en">An area that has road access links, all of which are BlockedLinks.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/floodaid/ontology#Area"/>
+    <owl:equivalentClass rdf:nodeID="N21db7fbad7cb402494eafaea64ca9194"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nee8d6a8eeb86469097885db7c06d5858">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="Nfc3ba59ce0d84f7c95dfd414a8e21497"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb6afd6bcc0d34724aca302074e7d8b89">
+    <rdf:first rdf:resource="http://example.org/floodaid/ontology#SeverityLevel"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/ns/prov#wasDerivedFrom">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#FloodScenario">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Flood Scenario</rdfs:label>
+    <rdfs:comment xml:lang="en">A named flood scenario (S1-S6) encapsulating flood events and blockages.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd3c65d572cbc461d9bbc482e1e402433">
+    <rdf:first rdf:resource="http://example.org/floodaid/ontology#Bridge"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5a837fdb16e74b5c87cde6a71a7e4d7d">
+    <rdf:first rdf:resource="http://example.org/floodaid/ontology#Low"/>
+    <rdf:rest rdf:nodeID="Nf56f1e9e54a34ff8bb009e71beff7284"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N40ba9bac8f4d46d3ac8028c6d169c938">
+    <rdf:first rdf:resource="http://example.org/floodaid/ontology#Area"/>
+    <rdf:rest rdf:nodeID="N7285ab4cfb25424e8dbba1ea0b24bf01"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc7f3d2d7968f453383d2c7c064513186">
+    <rdf:first rdf:resource="http://example.org/floodaid/ontology#Province"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na47f35ac3ced49688c385fc097454650">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="Nbc795a6c3edd45de86fddcb220fdcb49"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd60261ce94964f74b5d4c5a971057376">
+    <rdf:first rdf:resource="http://example.org/floodaid/ontology#Village"/>
+    <rdf:rest rdf:nodeID="Na337114f4ff847bc9e2c2246b94ff690"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na337114f4ff847bc9e2c2246b94ff690">
+    <rdf:first rdf:resource="http://example.org/floodaid/ontology#Town"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#RescueTeam">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Rescue Team</rdfs:label>
+    <rdfs:comment xml:lang="en">A search-and-rescue or evacuation team.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/floodaid/ontology#ReliefTeam"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2153a57a80344b81841715dc552e1b6c">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="Nc427055e35a242ce95120fec708e5588"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#Critical">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/floodaid/ontology#SeverityLevel"/>
+    <rdfs:label xml:lang="en">Critical</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf29d0b1c41644a3897a69634ae11b89d">
+    <rdf:first rdf:resource="http://example.org/floodaid/ontology#River"/>
+    <rdf:rest rdf:nodeID="N1da5c9f0d71d4663ab342967912910f3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#assignedTo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">assigned to</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a relief team to an area it is currently assigned to serve.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/floodaid/ontology#ReliefTeam"/>
+    <rdfs:range rdf:resource="http://example.org/floodaid/ontology#Area"/>
+    <owl:inverseOf rdf:resource="http://example.org/floodaid/ontology#servedBy"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5afa7ff71af24cff8c3da2dfbfcc2d93">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+    <owl:distinctMembers rdf:nodeID="N5a837fdb16e74b5c87cde6a71a7e4d7d"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N94dc70fc98bb486783d99db3dcb74ed9">
+    <rdf:first rdf:nodeID="N94885650112043dc8853b516b34215cd"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na0848231d619492aa2b09c5b993288b6">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:oneOf rdf:nodeID="N4ee85081bfe3492d9c9d1ba7f1017dab"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/description">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#Vehicle">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Vehicle</rdfs:label>
+    <rdfs:comment xml:lang="en">A relief vehicle used to transport teams or supplies.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1ea86da24d754e74971d6686e0bdcd33">
+    <rdf:first rdf:nodeID="N584fb172e36341feb1ea6dedd6ebd2fa"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#capacity">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">capacity</rdfs:label>
+    <rdfs:comment xml:lang="en">Maximum capacity of a shelter (persons) or vehicle (kg/persons); functional.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N42ae1f7d48c8484fbfd045c6ff211bdd">
+    <rdf:first rdf:resource="http://example.org/floodaid/ontology#Depot"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2003/01/geo/wgs84_pos#lat">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd0cefbc1606d4dd88845432473c4a3b1">
+    <rdf:first rdf:resource="http://example.org/floodaid/ontology#TransportLink"/>
+    <rdf:rest rdf:nodeID="N9abc3de54ea247ecbe658edf3e511e7e"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N97192626ede549b08df73247d8c7b3bb">
+    <rdf:first rdf:resource="http://example.org/floodaid/ontology#High"/>
+    <rdf:rest rdf:nodeID="N3771b29786ec44feb3a0b361ff08c67f"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7b13bce81a7e4162bb8c362ac3629a79">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/floodaid/ontology#hasRoadAccess"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/floodaid/ontology#OpenLink"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#PriorityCutOffArea">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Priority Cut-Off Area</rdfs:label>
+    <rdfs:comment xml:lang="en">An area that is both a CutOffArea and a HighPriorityArea.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/floodaid/ontology#CutOffArea"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/floodaid/ontology#HighPriorityArea"/>
+    <owl:equivalentClass rdf:nodeID="N2bd622c1580c4557b8b40de469eba0b8"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd36f5d9a15e345eba336ce35b8765a4a">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="N6493c592f650419c9c5b0c2f55439d37"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2006/time#TemporalEntity">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">OWL-Time Temporal Entity</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N978220ab200444e8b067b4e0e1047aa4">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <owl:withRestrictions rdf:nodeID="N2e69fe4b8ca646a4813bc313731a8268"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#locatedIn">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">located in</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a facility to the area in which it is situated.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/floodaid/ontology#Facility"/>
+    <rdfs:range rdf:resource="http://example.org/floodaid/ontology#Area"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N21db7fbad7cb402494eafaea64ca9194">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="N40ba9bac8f4d46d3ac8028c6d169c938"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5dc62cd9a2044ee983dd7bdafb85def1">
+    <rdf:first rdf:resource="http://example.org/floodaid/ontology#FloodObservation"/>
+    <rdf:rest rdf:nodeID="N70763020f863499d8ca3b480325d47cb"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1940b4e71238488888c631bf41b4fd78">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="N0198729f396c4e5b8a0cb4b58d17061f"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N719817b19a914ff48fc5742ae0adc555">
+    <rdf:first rdf:resource="http://example.org/floodaid/ontology#Area"/>
+    <rdf:rest rdf:nodeID="N8112190197684a7f8d4a7d0a43aa4d9f"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbc795a6c3edd45de86fddcb220fdcb49">
+    <rdf:first rdf:resource="http://example.org/floodaid/ontology#Shelter"/>
+    <rdf:rest rdf:nodeID="N74a11b2d9dbd4228aab680bc754cfd66"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#closeMatch">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc4f3036a300f45caa6302de65e048be2">
+    <rdf:first rdf:resource="http://example.org/floodaid/ontology#District"/>
+    <rdf:rest rdf:nodeID="Nc7f3d2d7968f453383d2c7c064513186"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://schema.org/Hospital">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Schema.org Hospital</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf2add38ed8f0493ebddd2595a83e2a9f">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="N0d42fa14064c4fcbb9a6e1c2651d136b"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2bd622c1580c4557b8b40de469eba0b8">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="Nf91c0b96219f46e09db73fb5e838e201"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd03a26c4395747d2a0b4af6db5d8bf52">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="Na20b06c5d5d449e08851fdf696071fc6"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/license">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/ontology#isBlocked">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="en">is blocked</rdfs:label>
+    <rdfs:comment xml:lang="en">Boolean flag indicating whether a transport link is blocked in a scenario.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://example.org/floodaid/ontology#TransportLink"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5c219bb6819743c38cd6a0cd7f9639a7">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="Nd60261ce94964f74b5d4c5a971057376"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9b42a75e94014262a752dd11c78aa0d2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="N75f009659efb43acb519d36238a0d556"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf287e64e273c43c5925354b8e509db78">
+    <rdf:first rdf:nodeID="N343d04ca4d5d47b7bbff956fb1e055ef"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2e69fe4b8ca646a4813bc313731a8268">
+    <rdf:first rdf:nodeID="N90b9208ea44a4d4a904b1efd125732e0"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N735eedf7a91f4444b51b590e8d1ccd4f">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="Ne3f514f32e384dd58094581f60b87ad3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/ns/prov#Entity">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">PROV-O Entity</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf56f1e9e54a34ff8bb009e71beff7284">
+    <rdf:first rdf:resource="http://example.org/floodaid/ontology#Moderate"/>
+    <rdf:rest rdf:nodeID="N97192626ede549b08df73247d8c7b3bb"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9bf57f1e97bc4b0b9981ffab2fb8f00c">
+    <rdf:first rdf:resource="http://example.org/floodaid/ontology#DataSource"/>
+    <rdf:rest rdf:nodeID="Nb6afd6bcc0d34724aca302074e7d8b89"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/title">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N90b9208ea44a4d4a904b1efd125732e0">
+    <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.60</xsd:minInclusive>
+  </rdf:Description>
+</rdf:RDF>

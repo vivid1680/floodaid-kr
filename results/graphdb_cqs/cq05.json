@@ -1,0 +1,341 @@
+{
+  "head": {
+    "vars": [
+      "depotLabel",
+      "supplyLabel",
+      "stockQuantity",
+      "vehicleLabel",
+      "vehicleClass",
+      "fuelRange",
+      "capacity"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "depotLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Rescue 1122 Nowshera HQ & Junction Depot"
+        },
+        "supplyLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Emergency Food Packs (Nowshera HQ)"
+        },
+        "stockQuantity": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2400"
+        },
+        "vehicleLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Rescue 1122 Ambulance A1"
+        },
+        "vehicleClass": {
+          "type": "uri",
+          "value": "http://example.org/floodaid/ontology#Ambulance"
+        },
+        "fuelRange": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "type": "literal",
+          "value": "300.0"
+        },
+        "capacity": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "4"
+        }
+      },
+      {
+        "depotLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Rescue 1122 Nowshera HQ & Junction Depot"
+        },
+        "supplyLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Emergency Food Packs (Nowshera HQ)"
+        },
+        "stockQuantity": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2400"
+        },
+        "vehicleLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Rescue Truck NWS-01"
+        },
+        "vehicleClass": {
+          "type": "uri",
+          "value": "http://example.org/floodaid/ontology#Truck"
+        },
+        "fuelRange": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "type": "literal",
+          "value": "420.0"
+        },
+        "capacity": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "5000"
+        }
+      },
+      {
+        "depotLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Rescue 1122 Nowshera HQ & Junction Depot"
+        },
+        "supplyLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Emergency Food Packs (Nowshera HQ)"
+        },
+        "stockQuantity": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2400"
+        },
+        "vehicleLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Rescue Truck NWS-02"
+        },
+        "vehicleClass": {
+          "type": "uri",
+          "value": "http://example.org/floodaid/ontology#Truck"
+        },
+        "fuelRange": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "type": "literal",
+          "value": "380.0"
+        },
+        "capacity": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "5000"
+        }
+      },
+      {
+        "depotLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "PDMA Jehangira East Relief Depot"
+        },
+        "supplyLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Emergency Food Packs (Jehangira)"
+        },
+        "stockQuantity": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1500"
+        },
+        "vehicleLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "PDMA Truck JEH-01"
+        },
+        "vehicleClass": {
+          "type": "uri",
+          "value": "http://example.org/floodaid/ontology#Truck"
+        },
+        "fuelRange": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "type": "literal",
+          "value": "400.0"
+        },
+        "capacity": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "4500"
+        }
+      },
+      {
+        "depotLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Rescue 1122 Pabbi Relief Depot"
+        },
+        "supplyLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Emergency Food Packs (Pabbi)"
+        },
+        "stockQuantity": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1200"
+        },
+        "vehicleLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Relief Truck PAB-01"
+        },
+        "vehicleClass": {
+          "type": "uri",
+          "value": "http://example.org/floodaid/ontology#Truck"
+        },
+        "fuelRange": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "type": "literal",
+          "value": "350.0"
+        },
+        "capacity": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "4000"
+        }
+      },
+      {
+        "depotLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Rescue 1122 Pabbi Relief Depot"
+        },
+        "supplyLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Emergency Food Packs (Pabbi)"
+        },
+        "stockQuantity": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1200"
+        },
+        "vehicleLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Rescue 1122 Ambulance A2"
+        },
+        "vehicleClass": {
+          "type": "uri",
+          "value": "http://example.org/floodaid/ontology#Ambulance"
+        },
+        "fuelRange": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "type": "literal",
+          "value": "280.0"
+        },
+        "capacity": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "4"
+        }
+      },
+      {
+        "depotLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Rescue 1122 Nowshera HQ & Junction Depot"
+        },
+        "supplyLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Emergency Medical Kits (Nowshera HQ)"
+        },
+        "stockQuantity": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "600"
+        },
+        "vehicleLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Rescue 1122 Ambulance A1"
+        },
+        "vehicleClass": {
+          "type": "uri",
+          "value": "http://example.org/floodaid/ontology#Ambulance"
+        },
+        "fuelRange": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "type": "literal",
+          "value": "300.0"
+        },
+        "capacity": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "4"
+        }
+      },
+      {
+        "depotLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Rescue 1122 Nowshera HQ & Junction Depot"
+        },
+        "supplyLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Emergency Medical Kits (Nowshera HQ)"
+        },
+        "stockQuantity": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "600"
+        },
+        "vehicleLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Rescue Truck NWS-01"
+        },
+        "vehicleClass": {
+          "type": "uri",
+          "value": "http://example.org/floodaid/ontology#Truck"
+        },
+        "fuelRange": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "type": "literal",
+          "value": "420.0"
+        },
+        "capacity": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "5000"
+        }
+      },
+      {
+        "depotLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Rescue 1122 Nowshera HQ & Junction Depot"
+        },
+        "supplyLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Emergency Medical Kits (Nowshera HQ)"
+        },
+        "stockQuantity": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "600"
+        },
+        "vehicleLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Rescue Truck NWS-02"
+        },
+        "vehicleClass": {
+          "type": "uri",
+          "value": "http://example.org/floodaid/ontology#Truck"
+        },
+        "fuelRange": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "type": "literal",
+          "value": "380.0"
+        },
+        "capacity": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "5000"
+        }
+      }
+    ]
+  }
+}

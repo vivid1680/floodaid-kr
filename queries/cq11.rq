@@ -1,0 +1,32 @@
+PREFIX fa:    <http://example.org/floodaid/ontology#>
+PREFIX res:   <http://example.org/floodaid/resource/>
+PREFIX gscen: <http://example.org/floodaid/graph/scenario/>
+PREFIX rdfs:  <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX dct:   <http://purl.org/dc/terms/>
+PREFIX owl:   <http://www.w3.org/2002/07/owl#>
+PREFIX skos:  <http://www.w3.org/2004/02/skos/core#>
+PREFIX wgs84: <http://www.w3.org/2003/01/geo/wgs84_pos#>
+PREFIX wd:    <http://www.wikidata.org/entity/>
+PREFIX wdt:   <http://www.wikidata.org/prop/direct/>
+PREFIX dbr:   <http://dbpedia.org/resource/>
+PREFIX dbo:   <http://dbpedia.org/ontology/>
+
+# CQ11 (Federated - Wikidata): Compare our local PBS 2023 Census populations & coordinates
+# of Nowshera towns with Wikidata's recorded values via owl:sameAs.
+# Exercises: SPARQL 1.1 Federated Query (SERVICE <https://query.wikidata.org/sparql>)
+SELECT ?townLabel ?localPop ?localLat ?localLong ?wdEntity ?wdPop ?wdCoord
+WHERE {
+  ?town a fa:Town ;
+        rdfs:label ?townLabel ;
+        fa:population ?localPop ;
+        wgs84:lat ?localLat ;
+        wgs84:long ?localLong ;
+        owl:sameAs ?wdEntity .
+  FILTER(LANG(?townLabel) = "en" && STRSTARTS(STR(?wdEntity), "http://www.wikidata.org/entity/"))
+  SERVICE <https://query.wikidata.org/sparql> {
+    OPTIONAL { ?wdEntity wdt:P1082 ?wdPop . }
+    OPTIONAL { ?wdEntity wdt:P625 ?wdCoord . }
+  }
+}
+ORDER BY DESC(?localPop)
+LIMIT 15

@@ -1,0 +1,121 @@
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix fa: <http://example.org/floodaid/ontology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.org/floodaid/resource/District/attock> a fa:District,
+        owl:NamedIndividual ;
+    rdfs:label "Attock District"@en ;
+    fa:isSynthetic false ;
+    owl:sameAs dbr:Attock_District,
+        wd:Q2283119,
+        <https://sws.geonames.org/1184248/> .
+
+<http://example.org/floodaid/resource/District/charsadda> a fa:District,
+        owl:NamedIndividual ;
+    rdfs:label "Charsadda District"@en ;
+    fa:isSynthetic false ;
+    fa:partOf <http://example.org/floodaid/resource/Province/khyber_pakhtunkhwa> ;
+    owl:sameAs <http://dbpedia.org/resource/Charsadda_District,_Pakistan>,
+        wd:Q2379089,
+        <https://sws.geonames.org/7419051/> .
+
+<http://example.org/floodaid/resource/District/kohat> a fa:District,
+        owl:NamedIndividual ;
+    rdfs:label "Kohat District"@en ;
+    fa:isSynthetic false ;
+    fa:partOf <http://example.org/floodaid/resource/Province/khyber_pakhtunkhwa> ;
+    owl:sameAs dbr:Kohat_District,
+        wd:Q1250340,
+        <https://sws.geonames.org/1173489/> .
+
+<http://example.org/floodaid/resource/District/mardan> a fa:District,
+        owl:NamedIndividual ;
+    rdfs:label "Mardan District"@en ;
+    fa:isSynthetic false ;
+    fa:partOf <http://example.org/floodaid/resource/Province/khyber_pakhtunkhwa> ;
+    owl:sameAs dbr:Mardan_District,
+        wd:Q2379056,
+        <https://sws.geonames.org/1170875/> .
+
+<http://example.org/floodaid/resource/District/nowshera> owl:sameAs dbr:Nowshera_District,
+        wd:Q1585944,
+        <https://sws.geonames.org/7419052/> .
+
+<http://example.org/floodaid/resource/District/peshawar> a fa:District,
+        owl:NamedIndividual ;
+    rdfs:label "Peshawar District"@en ;
+    fa:isSynthetic false ;
+    fa:partOf <http://example.org/floodaid/resource/Province/khyber_pakhtunkhwa> ;
+    owl:sameAs dbr:Peshawar_District,
+        wd:Q549467,
+        <https://sws.geonames.org/1168195/> .
+
+<http://example.org/floodaid/resource/District/swabi> a fa:District,
+        owl:NamedIndividual ;
+    rdfs:label "Swabi District"@en ;
+    fa:isSynthetic false ;
+    fa:partOf <http://example.org/floodaid/resource/Province/khyber_pakhtunkhwa> ;
+    owl:sameAs dbr:Swabi_District,
+        wd:Q281247,
+        <https://sws.geonames.org/7419055/> .
+
+<http://example.org/floodaid/resource/FloodEvent/pakistan_floods_2010> skos:closeMatch dbr:2010_Pakistan_floods,
+        wd:Q333463 .
+
+<http://example.org/floodaid/resource/FloodEvent/pakistan_floods_2022> skos:closeMatch dbr:2022_Pakistan_floods,
+        wd:Q113288859 .
+
+<http://example.org/floodaid/resource/River/bara_river> owl:sameAs dbr:Bara_River,
+        wd:Q4858050,
+        <https://sws.geonames.org/1183377/> .
+
+<http://example.org/floodaid/resource/River/indus_river> owl:sameAs dbr:Indus_River,
+        wd:Q7348,
+        <https://sws.geonames.org/1115007/> .
+
+<http://example.org/floodaid/resource/River/kabul_river> owl:sameAs dbr:Kabul_River,
+        wd:Q8515,
+        <https://sws.geonames.org/1138944/> .
+
+<http://example.org/floodaid/resource/Town/akora_khattak> owl:sameAs dbr:Akora_Khattak,
+        wd:Q2475251,
+        <https://sws.geonames.org/1184752/> .
+
+<http://example.org/floodaid/resource/Town/cherat> owl:sameAs dbr:Cherat,
+        wd:Q3695863,
+        <https://sws.geonames.org/1181327/> .
+
+<http://example.org/floodaid/resource/Town/jehangira> owl:sameAs dbr:Jehangira,
+        wd:Q4159993,
+        <https://sws.geonames.org/1176452/> .
+
+<http://example.org/floodaid/resource/Town/nowshera_city> owl:sameAs <http://dbpedia.org/resource/Nowshera,_Pakistan>,
+        wd:Q2003745,
+        <https://sws.geonames.org/1168864/> .
+
+<http://example.org/floodaid/resource/Town/pabbi> owl:sameAs dbr:Pabbi,
+        wd:Q3045006,
+        <https://sws.geonames.org/1168680/> .
+
+<http://example.org/floodaid/resource/Town/risalpur> owl:sameAs dbr:Risalpur,
+        wd:Q1740709,
+        <https://sws.geonames.org/1448637/> .
+
+<http://example.org/floodaid/resource/Village/azakhel> owl:sameAs wd:Q4832125 .
+
+<http://example.org/floodaid/resource/Village/jalozai> owl:sameAs wd:Q1679782 .
+
+<http://example.org/floodaid/resource/Village/kheshgi> owl:sameAs wd:Q123371532 .
+
+<http://example.org/floodaid/resource/Village/pir_sabaq> owl:sameAs wd:Q31301131 .
+
+<http://example.org/floodaid/resource/Village/ziarat_kaka_sahib> owl:sameAs wd:Q67519843 .
+
+<http://example.org/floodaid/resource/Province/khyber_pakhtunkhwa> owl:sameAs dbr:Khyber_Pakhtunkhwa,
+        wd:Q183314,
+        <https://sws.geonames.org/1168873/> .
+

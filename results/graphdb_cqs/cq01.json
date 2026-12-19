@@ -1,0 +1,77 @@
+{
+  "head": {
+    "vars": [
+      "area",
+      "areaLabel",
+      "population",
+      "blockedLinks"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "area": {
+          "type": "uri",
+          "value": "http://example.org/floodaid/resource/Town/nowshera_kalan"
+        },
+        "areaLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Nowshera Kalan"
+        },
+        "population": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "68400"
+        },
+        "blockedLinks": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "4"
+        }
+      },
+      {
+        "area": {
+          "type": "uri",
+          "value": "http://example.org/floodaid/resource/Village/kheshgi"
+        },
+        "areaLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Kheshgi"
+        },
+        "population": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "31500"
+        },
+        "blockedLinks": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "5"
+        }
+      },
+      {
+        "area": {
+          "type": "uri",
+          "value": "http://example.org/floodaid/resource/Village/pir_sabaq"
+        },
+        "areaLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Pir Sabaq"
+        },
+        "population": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "26400"
+        },
+        "blockedLinks": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "5"
+        }
+      }
+    ]
+  }
+}

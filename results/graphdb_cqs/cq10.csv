@@ -1,0 +1,80 @@
+source,isSynthetic,entityCount
+OpenStreetMap; Wikidata,false,12
+OpenStreetMap Nowshera Road Network (N-5 GT Road),false,9
+OpenStreetMap; PBS 2023 Census (node/13301788545),false,4
+OpenStreetMap; PBS 2023 Census (node/2653607928),false,4
+OpenStreetMap; PBS 2023 Census (node/90536341),false,4
+OpenStreetMap; PBS 2023 Census (node/90551000),false,4
+OpenStreetMap; PBS 2023 Census (node/307527622),false,4
+OpenStreetMap; PBS 2023 Census (way/1145038451),false,4
+OpenStreetMap; PBS 2023 Census (way/72106877),false,4
+OpenStreetMap Nowshera Road Network (Cherat Rd),false,4
+PBS 2023 Census; OpenStreetMap (relation/1995020),false,4
+PDMA KP / OSM (osm:nowshera_school),false,4
+PBS 2023 Census; OpenStreetMap (node/90536341),false,4
+OpenStreetMap; PBS 2023 Census (node/864682613),false,2
+OpenStreetMap; PBS 2023 Census (node/868356907),false,2
+OpenStreetMap Nowshera Road Network (Nizampur Rd),false,2
+OpenStreetMap Nowshera Road Network (North Bank Rd),false,2
+KP Health Dept / OSM (osm:kp_health_nowshera),false,2
+OpenStreetMap Nowshera Road Network (Manki Rd),false,2
+OpenStreetMap; PBS 2023 Census (node/866466041),false,2
+OpenStreetMap; PDMA KP (node/2653607928),false,1
+OpenStreetMap; Rescue 1122 KP (node/307527622),false,1
+OpenStreetMap Nowshera Road Network (Pabbi South Link),false,1
+OpenStreetMap; PBS 2023 Census (node/13301788539),false,1
+OpenStreetMap; PBS 2023 Census (node/8909408241),false,1
+OpenStreetMap Nowshera Road Network (Akora-Misri Banda Bridge),false,1
+OpenStreetMap; PBS 2023 Census (node/8574278151),false,1
+OpenStreetMap Nowshera Road Network (Swabi-Jehangira Rd),false,1
+OpenStreetMap; PBS 2023 Census (node/868379807),false,1
+OpenStreetMap Nowshera Road Network (Kheshgi Bridge),false,1
+OpenStreetMap; PBS 2023 Census (node/8573263259),false,1
+OpenStreetMap Nowshera Road Network (Pir Sabaq Bridge),false,1
+OpenStreetMap Nowshera Road Network (Mardan-Nowshera Rd),false,1
+OpenStreetMap Nowshera Road Network (Pabbi-Charsadda Rd),false,1
+OpenStreetMap; PBS 2023 Census (node/8547975248),false,1
+OpenStreetMap Nowshera Road Network (Nowshera Kalan Link),false,1
+OpenStreetMap; PBS 2023 Census (node/4273483396),false,1
+OpenStreetMap; PBS 2023 Census (node/5736891371),false,1
+OpenStreetMap; PBS 2023 Census (way/253023782),false,1
+OpenStreetMap Nowshera Road Network (Shaidu-Mughalki Link),false,1
+OpenStreetMap; PBS 2023 Census (node/868379829),false,1
+NDMA / PDMA KP 2010 Flood Report,false,1
+NDMA / PDMA KP / USAID Fact Sheet #8 (2022),false,1
+OpenStreetMap (way/319129156),false,1
+OpenStreetMap (node/4273483395),false,1
+OpenStreetMap (way/1232604528),false,1
+OpenStreetMap Nowshera Road Network (GT Road Bypass),false,1
+OpenStreetMap Nowshera Road Network (Cherat Link),false,1
+OpenStreetMap Nowshera Road Network (Pabbi Valley Link),false,1
+OpenStreetMap Nowshera Road Network (M-1 North Link),false,1
+OpenStreetMap Nowshera Road Network (Manki-Cherat Rd),false,1
+OpenStreetMap Nowshera Road Network (Cherat-Nizampur Track),false,1
+OpenStreetMap Nowshera Road Network (Azakhel-Jalozai Rd),false,1
+OpenStreetMap Nowshera Road Network (Indus Bank Rd),false,1
+OpenStreetMap Nowshera Road Network (South Foothills Rd),false,1
+OpenStreetMap Nowshera Road Network (Nowshera Bypass),false,1
+OpenStreetMap Nowshera Road Network (Manki Feeder),false,1
+OpenStreetMap Nowshera Road Network (N-5 Express),false,1
+OpenStreetMap; PBS 2023 Census (way/881964527),false,1
+OpenStreetMap Nowshera Road Network (Nizampur-Khairabad Rd),false,1
+OpenStreetMap Nowshera Road Network (North Floodplain Rd),false,1
+OpenStreetMap Nowshera Road Network (Charsadda-Risalpur Rd),false,1
+OpenStreetMap Nowshera Road Network (Risalpur Rd),false,1
+OpenStreetMap Nowshera Road Network (M-1 Corridor),false,1
+OpenStreetMap Nowshera Road Network (Risalpur-Pir Sabaq Rd),false,1
+OpenStreetMap Nowshera Road Network (Kaka Sahib Link),false,1
+OpenStreetMap Nowshera Road Network (Kaka Sahib Rd),false,1
+OpenStreetMap Nowshera Road Network (Southern Bypass),false,1
+OpenStreetMap Nowshera Road Network (Kabul River East Link),false,1
+OpenStreetMap Nowshera Road Network (Pabbi North Feeder),false,1
+OpenStreetMap Nowshera Road Network (Western Feeder),false,1
+OpenStreetMap; Rescue 1122 KP (node/863716247),false,1
+OpenStreetMap (way/1138062232),false,1
+OpenStreetMap (way/881964527),false,1
+PBS 2023 Census (node/2653607928),false,1
+PBS 2023 Census (node/90536341),false,1
+PBS 2023 Census (node/307527622),false,1
+OpenStreetMap (node/4273483396),false,1
+FloodAid-KR Synthetic Operational Layer (seed=42),true,34

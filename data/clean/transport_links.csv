@@ -1,0 +1,53 @@
+id,class,label_en,area_a,area_b,length_km,travel_time_min,corridor,source,is_synthetic
+road_n5_taru_pabbi,Road,GT Road (N-5): Taru Jabba - Pabbi,taru_jabba,pabbi,6.01,6.0,N-5 GT Road,OpenStreetMap Nowshera Road Network,False
+road_n5_pabbi_azakhel,Road,GT Road (N-5): Pabbi - Azakhel,pabbi,azakhel,10.79,10.8,N-5 GT Road,OpenStreetMap Nowshera Road Network,False
+road_n5_azakhel_amangarh,Road,GT Road (N-5): Azakhel - Amangarh,azakhel,amangarh,11.06,11.1,N-5 GT Road,OpenStreetMap Nowshera Road Network,False
+road_n5_amangarh_nowshera_kalan,Road,GT Road (N-5): Amangarh - Nowshera Kalan,amangarh,nowshera_kalan,5.2,5.7,N-5 GT Road,OpenStreetMap Nowshera Road Network,False
+road_n5_kalan_nowshera,Road,GT Road (N-5): Nowshera Kalan - Nowshera,nowshera_kalan,nowshera_city,1.2,1.6,N-5 GT Road,OpenStreetMap Nowshera Road Network,False
+road_n5_nowshera_akora,Road,GT Road (N-5): Nowshera - Akora Khattak,nowshera_city,akora_khattak,18.87,18.9,N-5 GT Road,OpenStreetMap Nowshera Road Network,False
+road_n5_akora_khairabad,Road,GT Road (N-5): Akora Khattak - Khairabad,akora_khattak,khairabad,2.69,2.9,N-5 GT Road,OpenStreetMap Nowshera Road Network,False
+road_n5_khairabad_shaidu,Road,GT Road (N-5): Khairabad - Shaidu,khairabad,shaidu,4.97,5.4,N-5 GT Road,OpenStreetMap Nowshera Road Network,False
+road_n5_shaidu_jehangira,Road,GT Road (N-5): Shaidu - Jehangira,shaidu,jehangira,3.13,3.4,N-5 GT Road,OpenStreetMap Nowshera Road Network,False
+bridge_kabul_nowshera_risalpur,Bridge,Kabul River Bridge (Nowshera - Risalpur),nowshera_city,risalpur,6.63,8.8,Mardan-Nowshera Rd,OpenStreetMap Nowshera Road Network,False
+bridge_kabul_nowshera_pir_sabaq,Bridge,Kabul River Bridge (Nowshera - Pir Sabaq),nowshera_city,pir_sabaq,6.68,10.0,Pir Sabaq Bridge,OpenStreetMap Nowshera Road Network,False
+bridge_kabul_kheshgi_amangarh,Bridge,Kabul River Bridge (Kheshgi - Amangarh),kheshgi,amangarh,5.99,9.0,Kheshgi Bridge,OpenStreetMap Nowshera Road Network,False
+bridge_kabul_pabbi_banda,Bridge,Kabul River Bridge (Pabbi - Banda Sheikh Ismail),pabbi,banda_sheikh_ismail,8.9,13.3,Pabbi-Charsadda Rd,OpenStreetMap Nowshera Road Network,False
+bridge_kabul_akora_misri,Bridge,Kabul River Bridge (Akora Khattak - Misri Banda),akora_khattak,misri_banda,3.62,5.4,Akora-Misri Banda Bridge,OpenStreetMap Nowshera Road Network,False
+bridge_kabul_jehangira_mughalki,Bridge,Kabul River Bridge (Jehangira - Mughalki),jehangira,mughalki,8.47,11.3,Swabi-Jehangira Rd,OpenStreetMap Nowshera Road Network,False
+bridge_bara_taru_wazir,Bridge,Bara River Bridge (Taru Jabba - Wazir Garhi),taru_jabba,wazir_garhi,5.81,8.7,Pabbi South Link,OpenStreetMap Nowshera Road Network,False
+bridge_kalan_kheshgi,Bridge,Kabul River Foot/Vehicle Bridge (Nowshera Kalan - Kheshgi),nowshera_kalan,kheshgi,9.36,16.0,Nowshera Kalan Link,OpenStreetMap Nowshera Road Network,False
+bridge_manki_nizampur,Bridge,Nizampur Nullah Bridge (Manki Sharif - Nizampur),manki_sharif,nizampur,21.98,29.3,Nizampur Rd,OpenStreetMap Nowshera Road Network,False
+bridge_shaidu_mughalki,Bridge,Kabul River Crossing (Shaidu - Mughalki),shaidu,mughalki,5.38,9.2,Shaidu-Mughalki Link,OpenStreetMap Nowshera Road Network,False
+bridge_pir_sabaq_misri,Bridge,Kalpani Nullah Bridge (Pir Sabaq - Misri Banda),pir_sabaq,misri_banda,9.63,14.4,North Bank Rd,OpenStreetMap Nowshera Road Network,False
+road_m1_banda_kheshgi,Road,North Bank Road: Banda Sheikh Ismail - Kheshgi,banda_sheikh_ismail,kheshgi,16.61,18.1,Charsadda-Risalpur Rd,OpenStreetMap Nowshera Road Network,False
+road_m1_kheshgi_risalpur,Road,Risalpur Link Road: Kheshgi - Risalpur,kheshgi,risalpur,9.8,10.7,Risalpur Rd,OpenStreetMap Nowshera Road Network,False
+road_m1_risalpur_pir_sabaq,Road,North Bank Road: Risalpur - Pir Sabaq,risalpur,pir_sabaq,8.01,9.6,Risalpur-Pir Sabaq Rd,OpenStreetMap Nowshera Road Network,False
+road_m1_misri_mughalki,Road,North Bank Road: Misri Banda - Mughalki,misri_banda,mughalki,4.83,5.8,North Bank Rd,OpenStreetMap Nowshera Road Network,False
+road_m1_risalpur_misri,Road,M-1 Service Road: Risalpur - Misri Banda,risalpur,misri_banda,17.04,15.7,M-1 Corridor,OpenStreetMap Nowshera Road Network,False
+road_pabbi_wazir,Road,Pabbi South Road: Pabbi - Wazir Garhi,pabbi,wazir_garhi,4.52,6.0,Cherat Rd,OpenStreetMap Nowshera Road Network,False
+road_wazir_jalozai,Road,Jalozai Road: Wazir Garhi - Jalozai,wazir_garhi,jalozai,10.61,12.7,Cherat Rd,OpenStreetMap Nowshera Road Network,False
+road_pabbi_jalozai,Road,Pabbi - Jalozai Direct Road,pabbi,jalozai,10.79,12.9,Cherat Rd,OpenStreetMap Nowshera Road Network,False
+road_jalozai_azakhel,Road,Jalozai - Azakhel Link Road,jalozai,azakhel,1.2,1.6,Azakhel-Jalozai Rd,OpenStreetMap Nowshera Road Network,False
+road_jalozai_cherat,Road,Cherat Hill Road: Jalozai - Cherat,jalozai,cherat,9.87,14.8,Cherat Rd,OpenStreetMap Nowshera Road Network,False
+road_azakhel_cherat,Road,Azakhel - Cherat Road,azakhel,cherat,9.87,14.8,Cherat Link,OpenStreetMap Nowshera Road Network,False
+road_cherat_manki,Road,Cherat - Manki Sharif Road,cherat,manki_sharif,8.56,12.8,Manki-Cherat Rd,OpenStreetMap Nowshera Road Network,False
+road_amangarh_manki,Road,Amangarh - Manki Sharif Road,amangarh,manki_sharif,10.01,12.0,Manki Rd,OpenStreetMap Nowshera Road Network,False
+road_nowshera_manki,Road,Nowshera - Manki Sharif Road,nowshera_city,manki_sharif,10.06,12.1,Manki Rd,OpenStreetMap Nowshera Road Network,False
+road_nowshera_kaka,Road,Kaka Sahib Road: Nowshera - Ziarat Kaka Sahib,nowshera_city,ziarat_kaka_sahib,13.48,18.0,Kaka Sahib Rd,OpenStreetMap Nowshera Road Network,False
+road_manki_kaka,Road,Manki Sharif - Ziarat Kaka Sahib Road,manki_sharif,ziarat_kaka_sahib,7.34,9.8,Kaka Sahib Link,OpenStreetMap Nowshera Road Network,False
+road_kaka_akora,Road,Ziarat Kaka Sahib - Akora Khattak Road,ziarat_kaka_sahib,akora_khattak,15.54,20.7,South Foothills Rd,OpenStreetMap Nowshera Road Network,False
+road_kaka_nizampur,Road,Ziarat Kaka Sahib - Nizampur Road,ziarat_kaka_sahib,nizampur,19.3,29.0,Nizampur Rd,OpenStreetMap Nowshera Road Network,False
+road_khairabad_nizampur,Road,Khairabad - Nizampur Road,khairabad,nizampur,29.0,38.7,Nizampur-Khairabad Rd,OpenStreetMap Nowshera Road Network,False
+road_jehangira_nizampur,Road,Jehangira - Nizampur River Road,jehangira,nizampur,30.6,40.8,Indus Bank Rd,OpenStreetMap Nowshera Road Network,False
+road_taru_banda,Road,Taru Jabba - Banda Sheikh Ismail Feeder,taru_jabba,banda_sheikh_ismail,8.79,11.7,Pabbi North Feeder,OpenStreetMap Nowshera Road Network,False
+road_kalan_amangarh_bypass,Road,Nowshera Bypass: Amangarh - Nowshera City,amangarh,nowshera_city,5.99,6.5,Nowshera Bypass,OpenStreetMap Nowshera Road Network,False
+road_kalan_manki,Road,Nowshera Kalan - Manki Sharif Feeder,nowshera_kalan,manki_sharif,9.42,12.6,Manki Feeder,OpenStreetMap Nowshera Road Network,False
+road_pir_sabaq_akora,Road,Pir Sabaq - Akora Khattak Link,pir_sabaq,akora_khattak,12.84,19.3,Kabul River East Link,OpenStreetMap Nowshera Road Network,False
+road_akora_shaidu,Road,Akora Khattak - Shaidu Bypass,akora_khattak,shaidu,4.61,5.0,GT Road Bypass,OpenStreetMap Nowshera Road Network,False
+road_khairabad_jehangira,Road,Khairabad - Jehangira Direct Road,khairabad,jehangira,6.99,7.6,N-5 Express,OpenStreetMap Nowshera Road Network,False
+road_azakhel_wazir,Road,Azakhel - Wazir Garhi Link,azakhel,wazir_garhi,10.61,14.1,Pabbi Valley Link,OpenStreetMap Nowshera Road Network,False
+road_kheshgi_pir_sabaq,Road,Kheshgi - Pir Sabaq North Link,kheshgi,pir_sabaq,15.66,20.9,North Floodplain Rd,OpenStreetMap Nowshera Road Network,False
+road_nowshera_khairabad,Road,Nowshera - Khairabad Southern Bypass,nowshera_city,khairabad,18.51,20.2,Southern Bypass,OpenStreetMap Nowshera Road Network,False
+road_cherat_nizampur,Road,Cherat - Nizampur Mountain Track,cherat,nizampur,20.68,41.4,Cherat-Nizampur Track,OpenStreetMap Nowshera Road Network,False
+road_banda_risalpur,Road,Banda Sheikh Ismail - Risalpur Road,banda_sheikh_ismail,risalpur,25.45,27.8,M-1 North Link,OpenStreetMap Nowshera Road Network,False
+road_taru_jalozai,Road,Taru Jabba - Jalozai Western Feeder,taru_jabba,jalozai,15.91,21.2,Western Feeder,OpenStreetMap Nowshera Road Network,False

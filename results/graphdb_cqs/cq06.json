@@ -1,0 +1,98 @@
+{
+  "head": {
+    "vars": [
+      "scenarioLabel",
+      "cutOffAreas",
+      "affectedPopulation"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "scenarioLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Scenario S3: Severe 2022-Scale Flood"
+        },
+        "cutOffAreas": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "4"
+        },
+        "affectedPopulation": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "125800"
+        }
+      },
+      {
+        "scenarioLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Scenario S5: Severe Flood + Scarce Resources"
+        },
+        "cutOffAreas": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "3"
+        },
+        "affectedPopulation": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "57400"
+        }
+      },
+      {
+        "scenarioLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Scenario S1: Mild Monsoon Rise"
+        },
+        "cutOffAreas": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        },
+        "affectedPopulation": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "-500"
+        }
+      },
+      {
+        "scenarioLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Scenario S2: Moderate Kabul Flood"
+        },
+        "cutOffAreas": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        },
+        "affectedPopulation": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "-500"
+        }
+      },
+      {
+        "scenarioLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Scenario S4: Critical Bridge Failure"
+        },
+        "cutOffAreas": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        },
+        "affectedPopulation": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "-500"
+        }
+      }
+    ]
+  }
+}

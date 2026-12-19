@@ -1,0 +1,215 @@
+{
+  "mode": "python_federated_join",
+  "rows": [
+    {
+      "townLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Nowshera"
+      },
+      "localPop": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "134500"
+      },
+      "localLat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+        "type": "literal",
+        "value": "34.015561"
+      },
+      "localLong": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+        "type": "literal",
+        "value": "71.981283"
+      },
+      "wdEntity": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q2003745"
+      },
+      "wdPop": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+        "type": "literal",
+        "value": "118594"
+      },
+      "wdCoord": {
+        "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type": "literal",
+        "value": "Point(71.974722222 34.015277777)"
+      }
+    },
+    {
+      "townLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Pabbi"
+      },
+      "localPop": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "64800"
+      },
+      "localLat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+        "type": "literal",
+        "value": "34.013374"
+      },
+      "localLong": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+        "type": "literal",
+        "value": "71.780929"
+      },
+      "wdEntity": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q3045006"
+      },
+      "wdPop": {
+        "value": ""
+      },
+      "wdCoord": {
+        "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type": "literal",
+        "value": "Point(71.7975 34.01)"
+      }
+    },
+    {
+      "townLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Jehangira"
+      },
+      "localPop": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "56900"
+      },
+      "localLat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+        "type": "literal",
+        "value": "33.958326"
+      },
+      "localLong": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+        "type": "literal",
+        "value": "72.197153"
+      },
+      "wdEntity": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q4159993"
+      },
+      "wdPop": {
+        "value": ""
+      },
+      "wdCoord": {
+        "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type": "literal",
+        "value": "Point(72.221388888 33.962777777)"
+      }
+    },
+    {
+      "townLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Akora Khattak"
+      },
+      "localPop": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "52400"
+      },
+      "localLat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+        "type": "literal",
+        "value": "33.994682"
+      },
+      "localLong": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+        "type": "literal",
+        "value": "72.147148"
+      },
+      "wdEntity": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q2475251"
+      },
+      "wdPop": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+        "type": "literal",
+        "value": "20157"
+      },
+      "wdCoord": {
+        "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type": "literal",
+        "value": "Point(72.145 33.9925)"
+      }
+    },
+    {
+      "townLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Risalpur"
+      },
+      "localPop": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "44800"
+      },
+      "localLat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+        "type": "literal",
+        "value": "34.064351"
+      },
+      "localLong": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+        "type": "literal",
+        "value": "71.985231"
+      },
+      "wdEntity": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q1740709"
+      },
+      "wdPop": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+        "type": "literal",
+        "value": "36653"
+      },
+      "wdCoord": {
+        "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type": "literal",
+        "value": "Point(71.9989 34.0049)"
+      }
+    },
+    {
+      "townLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Cherat"
+      },
+      "localPop": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "14200"
+      },
+      "localLat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+        "type": "literal",
+        "value": "33.905598"
+      },
+      "localLong": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+        "type": "literal",
+        "value": "71.910690"
+      },
+      "wdEntity": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q3695863"
+      },
+      "wdPop": {
+        "value": ""
+      },
+      "wdCoord": {
+        "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type": "literal",
+        "value": "Point(71.883333333 33.816666666)"
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "name": "cq01",
+    "type": "SELECT",
+    "status": "OK",
+    "count": 3
+  },
+  {
+    "name": "cq02",
+    "type": "SELECT",
+    "status": "OK",
+    "count": 3
+  },
+  {
+    "name": "cq03",
+    "type": "SELECT",
+    "status": "OK",
+    "count": 10
+  },
+  {
+    "name": "cq04",
+    "type": "SELECT",
+    "status": "OK",
+    "count": 8
+  },
+  {
+    "name": "cq05",
+    "type": "SELECT",
+    "status": "OK",
+    "count": 9
+  },
+  {
+    "name": "cq06",
+    "type": "SELECT",
+    "status": "OK",
+    "count": 5
+  },
+  {
+    "name": "cq07",
+    "type": "SELECT",
+    "status": "OK",
+    "count": 6
+  },
+  {
+    "name": "cq08",
+    "type": "SELECT",
+    "status": "OK",
+    "count": 12
+  },
+  {
+    "name": "cq09",
+    "type": "ASK",
+    "status": "OK",
+    "boolean": true
+  },
+  {
+    "name": "cq09_construct",
+    "type": "CONSTRUCT",
+    "status": "OK",
+    "count": 228
+  },
+  {
+    "name": "cq10",
+    "type": "SELECT",
+    "status": "OK",
+    "count": 79
+  },
+  {
+    "name": "cq11",
+    "type": "FEDERATED_WD",
+    "status": "OK",
+    "count": 6
+  },
+  {
+    "name": "cq12",
+    "type": "FEDERATED_WD",
+    "status": "OK",
+    "count": 6
+  },
+  {
+    "name": "cq13",
+    "type": "FEDERATED_DBpedia",
+    "status": "OK",
+    "count": 2
+  }
+]

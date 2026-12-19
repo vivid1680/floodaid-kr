@@ -1,0 +1,258 @@
+{
+  "endpoint": "https://query.wikidata.org/sparql",
+  "result_count": 21,
+  "sample_bindings": [
+    {
+      "typeLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "human settlement"
+      },
+      "count": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "11"
+      }
+    },
+    {
+      "typeLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "village"
+      },
+      "count": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "6"
+      }
+    },
+    {
+      "typeLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "town"
+      },
+      "count": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "5"
+      }
+    },
+    {
+      "typeLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "national park"
+      },
+      "count": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "3"
+      }
+    },
+    {
+      "typeLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "tehsil of Pakistan"
+      },
+      "count": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "3"
+      }
+    },
+    {
+      "typeLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "city"
+      },
+      "count": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "2"
+      }
+    },
+    {
+      "typeLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "cantonment"
+      },
+      "count": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "2"
+      }
+    },
+    {
+      "typeLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "military academy"
+      },
+      "count": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "1"
+      }
+    },
+    {
+      "typeLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "airport"
+      },
+      "count": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "1"
+      }
+    },
+    {
+      "typeLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Dār al-ʿUlūm"
+      },
+      "count": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "1"
+      }
+    },
+    {
+      "typeLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "zoo"
+      },
+      "count": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "1"
+      }
+    },
+    {
+      "typeLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "university"
+      },
+      "count": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "1"
+      }
+    },
+    {
+      "typeLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "private university"
+      },
+      "count": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "1"
+      }
+    },
+    {
+      "typeLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "railway station"
+      },
+      "count": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "1"
+      }
+    },
+    {
+      "typeLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "academic institution"
+      },
+      "count": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "1"
+      }
+    },
+    {
+      "typeLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "wildlife refuge"
+      },
+      "count": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "1"
+      }
+    },
+    {
+      "typeLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "region"
+      },
+      "count": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "1"
+      }
+    },
+    {
+      "typeLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "rural area"
+      },
+      "count": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "1"
+      }
+    },
+    {
+      "typeLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "linguistic region"
+      },
+      "count": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "1"
+      }
+    },
+    {
+      "typeLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "mosque"
+      },
+      "count": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "1"
+      }
+    },
+    {
+      "typeLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "medical school"
+      },
+      "count": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "1"
+      }
+    }
+  ]
+}

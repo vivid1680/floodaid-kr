@@ -1,0 +1,7 @@
+id,label_en,severity,river_id,description,is_synthetic
+S1,Scenario S1: Mild Monsoon Rise,Low,kabul_river,Minor riverbank inundation; all main corridors remain connected.,True
+S2,Scenario S2: Moderate Kabul Flood,Moderate,kabul_river,Low-lying bridges flooded; north-bank villages lose secondary access.,True
+S3,Scenario S3: Severe 2022-Scale Flood,Critical,kabul_river,"Major Kabul River overflow cutting off Pir Sabaq, Kheshgi, and Nowshera Kalan; shelters overloaded.",True
+S4,Scenario S4: Critical Bridge Failure,High,kabul_river,"Targeted failure of Kabul River bridges at Nowshera, Pir Sabaq, and Kheshgi.",True
+S5,Scenario S5: Severe Flood + Scarce Resources,Critical,kabul_river,Severe flood blockages with 50% depot stock & fleet availability.,True
+S6,Scenario S6: Deliberately Inconsistent Validation Test,High,kabul_river,"Intentional SHACL & OWL violations (negative population, Shelter+Hospital, duplicate capacity) to verify validation.",True

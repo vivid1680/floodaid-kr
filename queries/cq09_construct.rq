@@ -1,0 +1,33 @@
+PREFIX fa:    <http://example.org/floodaid/ontology#>
+PREFIX res:   <http://example.org/floodaid/resource/>
+PREFIX gscen: <http://example.org/floodaid/graph/scenario/>
+PREFIX rdfs:  <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX dct:   <http://purl.org/dc/terms/>
+PREFIX owl:   <http://www.w3.org/2002/07/owl#>
+PREFIX skos:  <http://www.w3.org/2004/02/skos/core#>
+PREFIX wgs84: <http://www.w3.org/2003/01/geo/wgs84_pos#>
+PREFIX wd:    <http://www.wikidata.org/entity/>
+PREFIX wdt:   <http://www.wikidata.org/prop/direct/>
+PREFIX dbr:   <http://dbpedia.org/resource/>
+PREFIX dbo:   <http://dbpedia.org/ontology/>
+
+# CQ9 (CONSTRUCT): Extract the passable (non-blocked) road/bridge subgraph for Scenario S3
+# Exercises: SPARQL CONSTRUCT query feeding the route planner
+CONSTRUCT {
+  ?link a ?lcls ;
+        rdfs:label ?linkLabel ;
+        fa:connects ?a ;
+        fa:connects ?b ;
+        fa:travelTime ?tt ;
+        fa:lengthKm ?len .
+}
+WHERE {
+  ?link a ?lcls ;
+        rdfs:label ?linkLabel ;
+        fa:connects ?a ;
+        fa:connects ?b ;
+        fa:travelTime ?tt ;
+        fa:lengthKm ?len .
+  FILTER(?lcls IN (fa:Road, fa:Bridge) && STR(?a) < STR(?b))
+  FILTER NOT EXISTS { GRAPH gscen:S3 { ?link fa:blockedBy ?ev . } }
+}

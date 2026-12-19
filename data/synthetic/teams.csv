@@ -1,0 +1,7 @@
+id,class,label_en,operates_vehicle,assigned_to,is_synthetic
+team_rescue_alpha,RescueTeam,Rescue 1122 Team Alpha,boat_nws_01,nowshera_kalan,True
+team_rescue_bravo,RescueTeam,Rescue 1122 Team Bravo,truck_pabbi_01,pabbi,True
+team_rescue_charlie,RescueTeam,PDMA Rescue Team Charlie,truck_jeh_01,jehangira,True
+team_med_01,MedicalTeam,KP Health Mobile Med-1,amb_nws_01,nowshera_city,True
+team_med_02,MedicalTeam,KP Health Mobile Med-2,amb_pabbi_01,azakhel,True
+team_rescue_delta,RescueTeam,Rescue 1122 Logistics Delta,truck_nws_01,akora_khattak,True

@@ -1,0 +1,278 @@
+{
+  "head": {
+    "vars": [
+      "villageLabel",
+      "ucLabel",
+      "districtLabel",
+      "provinceLabel"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "villageLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Khairabad"
+        },
+        "ucLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Jehangira Tehsil Union Councils"
+        },
+        "districtLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Nowshera District"
+        },
+        "provinceLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Khyber Pakhtunkhwa"
+        }
+      },
+      {
+        "villageLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Misri Banda"
+        },
+        "ucLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Jehangira Tehsil Union Councils"
+        },
+        "districtLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Nowshera District"
+        },
+        "provinceLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Khyber Pakhtunkhwa"
+        }
+      },
+      {
+        "villageLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Mughalki"
+        },
+        "ucLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Jehangira Tehsil Union Councils"
+        },
+        "districtLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Nowshera District"
+        },
+        "provinceLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Khyber Pakhtunkhwa"
+        }
+      },
+      {
+        "villageLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Amangarh"
+        },
+        "ucLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Nowshera Tehsil Union Councils"
+        },
+        "districtLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Nowshera District"
+        },
+        "provinceLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Khyber Pakhtunkhwa"
+        }
+      },
+      {
+        "villageLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Kheshgi"
+        },
+        "ucLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Nowshera Tehsil Union Councils"
+        },
+        "districtLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Nowshera District"
+        },
+        "provinceLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Khyber Pakhtunkhwa"
+        }
+      },
+      {
+        "villageLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Pir Sabaq"
+        },
+        "ucLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Nowshera Tehsil Union Councils"
+        },
+        "districtLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Nowshera District"
+        },
+        "provinceLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Khyber Pakhtunkhwa"
+        }
+      },
+      {
+        "villageLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Ziarat Kaka Sahib"
+        },
+        "ucLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Nowshera Tehsil Union Councils"
+        },
+        "districtLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Nowshera District"
+        },
+        "provinceLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Khyber Pakhtunkhwa"
+        }
+      },
+      {
+        "villageLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Azakhel"
+        },
+        "ucLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Pabbi Tehsil Union Councils"
+        },
+        "districtLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Nowshera District"
+        },
+        "provinceLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Khyber Pakhtunkhwa"
+        }
+      },
+      {
+        "villageLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Banda Sheikh Ismail"
+        },
+        "ucLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Pabbi Tehsil Union Councils"
+        },
+        "districtLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Nowshera District"
+        },
+        "provinceLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Khyber Pakhtunkhwa"
+        }
+      },
+      {
+        "villageLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Jalozai"
+        },
+        "ucLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Pabbi Tehsil Union Councils"
+        },
+        "districtLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Nowshera District"
+        },
+        "provinceLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Khyber Pakhtunkhwa"
+        }
+      },
+      {
+        "villageLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Taru Jabba"
+        },
+        "ucLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Pabbi Tehsil Union Councils"
+        },
+        "districtLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Nowshera District"
+        },
+        "provinceLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Khyber Pakhtunkhwa"
+        }
+      },
+      {
+        "villageLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Wazir Garhi"
+        },
+        "ucLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Pabbi Tehsil Union Councils"
+        },
+        "districtLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Nowshera District"
+        },
+        "provinceLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Khyber Pakhtunkhwa"
+        }
+      }
+    ]
+  }
+}

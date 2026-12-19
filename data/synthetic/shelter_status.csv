@@ -1,0 +1,8 @@
+shelter_id,capacity,occupancy_s1,occupancy_s3,is_synthetic
+shelter_gghs_nowshera_kalan,500,120,640,True
+shelter_gdgc_jalozai,650,90,410,True
+shelter_khairabad_camp,800,150,620,True
+shelter_ghs_pabbi,350,80,470,True
+shelter_ghs_pir_sabaq,280,60,360,True
+shelter_ghs_risalpur,400,50,260,True
+shelter_ghs_jehangira,450,70,310,True

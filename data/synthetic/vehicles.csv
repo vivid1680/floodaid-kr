@@ -1,0 +1,10 @@
+id,class,label_en,based_at,capacity,fuel_range_km,is_synthetic
+truck_nws_01,Truck,Rescue Truck NWS-01,depot_nowshera_hq,5000,420.0,True
+truck_nws_02,Truck,Rescue Truck NWS-02,depot_nowshera_hq,5000,380.0,True
+truck_pabbi_01,Truck,Relief Truck PAB-01,depot_pabbi_station,4000,350.0,True
+truck_jeh_01,Truck,PDMA Truck JEH-01,depot_jehangira_east,4500,400.0,True
+boat_nws_01,Boat,Rescue Boat NWS-B1,depot_nowshera_hq,12,60.0,True
+boat_pabbi_01,Boat,Rescue Boat PAB-B1,depot_pabbi_station,10,55.0,True
+boat_jeh_01,Boat,Rescue Boat JEH-B1,depot_jehangira_east,10,55.0,True
+amb_nws_01,Ambulance,Rescue 1122 Ambulance A1,depot_nowshera_hq,4,300.0,True
+amb_pabbi_01,Ambulance,Rescue 1122 Ambulance A2,depot_pabbi_station,4,280.0,True

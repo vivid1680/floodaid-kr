@@ -1,0 +1,35 @@
+PREFIX fa:    <http://example.org/floodaid/ontology#>
+PREFIX res:   <http://example.org/floodaid/resource/>
+PREFIX gscen: <http://example.org/floodaid/graph/scenario/>
+PREFIX rdfs:  <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX dct:   <http://purl.org/dc/terms/>
+PREFIX owl:   <http://www.w3.org/2002/07/owl#>
+PREFIX skos:  <http://www.w3.org/2004/02/skos/core#>
+PREFIX wgs84: <http://www.w3.org/2003/01/geo/wgs84_pos#>
+PREFIX wd:    <http://www.wikidata.org/entity/>
+PREFIX wdt:   <http://www.wikidata.org/prop/direct/>
+PREFIX dbr:   <http://dbpedia.org/resource/>
+PREFIX dbo:   <http://dbpedia.org/ontology/>
+
+# CQ1: Which areas have ALL road and bridge connections blocked in Scenario S3?
+# Exercises: Closed-World negation (FILTER NOT EXISTS) over named graph gscen:S3
+SELECT DISTINCT ?area ?areaLabel ?population (COUNT(DISTINCT ?link) AS ?blockedLinks)
+WHERE {
+  ?area a ?cls ;
+        rdfs:label ?areaLabel ;
+        fa:population ?population .
+  FILTER(STRSTARTS(STR(?area), "http://example.org/floodaid/resource/"))
+  FILTER(?cls IN (fa:Town, fa:Village) && LANG(?areaLabel) = "en")
+  ?link fa:connects ?area .
+  GRAPH gscen:S3 {
+    ?link fa:blockedBy ?ev .
+  }
+  FILTER NOT EXISTS {
+    ?openLink fa:connects ?area .
+    FILTER NOT EXISTS {
+      GRAPH gscen:S3 { ?openLink fa:blockedBy ?anyEv . }
+    }
+  }
+}
+GROUP BY ?area ?areaLabel ?population
+ORDER BY DESC(?population)

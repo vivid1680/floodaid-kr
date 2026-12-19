@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dct="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:swrl="http://www.w3.org/2003/11/swrl#"
+>
+  <rdf:Description rdf:nodeID="N1cb5bfe3ddd248328b579df731437e6c">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://example.org/floodaid/ontology#Shelter"/>
+    <swrl:argument1 rdf:resource="http://example.org/floodaid/handannotated#s"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ncc936f0f61a74f6eaf781fd676e73bb9">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N1cb5bfe3ddd248328b579df731437e6c"/>
+    <rdf:rest rdf:nodeID="N705e10c350e449e29e7634e80da52c42"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N96998bb7094e4f5c83dc42c14adbd69f">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N25fb8ab5e8cc411a9ac22dac2055f680"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/swrl-rules">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:imports rdf:resource="http://example.org/floodaid/handannotated"/>
+    <dct:title xml:lang="en">FloodAid-KR SWRL Built-in Rules (Protégé SWRLTab / Pellet)</dct:title>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N705e10c350e449e29e7634e80da52c42">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="Nd8fbae66c437412d8c9b566456f9ed87"/>
+    <rdf:rest rdf:nodeID="N938c428b21ce47ea88dadc9308c3ca5b"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/handannotated#o">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N25fb8ab5e8cc411a9ac22dac2055f680">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+    <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#greaterThan"/>
+    <swrl:arguments rdf:nodeID="Nd00add5d64b947c286ecf405c3aad97d"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0491a4cc9951457182467852a2f22ddb">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://example.org/floodaid/ontology#occupancy"/>
+    <swrl:argument1 rdf:resource="http://example.org/floodaid/handannotated#s"/>
+    <swrl:argument2 rdf:resource="http://example.org/floodaid/handannotated#o"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2d598299f84c4cfab0c0e6a78d789bde">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://example.org/floodaid/ontology#OverloadedShelter"/>
+    <swrl:argument1 rdf:resource="http://example.org/floodaid/handannotated#s"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/handannotated#c">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd8fbae66c437412d8c9b566456f9ed87">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://example.org/floodaid/ontology#capacity"/>
+    <swrl:argument1 rdf:resource="http://example.org/floodaid/handannotated#s"/>
+    <swrl:argument2 rdf:resource="http://example.org/floodaid/handannotated#c"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N46f184a5668745cc95bd5fd4dcd9e7a5">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <rdfs:label xml:lang="en">OverloadedShelterRule</rdfs:label>
+    <rdfs:comment xml:lang="en">Classifies any Shelter whose occupancy exceeds its capacity as OverloadedShelter (uses swrlb:greaterThan).</rdfs:comment>
+    <swrl:body rdf:nodeID="Ncc936f0f61a74f6eaf781fd676e73bb9"/>
+    <swrl:head rdf:nodeID="Naee1fcf29e3c438e81a43e654f2c0a3b"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/handannotated#s">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N938c428b21ce47ea88dadc9308c3ca5b">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N0491a4cc9951457182467852a2f22ddb"/>
+    <rdf:rest rdf:nodeID="N96998bb7094e4f5c83dc42c14adbd69f"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N714229a0d6f44316b58a3f27b7285c31">
+    <rdf:first rdf:resource="http://example.org/floodaid/handannotated#c"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Naee1fcf29e3c438e81a43e654f2c0a3b">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N2d598299f84c4cfab0c0e6a78d789bde"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd00add5d64b947c286ecf405c3aad97d">
+    <rdf:first rdf:resource="http://example.org/floodaid/handannotated#o"/>
+    <rdf:rest rdf:nodeID="N714229a0d6f44316b58a3f27b7285c31"/>
+  </rdf:Description>
+</rdf:RDF>

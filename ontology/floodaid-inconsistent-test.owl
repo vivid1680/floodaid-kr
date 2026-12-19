@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dct="http://purl.org/dc/terms/"
+   xmlns:fa="http://example.org/floodaid/ontology#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="http://example.org/floodaid/resource/Bridge/bad_open_and_blocked_bridge">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/floodaid/ontology#Bridge"/>
+    <rdf:type rdf:resource="http://example.org/floodaid/ontology#OpenLink"/>
+    <fa:blockedBy rdf:resource="http://example.org/floodaid/resource/FloodEvent/ev_test_contradiction"/>
+    <rdfs:label xml:lang="en">Contradictory Open-and-Blocked Bridge</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/resource/Facility/bad_shelter_hospital">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/floodaid/ontology#Shelter"/>
+    <rdf:type rdf:resource="http://example.org/floodaid/ontology#Hospital"/>
+    <rdfs:label xml:lang="en">Conflicting Shelter-Hospital Facility</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/inconsistent-test">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:imports rdf:resource="http://example.org/floodaid/ontology"/>
+    <dct:title xml:lang="en">FloodAid-KR Deliberate Inconsistency Test (CP3)</dct:title>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/resource/FloodEvent/ev_test_contradiction">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/floodaid/ontology#FloodEvent"/>
+    <rdfs:label xml:lang="en">Test Flood Event</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/resource/Truck/bad_truck_two_capacities">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/floodaid/ontology#Truck"/>
+    <fa:capacity rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5000</fa:capacity>
+    <fa:capacity rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7500</fa:capacity>
+    <rdfs:label xml:lang="en">Truck with Two Conflicting Capacities</rdfs:label>
+  </rdf:Description>
+</rdf:RDF>

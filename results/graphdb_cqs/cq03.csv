@@ -1,0 +1,11 @@
+areaLabel,population,floodLevel,urgencyScore,vulnerableCount,isCutOff
+Nowshera Kalan,68400,3.16,0.834,4800,Yes
+Pir Sabaq,26400,3.37,0.759,2900,Yes
+Kheshgi,31500,3.06,0.743,2600,Yes
+Pabbi,64800,2.29,0.548,4100,No
+Akora Khattak,52400,2.59,0.547,3400,No
+Nowshera,134500,2.38,0.512,,No
+Amangarh,38200,2.51,0.509,3100,No
+Misri Banda,21600,2.77,0.495,1950,No
+Mughalki,16500,2.68,0.475,1600,No
+Azakhel,35600,1.94,0.452,2400,No

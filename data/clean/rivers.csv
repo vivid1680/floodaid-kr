@@ -1,0 +1,4 @@
+id,label_en,label_ur,wikidata_qid,source,is_synthetic
+kabul_river,Kabul River,دریائے کابل,Q8515,OpenStreetMap; Wikidata,False
+indus_river,Indus River,دریائے سندھ,Q7348,OpenStreetMap; Wikidata,False
+bara_river,Bara River,دریائے باڑہ,Q4858050,OpenStreetMap; Wikidata,False

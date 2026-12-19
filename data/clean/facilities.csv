@@ -1,0 +1,16 @@
+id,class,label_en,located_in,lat,lon,osm_ref,source,is_synthetic
+hosp_qhamc_nowshera,Hospital,Qazi Hussain Ahmed Medical Complex,nowshera_city,34.013881,71.990266,way/1232604528,OpenStreetMap,False
+hosp_dhq_nowshera,Hospital,DHQ Hospital Nowshera,nowshera_kalan,34.010921,71.975374,node/4273483395,OpenStreetMap,False
+hosp_cmh_nowshera,Hospital,CMH Nowshera,nowshera_city,34.001587,71.98471,way/319129156,OpenStreetMap,False
+hosp_thq_pabbi,Hospital,THQ Satellite Hospital Pabbi,pabbi,34.0121,71.7864,osm:kp_health_nowshera,KP Health Dept / OSM,False
+hosp_rhc_akora,Hospital,RHC Hospital Akora Khattak,akora_khattak,33.9961,72.1422,osm:kp_health_nowshera,KP Health Dept / OSM,False
+shelter_gghs_nowshera_kalan,Shelter,Govt Girls High School Nowshera Kalan Shelter,nowshera_kalan,34.011162,71.975063,node/4273483396,OpenStreetMap,False
+shelter_gdgc_jalozai,Shelter,Govt Degree Girls College Jalozai Shelter,jalozai,33.928148,71.81025,way/1138062232,OpenStreetMap,False
+shelter_khairabad_camp,Shelter,Khairabad Emergency Relief Camp,khairabad,33.976079,72.138815,way/881964527,OpenStreetMap,False
+shelter_ghs_pabbi,Shelter,Govt High School Pabbi Shelter,pabbi,34.0145,71.7832,osm:nowshera_school,PDMA KP / OSM,False
+shelter_ghs_pir_sabaq,Shelter,Govt High School Pir Sabaq Shelter,pir_sabaq,34.0265,72.041,osm:nowshera_school,PDMA KP / OSM,False
+shelter_ghs_risalpur,Shelter,Govt High School Risalpur Shelter,risalpur,34.0652,71.988,osm:nowshera_school,PDMA KP / OSM,False
+shelter_ghs_jehangira,Shelter,Govt High School Jehangira Shelter,jehangira,33.9601,72.1995,osm:nowshera_school,PDMA KP / OSM,False
+depot_nowshera_hq,Depot,Rescue 1122 Nowshera HQ & Junction Depot,nowshera_city,34.000228,72.00546,node/863716247,OpenStreetMap; Rescue 1122 KP,False
+depot_pabbi_station,Depot,Rescue 1122 Pabbi Relief Depot,pabbi,34.013374,71.780929,node/307527622,OpenStreetMap; Rescue 1122 KP,False
+depot_jehangira_east,Depot,PDMA Jehangira East Relief Depot,jehangira,33.958326,72.197153,node/2653607928,OpenStreetMap; PDMA KP,False

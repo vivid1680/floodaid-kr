@@ -1,0 +1,374 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dct="http://purl.org/dc/terms/"
+   xmlns:fa="http://example.org/floodaid/ontology#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:swrl="http://www.w3.org/2003/11/swrl#"
+   xmlns:wgs84="http://www.w3.org/2003/01/geo/wgs84_pos#"
+>
+  <rdf:Description rdf:about="http://example.org/floodaid/resource/SupplyItem/food_packs_nowshera">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/floodaid/ontology#SupplyItem"/>
+    <rdfs:label xml:lang="en">Emergency Food Packs</rdfs:label>
+    <fa:storedAt rdf:resource="http://example.org/floodaid/resource/Depot/rescue1122_nowshera_depot"/>
+    <fa:stockQuantity rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1200</fa:stockQuantity>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/resource/Village/pir_sabaq">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/floodaid/ontology#Village"/>
+    <rdf:type rdf:nodeID="N644ca818231f4e0b92f261f8bd3f5e96"/>
+    <rdfs:label xml:lang="en">Pir Sabaq</rdfs:label>
+    <fa:partOf rdf:resource="http://example.org/floodaid/resource/UnionCouncil/pabbi_uc"/>
+    <fa:population rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">18400</fa:population>
+    <fa:urgencyScore rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.74</fa:urgencyScore>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/resource/Road/road_pir_sabaq_north">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/floodaid/ontology#Road"/>
+    <rdfs:label xml:lang="en">Pir Sabaq North Road</rdfs:label>
+    <fa:connects rdf:resource="http://example.org/floodaid/resource/Village/pir_sabaq"/>
+    <fa:blockedBy rdf:resource="http://example.org/floodaid/resource/FloodEvent/ev_s3_kabul"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N425f934c6efa438c8dfe9b729d49024e">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/floodaid/ontology#hasRoadAccess"/>
+    <owl:allValuesFrom rdf:nodeID="Na0aa971f465343d09c94ee30e0afcb96"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9eae9aa528734594a6271623fb652e85">
+    <rdf:first rdf:resource="http://example.org/floodaid/resource/Road/road_gt_jehangira"/>
+    <rdf:rest rdf:nodeID="N326d452372b74502b923a00e1599a1cd"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9ee659121121426daae79d4203d0399c">
+    <rdf:first rdf:resource="http://example.org/floodaid/resource/Road/road_gt_azakhel"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/resource/UnionCouncil/jehangira_uc">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/floodaid/ontology#UnionCouncil"/>
+    <rdfs:label xml:lang="en">Jehangira Union Council</rdfs:label>
+    <fa:partOf rdf:resource="http://example.org/floodaid/resource/District/nowshera"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf2fba13350514285a82c100ceb9ddfe7">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:oneOf rdf:nodeID="N9ee659121121426daae79d4203d0399c"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N326d452372b74502b923a00e1599a1cd">
+    <rdf:first rdf:resource="http://example.org/floodaid/resource/Bridge/bridge_attock_jehangira"/>
+    <rdf:rest rdf:nodeID="N0df8b64c5e8c42f6a1f95ad84da48d16"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/resource/Road/road_gt_azakhel">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/floodaid/ontology#Road"/>
+    <rdf:type rdf:resource="http://example.org/floodaid/ontology#OpenLink"/>
+    <rdfs:label xml:lang="en">GT Road (Azakhel Section)</rdfs:label>
+    <fa:connects rdf:resource="http://example.org/floodaid/resource/Village/azakhel"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/resource/Depot/rescue1122_nowshera_depot">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/floodaid/ontology#Depot"/>
+    <rdfs:label xml:lang="en">Rescue 1122 Nowshera Depot</rdfs:label>
+    <fa:locatedIn rdf:resource="http://example.org/floodaid/resource/Town/jehangira"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/resource/Road/road_gt_jehangira">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/floodaid/ontology#Road"/>
+    <rdf:type rdf:resource="http://example.org/floodaid/ontology#OpenLink"/>
+    <rdfs:label xml:lang="en">GT Road (Jehangira Section)</rdfs:label>
+    <fa:connects rdf:resource="http://example.org/floodaid/resource/Town/jehangira"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nda79537e9f7849e19cfb4e138e9a8b11">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N2c7938d4a5e246b48dddc5a36a0e736a"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/resource/FloodEvent/ev_s3_kabul">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/floodaid/ontology#FloodEvent"/>
+    <rdfs:label xml:lang="en">Scenario S3 Kabul River Severe Flood</rdfs:label>
+    <fa:hasSeverity rdf:resource="http://example.org/floodaid/ontology#Critical"/>
+    <fa:overflowedFrom rdf:resource="http://example.org/floodaid/resource/River/kabul_river"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/resource/Town/pabbi">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/floodaid/ontology#Town"/>
+    <rdf:type rdf:nodeID="N7df36de935404021a147718a6b532ccf"/>
+    <rdfs:label xml:lang="en">Pabbi</rdfs:label>
+    <fa:partOf rdf:resource="http://example.org/floodaid/resource/UnionCouncil/pabbi_uc"/>
+    <fa:population rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">55200</fa:population>
+    <fa:urgencyScore rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.82</fa:urgencyScore>
+    <wgs84:lat rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">34.0100</wgs84:lat>
+    <wgs84:long rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">71.7975</wgs84:long>
+    <fa:nearestShelter rdf:resource="http://example.org/floodaid/resource/Shelter/shelter_pabbi_high_school"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/resource/Village/azakhel">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/floodaid/ontology#Village"/>
+    <rdf:type rdf:nodeID="N0147a1d670764186aa50a5d451891425"/>
+    <rdfs:label xml:lang="en">Azakhel</rdfs:label>
+    <fa:partOf rdf:resource="http://example.org/floodaid/resource/UnionCouncil/pabbi_uc"/>
+    <fa:population rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">24100</fa:population>
+    <fa:urgencyScore rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.52</fa:urgencyScore>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7b2ef9758a824b409bc81da7f9e69cc9">
+    <rdf:first rdf:resource="http://example.org/floodaid/resource/Shelter/shelter_pabbi_high_school"/>
+    <rdf:rest rdf:nodeID="N47f7164887d44c52b7cdf0ff40701d8f"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N52f26239a5274f9fb071a140976d88bf">
+    <rdf:first rdf:resource="http://example.org/floodaid/resource/Road/road_gt_jehangira"/>
+    <rdf:rest rdf:nodeID="Na245b6ace68241dc859248b8e5272aa3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/resource/Truck/truck_01">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/floodaid/ontology#Truck"/>
+    <rdfs:label xml:lang="en">Rescue Truck 01</rdfs:label>
+    <fa:basedAt rdf:resource="http://example.org/floodaid/resource/Depot/rescue1122_nowshera_depot"/>
+    <fa:capacity rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5000</fa:capacity>
+    <fa:fuelRange rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">450.0</fa:fuelRange>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/resource/Shelter/shelter_pabbi_high_school">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/floodaid/ontology#Shelter"/>
+    <rdfs:label xml:lang="en">Govt High School Pabbi Shelter</rdfs:label>
+    <fa:locatedIn rdf:resource="http://example.org/floodaid/resource/Town/pabbi"/>
+    <fa:capacity rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">300</fa:capacity>
+    <fa:occupancy rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">420</fa:occupancy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/resource/Bridge/bridge_kabul_pabbi">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/floodaid/ontology#Bridge"/>
+    <rdfs:label xml:lang="en">Kabul River Bridge (Pabbi)</rdfs:label>
+    <fa:connects rdf:resource="http://example.org/floodaid/resource/Town/pabbi"/>
+    <fa:blockedBy rdf:resource="http://example.org/floodaid/resource/FloodEvent/ev_s3_kabul"/>
+    <fa:travelTime rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">12.5</fa:travelTime>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/resource/Town/jehangira">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/floodaid/ontology#Town"/>
+    <rdf:type rdf:nodeID="N425f934c6efa438c8dfe9b729d49024e"/>
+    <rdfs:label xml:lang="en">Jehangira</rdfs:label>
+    <fa:partOf rdf:resource="http://example.org/floodaid/resource/UnionCouncil/jehangira_uc"/>
+    <fa:population rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">48500</fa:population>
+    <fa:urgencyScore rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.45</fa:urgencyScore>
+    <wgs84:lat rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">33.9628</wgs84:lat>
+    <wgs84:long rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">72.2214</wgs84:long>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/resource/Hospital/pabbi_satellite_hospital">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/floodaid/ontology#Hospital"/>
+    <rdfs:label xml:lang="en">Pabbi Satellite Hospital</rdfs:label>
+    <fa:locatedIn rdf:resource="http://example.org/floodaid/resource/Town/pabbi"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na245b6ace68241dc859248b8e5272aa3">
+    <rdf:first rdf:resource="http://example.org/floodaid/resource/Bridge/bridge_attock_jehangira"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N736d0e97173a4dd0b5066d6e4c94e09b">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N095cd19712e846f09cdff8fa26c05ef7"/>
+    <rdf:rest rdf:nodeID="N6f1431181a2c489abd5deda1ea687422"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7df36de935404021a147718a6b532ccf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/floodaid/ontology#hasRoadAccess"/>
+    <owl:allValuesFrom rdf:nodeID="N1013461c9aa34b77a2b6f80ca50ad412"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N09f32ed2fd814644951d67e93da2e347">
+    <rdf:first rdf:resource="http://example.org/floodaid/resource/RescueTeam/team_alpha"/>
+    <rdf:rest rdf:nodeID="Nb129ce1a81de403498431fea1e96ef5f"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf713e85b7f6b444081fca54e130d9101">
+    <rdf:first rdf:resource="http://example.org/floodaid/resource/District/nowshera"/>
+    <rdf:rest rdf:nodeID="N1714d90340d54583a4197c528efb8f82"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N04498bde42a547618abad69d8ab56816">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:oneOf rdf:nodeID="N144fd65b5dce4af4ba911563f689056d"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N095cd19712e846f09cdff8fa26c05ef7">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://example.org/floodaid/ontology#CutOffArea"/>
+    <swrl:argument1 rdf:resource="http://example.org/floodaid/handannotated#a"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4b6243c1d94d4c299a64acd85120a6e7">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <rdfs:label xml:lang="en">NeedsAlternativeShelterRule</rdfs:label>
+    <rdfs:comment xml:lang="en">Flags a CutOffArea whose nearestShelter is an OverloadedShelter as NeedsAlternativeShelter.</rdfs:comment>
+    <swrl:body rdf:nodeID="N736d0e97173a4dd0b5066d6e4c94e09b"/>
+    <swrl:head rdf:nodeID="N66e3817f15a34c0db320b31541916c9b"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na0aa971f465343d09c94ee30e0afcb96">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:oneOf rdf:nodeID="N52f26239a5274f9fb071a140976d88bf"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na2b6c1ed5f7e4510863984e879c76c67">
+    <rdf:first rdf:resource="http://example.org/floodaid/resource/Village/pir_sabaq"/>
+    <rdf:rest rdf:nodeID="N045c71742a6e43809f1845adba00a8b6"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2e56ecd7c89d4bb68fb6cb11c2c23219">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://example.org/floodaid/ontology#nearestShelter"/>
+    <swrl:argument1 rdf:resource="http://example.org/floodaid/handannotated#a"/>
+    <swrl:argument2 rdf:resource="http://example.org/floodaid/handannotated#s"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na3798dd907a84cd08e318fc6dfff5d9b">
+    <rdf:first rdf:resource="http://example.org/floodaid/resource/Road/road_pir_sabaq_south"/>
+    <rdf:rest rdf:nodeID="N9eae9aa528734594a6271623fb652e85"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/handannotated#a">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/resource/Bridge/bridge_attock_jehangira">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/floodaid/ontology#Bridge"/>
+    <rdf:type rdf:resource="http://example.org/floodaid/ontology#OpenLink"/>
+    <rdfs:label xml:lang="en">Attock Khurd Bridge (Jehangira)</rdfs:label>
+    <fa:connects rdf:resource="http://example.org/floodaid/resource/Town/jehangira"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N21e040547f5d4be49ddf285285eb8037">
+    <rdf:first rdf:resource="http://example.org/floodaid/resource/Town/pabbi"/>
+    <rdf:rest rdf:nodeID="N418f575cf3b84285ba3533e4da13fb1b"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N418f575cf3b84285ba3533e4da13fb1b">
+    <rdf:first rdf:resource="http://example.org/floodaid/resource/Town/jehangira"/>
+    <rdf:rest rdf:nodeID="Na2b6c1ed5f7e4510863984e879c76c67"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3d5348f2afb1424d979a55abe92c95f4">
+    <rdf:first rdf:resource="http://example.org/floodaid/resource/Hospital/pabbi_satellite_hospital"/>
+    <rdf:rest rdf:nodeID="N7b2ef9758a824b409bc81da7f9e69cc9"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N66e3817f15a34c0db320b31541916c9b">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="Nb1da081602c648cabbb063378c4e0c92"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N47f7164887d44c52b7cdf0ff40701d8f">
+    <rdf:first rdf:resource="http://example.org/floodaid/resource/Depot/rescue1122_nowshera_depot"/>
+    <rdf:rest rdf:nodeID="N0ea46b2763674e4da5a89a97c544c0d3"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6f1431181a2c489abd5deda1ea687422">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N2e56ecd7c89d4bb68fb6cb11c2c23219"/>
+    <rdf:rest rdf:nodeID="Nda79537e9f7849e19cfb4e138e9a8b11"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb1da081602c648cabbb063378c4e0c92">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://example.org/floodaid/ontology#NeedsAlternativeShelter"/>
+    <swrl:argument1 rdf:resource="http://example.org/floodaid/handannotated#a"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/resource/Road/road_pir_sabaq_south">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/floodaid/ontology#Road"/>
+    <rdfs:label xml:lang="en">Pir Sabaq South Road</rdfs:label>
+    <fa:connects rdf:resource="http://example.org/floodaid/resource/Village/pir_sabaq"/>
+    <fa:blockedBy rdf:resource="http://example.org/floodaid/resource/FloodEvent/ev_s3_kabul"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/resource/District/nowshera">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/floodaid/ontology#District"/>
+    <rdfs:label xml:lang="en">Nowshera District</rdfs:label>
+    <fa:population rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1740705</fa:population>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0ea46b2763674e4da5a89a97c544c0d3">
+    <rdf:first rdf:resource="http://example.org/floodaid/resource/Truck/truck_01"/>
+    <rdf:rest rdf:nodeID="N09f32ed2fd814644951d67e93da2e347"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0df8b64c5e8c42f6a1f95ad84da48d16">
+    <rdf:first rdf:resource="http://example.org/floodaid/resource/Road/road_gt_azakhel"/>
+    <rdf:rest rdf:nodeID="N3d5348f2afb1424d979a55abe92c95f4"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N85b90e2559534bf0a2dc24e659235576">
+    <rdf:first rdf:resource="http://example.org/floodaid/resource/Bridge/bridge_kabul_pabbi"/>
+    <rdf:rest rdf:nodeID="Nf0c9c4d6ea904d5086eefdd6e75c6509"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0147a1d670764186aa50a5d451891425">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/floodaid/ontology#hasRoadAccess"/>
+    <owl:allValuesFrom rdf:nodeID="Nf2fba13350514285a82c100ceb9ddfe7"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nafcd63227d4e4268b0359ebda848dcd2">
+    <rdf:first rdf:resource="http://example.org/floodaid/resource/Bridge/bridge_kabul_pabbi"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9a9ad614a85e462698e9317a907a415a">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+    <owl:distinctMembers rdf:nodeID="Nf713e85b7f6b444081fca54e130d9101"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9ce642ebe55b44b5a8239f311f4e93ed">
+    <rdf:first rdf:resource="http://example.org/floodaid/resource/Road/road_pir_sabaq_south"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/resource/River/kabul_river">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/floodaid/ontology#River"/>
+    <rdfs:label xml:lang="en">Kabul River</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/resource/UnionCouncil/pabbi_uc">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/floodaid/ontology#UnionCouncil"/>
+    <rdfs:label xml:lang="en">Pabbi Union Council</rdfs:label>
+    <fa:partOf rdf:resource="http://example.org/floodaid/resource/District/nowshera"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/resource/RescueTeam/team_alpha">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/floodaid/ontology#RescueTeam"/>
+    <rdfs:label xml:lang="en">Rescue 1122 Team Alpha</rdfs:label>
+    <fa:operatesVehicle rdf:resource="http://example.org/floodaid/resource/Truck/truck_01"/>
+    <fa:assignedTo rdf:resource="http://example.org/floodaid/resource/Town/jehangira"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6a2b22c4e41f44c2ac826961635f54a3">
+    <rdf:first rdf:resource="http://example.org/floodaid/resource/FloodEvent/ev_s3_kabul"/>
+    <rdf:rest rdf:nodeID="N85b90e2559534bf0a2dc24e659235576"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N144fd65b5dce4af4ba911563f689056d">
+    <rdf:first rdf:resource="http://example.org/floodaid/resource/Road/road_pir_sabaq_north"/>
+    <rdf:rest rdf:nodeID="N9ce642ebe55b44b5a8239f311f4e93ed"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4773cd38ecec4d0eaab8adc2e3d803e5">
+    <rdf:first rdf:resource="http://example.org/floodaid/resource/UnionCouncil/jehangira_uc"/>
+    <rdf:rest rdf:nodeID="N21e040547f5d4be49ddf285285eb8037"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb129ce1a81de403498431fea1e96ef5f">
+    <rdf:first rdf:resource="http://example.org/floodaid/resource/SupplyItem/food_packs_nowshera"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N045c71742a6e43809f1845adba00a8b6">
+    <rdf:first rdf:resource="http://example.org/floodaid/resource/Village/azakhel"/>
+    <rdf:rest rdf:nodeID="Nb54910dfc40c4e21a5a81e98c80c8efa"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2c7938d4a5e246b48dddc5a36a0e736a">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://example.org/floodaid/ontology#OverloadedShelter"/>
+    <swrl:argument1 rdf:resource="http://example.org/floodaid/handannotated#s"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/handannotated">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:imports rdf:resource="http://example.org/floodaid/ontology"/>
+    <dct:title xml:lang="en">FloodAid-KR Hand-Annotated Individuals &amp; SWRL Rules (CP3)</dct:title>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb54910dfc40c4e21a5a81e98c80c8efa">
+    <rdf:first rdf:resource="http://example.org/floodaid/resource/River/kabul_river"/>
+    <rdf:rest rdf:nodeID="N6a2b22c4e41f44c2ac826961635f54a3"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1013461c9aa34b77a2b6f80ca50ad412">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:oneOf rdf:nodeID="Nafcd63227d4e4268b0359ebda848dcd2"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1714d90340d54583a4197c528efb8f82">
+    <rdf:first rdf:resource="http://example.org/floodaid/resource/UnionCouncil/pabbi_uc"/>
+    <rdf:rest rdf:nodeID="N4773cd38ecec4d0eaab8adc2e3d803e5"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N644ca818231f4e0b92f261f8bd3f5e96">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/floodaid/ontology#hasRoadAccess"/>
+    <owl:allValuesFrom rdf:nodeID="N04498bde42a547618abad69d8ab56816"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf0c9c4d6ea904d5086eefdd6e75c6509">
+    <rdf:first rdf:resource="http://example.org/floodaid/resource/Road/road_pir_sabaq_north"/>
+    <rdf:rest rdf:nodeID="Na3798dd907a84cd08e318fc6dfff5d9b"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/floodaid/handannotated#s">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+</rdf:RDF>

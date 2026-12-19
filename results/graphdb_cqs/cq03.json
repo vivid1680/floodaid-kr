@@ -1,0 +1,321 @@
+{
+  "head": {
+    "vars": [
+      "areaLabel",
+      "population",
+      "floodLevel",
+      "urgencyScore",
+      "vulnerableCount",
+      "isCutOff"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "areaLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Nowshera Kalan"
+        },
+        "population": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "68400"
+        },
+        "floodLevel": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "type": "literal",
+          "value": "3.16"
+        },
+        "urgencyScore": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "type": "literal",
+          "value": "0.834"
+        },
+        "vulnerableCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "4800"
+        },
+        "isCutOff": {
+          "type": "literal",
+          "value": "Yes"
+        }
+      },
+      {
+        "areaLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Pir Sabaq"
+        },
+        "population": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "26400"
+        },
+        "floodLevel": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "type": "literal",
+          "value": "3.37"
+        },
+        "urgencyScore": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "type": "literal",
+          "value": "0.759"
+        },
+        "vulnerableCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2900"
+        },
+        "isCutOff": {
+          "type": "literal",
+          "value": "Yes"
+        }
+      },
+      {
+        "areaLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Kheshgi"
+        },
+        "population": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "31500"
+        },
+        "floodLevel": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "type": "literal",
+          "value": "3.06"
+        },
+        "urgencyScore": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "type": "literal",
+          "value": "0.743"
+        },
+        "vulnerableCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2600"
+        },
+        "isCutOff": {
+          "type": "literal",
+          "value": "Yes"
+        }
+      },
+      {
+        "areaLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Pabbi"
+        },
+        "population": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "64800"
+        },
+        "floodLevel": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "type": "literal",
+          "value": "2.29"
+        },
+        "urgencyScore": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "type": "literal",
+          "value": "0.548"
+        },
+        "vulnerableCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "4100"
+        },
+        "isCutOff": {
+          "type": "literal",
+          "value": "No"
+        }
+      },
+      {
+        "areaLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Akora Khattak"
+        },
+        "population": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "52400"
+        },
+        "floodLevel": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "type": "literal",
+          "value": "2.59"
+        },
+        "urgencyScore": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "type": "literal",
+          "value": "0.547"
+        },
+        "vulnerableCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "3400"
+        },
+        "isCutOff": {
+          "type": "literal",
+          "value": "No"
+        }
+      },
+      {
+        "areaLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Nowshera"
+        },
+        "population": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "134500"
+        },
+        "floodLevel": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "type": "literal",
+          "value": "2.38"
+        },
+        "urgencyScore": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "type": "literal",
+          "value": "0.512"
+        },
+        "isCutOff": {
+          "type": "literal",
+          "value": "No"
+        }
+      },
+      {
+        "areaLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Amangarh"
+        },
+        "population": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "38200"
+        },
+        "floodLevel": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "type": "literal",
+          "value": "2.51"
+        },
+        "urgencyScore": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "type": "literal",
+          "value": "0.509"
+        },
+        "vulnerableCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "3100"
+        },
+        "isCutOff": {
+          "type": "literal",
+          "value": "No"
+        }
+      },
+      {
+        "areaLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Misri Banda"
+        },
+        "population": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "21600"
+        },
+        "floodLevel": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "type": "literal",
+          "value": "2.77"
+        },
+        "urgencyScore": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "type": "literal",
+          "value": "0.495"
+        },
+        "vulnerableCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1950"
+        },
+        "isCutOff": {
+          "type": "literal",
+          "value": "No"
+        }
+      },
+      {
+        "areaLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Mughalki"
+        },
+        "population": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "16500"
+        },
+        "floodLevel": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "type": "literal",
+          "value": "2.68"
+        },
+        "urgencyScore": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "type": "literal",
+          "value": "0.475"
+        },
+        "vulnerableCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1600"
+        },
+        "isCutOff": {
+          "type": "literal",
+          "value": "No"
+        }
+      },
+      {
+        "areaLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Azakhel"
+        },
+        "population": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "35600"
+        },
+        "floodLevel": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "type": "literal",
+          "value": "1.94"
+        },
+        "urgencyScore": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "type": "literal",
+          "value": "0.452"
+        },
+        "vulnerableCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2400"
+        },
+        "isCutOff": {
+          "type": "literal",
+          "value": "No"
+        }
+      }
+    ]
+  }
+}

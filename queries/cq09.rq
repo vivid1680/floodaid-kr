@@ -1,0 +1,22 @@
+PREFIX fa:    <http://example.org/floodaid/ontology#>
+PREFIX res:   <http://example.org/floodaid/resource/>
+PREFIX gscen: <http://example.org/floodaid/graph/scenario/>
+PREFIX rdfs:  <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX dct:   <http://purl.org/dc/terms/>
+PREFIX owl:   <http://www.w3.org/2002/07/owl#>
+PREFIX skos:  <http://www.w3.org/2004/02/skos/core#>
+PREFIX wgs84: <http://www.w3.org/2003/01/geo/wgs84_pos#>
+PREFIX wd:    <http://www.wikidata.org/entity/>
+PREFIX wdt:   <http://www.wikidata.org/prop/direct/>
+PREFIX dbr:   <http://dbpedia.org/resource/>
+PREFIX dbo:   <http://dbpedia.org/ontology/>
+
+# CQ9 (ASK): Is there an open road/bridge path in Scenario S3 from Nowshera HQ (nowshera_city) to Pabbi?
+# Exercises: SPARQL ASK query with negated blockage check
+ASK WHERE {
+  ?link a ?lcls ;
+        fa:connects <http://example.org/floodaid/resource/Town/nowshera_city> ;
+        fa:connects ?mid .
+  FILTER(?lcls IN (fa:Road, fa:Bridge))
+  FILTER NOT EXISTS { GRAPH gscen:S3 { ?link fa:blockedBy ?e1 . } }
+}

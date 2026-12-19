@@ -1,0 +1,63 @@
+local_uri,local_label,target_dataset,target_uri,predicate,label_score,distance_km,notes,status
+http://example.org/floodaid/resource/Province/khyber_pakhtunkhwa,Khyber Pakhtunkhwa,Wikidata,http://www.wikidata.org/entity/Q183314,owl:sameAs,1.0,,Live-verified via Wikidata SPARQL/API,accepted
+http://example.org/floodaid/resource/Province/khyber_pakhtunkhwa,Khyber Pakhtunkhwa,DBpedia,http://dbpedia.org/resource/Khyber_Pakhtunkhwa,owl:sameAs,1.0,,Canonical enwiki/DBpedia resource,accepted
+http://example.org/floodaid/resource/Province/khyber_pakhtunkhwa,Khyber Pakhtunkhwa,GeoNames,https://sws.geonames.org/1168873/,owl:sameAs,1.0,,Verified via Wikidata P1566,accepted
+http://example.org/floodaid/resource/District/nowshera,Nowshera District,Wikidata,http://www.wikidata.org/entity/Q1585944,owl:sameAs,1.0,9.15,Live-verified via Wikidata SPARQL/API,accepted
+http://example.org/floodaid/resource/District/nowshera,Nowshera District,DBpedia,http://dbpedia.org/resource/Nowshera_District,owl:sameAs,1.0,9.15,Canonical enwiki/DBpedia resource,accepted
+http://example.org/floodaid/resource/District/nowshera,Nowshera District,GeoNames,https://sws.geonames.org/7419052/,owl:sameAs,1.0,9.15,Verified via Wikidata P1566,accepted
+http://example.org/floodaid/resource/Town/nowshera_city,Nowshera,Wikidata,http://www.wikidata.org/entity/Q2003745,owl:sameAs,1.0,0.61,Live-verified via Wikidata SPARQL/API,accepted
+http://example.org/floodaid/resource/Town/nowshera_city,Nowshera,DBpedia,"http://dbpedia.org/resource/Nowshera,_Pakistan",owl:sameAs,1.0,0.61,Canonical enwiki/DBpedia resource,accepted
+http://example.org/floodaid/resource/Town/nowshera_city,Nowshera,GeoNames,https://sws.geonames.org/1168864/,owl:sameAs,1.0,0.61,Verified via Wikidata P1566,accepted
+http://example.org/floodaid/resource/Town/pabbi,Pabbi,Wikidata,http://www.wikidata.org/entity/Q3045006,owl:sameAs,1.0,1.57,Live-verified via Wikidata SPARQL/API,accepted
+http://example.org/floodaid/resource/Town/pabbi,Pabbi,DBpedia,http://dbpedia.org/resource/Pabbi,owl:sameAs,1.0,1.57,Canonical enwiki/DBpedia resource,accepted
+http://example.org/floodaid/resource/Town/pabbi,Pabbi,GeoNames,https://sws.geonames.org/1168680/,owl:sameAs,1.0,1.57,Verified via Wikidata P1566,accepted
+http://example.org/floodaid/resource/Town/jehangira,Jehangira,Wikidata,http://www.wikidata.org/entity/Q4159993,owl:sameAs,1.0,2.29,Live-verified via Wikidata SPARQL/API,accepted
+http://example.org/floodaid/resource/Town/jehangira,Jehangira,DBpedia,http://dbpedia.org/resource/Jehangira,owl:sameAs,1.0,2.29,Canonical enwiki/DBpedia resource,accepted
+http://example.org/floodaid/resource/Town/jehangira,Jehangira,GeoNames,https://sws.geonames.org/1176452/,owl:sameAs,1.0,2.29,Verified via Wikidata P1566,accepted
+http://example.org/floodaid/resource/Town/akora_khattak,Akora Khattak,Wikidata,http://www.wikidata.org/entity/Q2475251,owl:sameAs,1.0,0.31,Live-verified via Wikidata SPARQL/API,accepted
+http://example.org/floodaid/resource/Town/akora_khattak,Akora Khattak,DBpedia,http://dbpedia.org/resource/Akora_Khattak,owl:sameAs,1.0,0.31,Canonical enwiki/DBpedia resource,accepted
+http://example.org/floodaid/resource/Town/akora_khattak,Akora Khattak,GeoNames,https://sws.geonames.org/1184752/,owl:sameAs,1.0,0.31,Verified via Wikidata P1566,accepted
+http://example.org/floodaid/resource/Town/risalpur,Risalpur,Wikidata,http://www.wikidata.org/entity/Q1740709,owl:sameAs,1.0,6.73,Live-verified via Wikidata SPARQL/API,accepted
+http://example.org/floodaid/resource/Town/risalpur,Risalpur,DBpedia,http://dbpedia.org/resource/Risalpur,owl:sameAs,1.0,6.73,Canonical enwiki/DBpedia resource,accepted
+http://example.org/floodaid/resource/Town/risalpur,Risalpur,GeoNames,https://sws.geonames.org/1448637/,owl:sameAs,1.0,6.73,Verified via Wikidata P1566,accepted
+http://example.org/floodaid/resource/Town/cherat,Cherat,Wikidata,http://www.wikidata.org/entity/Q3695863,owl:sameAs,1.0,10.21,Live-verified via Wikidata SPARQL/API,accepted
+http://example.org/floodaid/resource/Town/cherat,Cherat,DBpedia,http://dbpedia.org/resource/Cherat,owl:sameAs,1.0,10.21,Canonical enwiki/DBpedia resource,accepted
+http://example.org/floodaid/resource/Town/cherat,Cherat,GeoNames,https://sws.geonames.org/1181327/,owl:sameAs,1.0,10.21,Verified via Wikidata P1566,accepted
+http://example.org/floodaid/resource/River/kabul_river,Kabul River,Wikidata,http://www.wikidata.org/entity/Q8515,owl:sameAs,1.0,,Live-verified via Wikidata SPARQL/API,accepted
+http://example.org/floodaid/resource/River/kabul_river,Kabul River,DBpedia,http://dbpedia.org/resource/Kabul_River,owl:sameAs,1.0,,Canonical enwiki/DBpedia resource,accepted
+http://example.org/floodaid/resource/River/kabul_river,Kabul River,GeoNames,https://sws.geonames.org/1138944/,owl:sameAs,1.0,,Verified via Wikidata P1566,accepted
+http://example.org/floodaid/resource/River/indus_river,Indus River,Wikidata,http://www.wikidata.org/entity/Q7348,owl:sameAs,1.0,,Live-verified via Wikidata SPARQL/API,accepted
+http://example.org/floodaid/resource/River/indus_river,Indus River,DBpedia,http://dbpedia.org/resource/Indus_River,owl:sameAs,1.0,,Canonical enwiki/DBpedia resource,accepted
+http://example.org/floodaid/resource/River/indus_river,Indus River,GeoNames,https://sws.geonames.org/1115007/,owl:sameAs,1.0,,Verified via Wikidata P1566,accepted
+http://example.org/floodaid/resource/River/bara_river,Bara River,Wikidata,http://www.wikidata.org/entity/Q4858050,owl:sameAs,1.0,,Live-verified via Wikidata SPARQL/API,accepted
+http://example.org/floodaid/resource/River/bara_river,Bara River,DBpedia,http://dbpedia.org/resource/Bara_River,owl:sameAs,1.0,,Canonical enwiki/DBpedia resource,accepted
+http://example.org/floodaid/resource/River/bara_river,Bara River,GeoNames,https://sws.geonames.org/1183377/,owl:sameAs,1.0,,Verified via Wikidata P1566,accepted
+http://example.org/floodaid/resource/FloodEvent/pakistan_floods_2022,2022 Pakistan Floods (Nowshera Impact),Wikidata,http://www.wikidata.org/entity/Q113288859,skos:closeMatch,1.0,,Live-verified via Wikidata SPARQL/API,accepted
+http://example.org/floodaid/resource/FloodEvent/pakistan_floods_2022,2022 Pakistan Floods (Nowshera Impact),DBpedia,http://dbpedia.org/resource/2022_Pakistan_floods,skos:closeMatch,1.0,,Canonical enwiki/DBpedia resource,accepted
+http://example.org/floodaid/resource/FloodEvent/pakistan_floods_2010,2010 Pakistan Floods (Nowshera Impact),Wikidata,http://www.wikidata.org/entity/Q333463,skos:closeMatch,1.0,,Live-verified via Wikidata SPARQL/API,accepted
+http://example.org/floodaid/resource/FloodEvent/pakistan_floods_2010,2010 Pakistan Floods (Nowshera Impact),DBpedia,http://dbpedia.org/resource/2010_Pakistan_floods,skos:closeMatch,1.0,,Canonical enwiki/DBpedia resource,accepted
+http://example.org/floodaid/resource/District/peshawar,Peshawar District,Wikidata,http://www.wikidata.org/entity/Q549467,owl:sameAs,1.0,,Live-verified via Wikidata SPARQL/API,accepted
+http://example.org/floodaid/resource/District/peshawar,Peshawar District,DBpedia,http://dbpedia.org/resource/Peshawar_District,owl:sameAs,1.0,,Canonical enwiki/DBpedia resource,accepted
+http://example.org/floodaid/resource/District/peshawar,Peshawar District,GeoNames,https://sws.geonames.org/1168195/,owl:sameAs,1.0,,Verified via Wikidata P1566,accepted
+http://example.org/floodaid/resource/District/charsadda,Charsadda District,Wikidata,http://www.wikidata.org/entity/Q2379089,owl:sameAs,1.0,,Live-verified via Wikidata SPARQL/API,accepted
+http://example.org/floodaid/resource/District/charsadda,Charsadda District,DBpedia,"http://dbpedia.org/resource/Charsadda_District,_Pakistan",owl:sameAs,1.0,,Canonical enwiki/DBpedia resource,accepted
+http://example.org/floodaid/resource/District/charsadda,Charsadda District,GeoNames,https://sws.geonames.org/7419051/,owl:sameAs,1.0,,Verified via Wikidata P1566,accepted
+http://example.org/floodaid/resource/District/mardan,Mardan District,Wikidata,http://www.wikidata.org/entity/Q2379056,owl:sameAs,1.0,,Live-verified via Wikidata SPARQL/API,accepted
+http://example.org/floodaid/resource/District/mardan,Mardan District,DBpedia,http://dbpedia.org/resource/Mardan_District,owl:sameAs,1.0,,Canonical enwiki/DBpedia resource,accepted
+http://example.org/floodaid/resource/District/mardan,Mardan District,GeoNames,https://sws.geonames.org/1170875/,owl:sameAs,1.0,,Verified via Wikidata P1566,accepted
+http://example.org/floodaid/resource/District/swabi,Swabi District,Wikidata,http://www.wikidata.org/entity/Q281247,owl:sameAs,1.0,,Live-verified via Wikidata SPARQL/API,accepted
+http://example.org/floodaid/resource/District/swabi,Swabi District,DBpedia,http://dbpedia.org/resource/Swabi_District,owl:sameAs,1.0,,Canonical enwiki/DBpedia resource,accepted
+http://example.org/floodaid/resource/District/swabi,Swabi District,GeoNames,https://sws.geonames.org/7419055/,owl:sameAs,1.0,,Verified via Wikidata P1566,accepted
+http://example.org/floodaid/resource/District/kohat,Kohat District,Wikidata,http://www.wikidata.org/entity/Q1250340,owl:sameAs,1.0,,Live-verified via Wikidata SPARQL/API,accepted
+http://example.org/floodaid/resource/District/kohat,Kohat District,DBpedia,http://dbpedia.org/resource/Kohat_District,owl:sameAs,1.0,,Canonical enwiki/DBpedia resource,accepted
+http://example.org/floodaid/resource/District/kohat,Kohat District,GeoNames,https://sws.geonames.org/1173489/,owl:sameAs,1.0,,Verified via Wikidata P1566,accepted
+http://example.org/floodaid/resource/District/attock,Attock District,Wikidata,http://www.wikidata.org/entity/Q2283119,owl:sameAs,1.0,,Live-verified via Wikidata SPARQL/API,accepted
+http://example.org/floodaid/resource/District/attock,Attock District,DBpedia,http://dbpedia.org/resource/Attock_District,owl:sameAs,1.0,,Canonical enwiki/DBpedia resource,accepted
+http://example.org/floodaid/resource/District/attock,Attock District,GeoNames,https://sws.geonames.org/1184248/,owl:sameAs,1.0,,Verified via Wikidata P1566,accepted
+http://example.org/floodaid/resource/Village/amangarh,Amangarh,Wikidata,http://www.wikidata.org/entity/Q32225373,owl:sameAs,0.85,,river in Pakistan,rejected
+http://example.org/floodaid/resource/Village/pir_sabaq,Pir Sabaq,Wikidata,http://www.wikidata.org/entity/Q31301131,owl:sameAs,1.0,,"place in Khyber-Pakhtunkhwa, Pakistan",accepted
+http://example.org/floodaid/resource/Village/kheshgi,Kheshgi,Wikidata,http://www.wikidata.org/entity/Q123371532,owl:sameAs,0.85,,"village in Khyber Pakhtunkhwa, Pakistan",accepted
+http://example.org/floodaid/resource/Village/ziarat_kaka_sahib,Ziarat Kaka Sahib,Wikidata,http://www.wikidata.org/entity/Q67519843,owl:sameAs,1.0,,human settlement in Pakistan,accepted
+http://example.org/floodaid/resource/Village/taru_jabba,Taru Jabba,Wikidata,http://www.wikidata.org/entity/Q18536710,owl:sameAs,0.85,,railway station in Pakistan,rejected
+http://example.org/floodaid/resource/Village/azakhel,Azakhel,Wikidata,http://www.wikidata.org/entity/Q4832125,owl:sameAs,0.85,,human settlement in Pakistan,accepted
+http://example.org/floodaid/resource/Village/jalozai,Jalozai,Wikidata,http://www.wikidata.org/entity/Q1679782,owl:sameAs,1.0,,"village in Khyber Pakhtunkhwa, Pakistan",accepted

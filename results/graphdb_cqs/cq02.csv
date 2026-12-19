@@ -1,0 +1,4 @@
+area,areaLabel,nearestShelterLabel,shelterCapacity,shelterOccupancy
+http://example.org/floodaid/resource/Village/kheshgi,Kheshgi,Govt Girls High School Nowshera Kalan Shelter,500,640
+http://example.org/floodaid/resource/Town/nowshera_kalan,Nowshera Kalan,Govt Girls High School Nowshera Kalan Shelter,500,640
+http://example.org/floodaid/resource/Village/pir_sabaq,Pir Sabaq,Govt High School Pir Sabaq Shelter,280,360

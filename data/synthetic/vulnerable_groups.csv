@@ -1,0 +1,11 @@
+id,area_id,label_en,vulnerable_count,is_synthetic
+vg_nowshera_kalan,nowshera_kalan,Riverbank Vulnerable Households (Nowshera Kalan),4800,True
+vg_pir_sabaq,pir_sabaq,Elderly & Children (Pir Sabaq),2900,True
+vg_pabbi,pabbi,Low-Lying Families (Pabbi),4100,True
+vg_kheshgi,kheshgi,Kabul Floodplain Families (Kheshgi),2600,True
+vg_amangarh,amangarh,Industrial Settlement Families (Amangarh),3100,True
+vg_akora_khattak,akora_khattak,Riverine Vulnerable Group (Akora Khattak),3400,True
+vg_misri_banda,misri_banda,North Bank Vulnerable Group (Misri Banda),1950,True
+vg_mughalki,mughalki,Kabul-Indus Confluence Group (Mughalki),1600,True
+vg_azakhel,azakhel,Vulnerable Households (Azakhel),2400,True
+vg_banda_sheikh,banda_sheikh_ismail,Rural Elderly & Children (Banda Sheikh Ismail),1850,True

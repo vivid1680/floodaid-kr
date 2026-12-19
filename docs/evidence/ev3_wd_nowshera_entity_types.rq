@@ -1,0 +1,15 @@
+PREFIX wd: <http://www.wikidata.org/entity/>
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+# Evidence check: Total count and sample types of items located in Nowshera District on Wikidata
+SELECT ?typeLabel (COUNT(DISTINCT ?item) AS ?count) WHERE {
+  ?nowshera rdfs:label "Nowshera District"@en ;
+            wdt:P17 wd:Q843 .
+  ?item wdt:P131+ ?nowshera .
+  OPTIONAL { ?item wdt:P31 ?type . }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+}
+GROUP BY ?typeLabel
+ORDER BY DESC(?count)
+LIMIT 25

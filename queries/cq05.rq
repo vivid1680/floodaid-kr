@@ -1,0 +1,33 @@
+PREFIX fa:    <http://example.org/floodaid/ontology#>
+PREFIX res:   <http://example.org/floodaid/resource/>
+PREFIX gscen: <http://example.org/floodaid/graph/scenario/>
+PREFIX rdfs:  <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX dct:   <http://purl.org/dc/terms/>
+PREFIX owl:   <http://www.w3.org/2002/07/owl#>
+PREFIX skos:  <http://www.w3.org/2004/02/skos/core#>
+PREFIX wgs84: <http://www.w3.org/2003/01/geo/wgs84_pos#>
+PREFIX wd:    <http://www.wikidata.org/entity/>
+PREFIX wdt:   <http://www.wikidata.org/prop/direct/>
+PREFIX dbr:   <http://dbpedia.org/resource/>
+PREFIX dbo:   <http://dbpedia.org/ontology/>
+
+# CQ5: Which depots hold >= 500 units of a supply item, and which vehicles at those depots have fuelRange >= 200 km?
+# Exercises: Multi-hop joins & numeric FILTERs
+SELECT ?depotLabel ?supplyLabel ?stockQuantity ?vehicleLabel ?vehicleClass ?fuelRange ?capacity
+WHERE {
+  ?supply a fa:SupplyItem ;
+          rdfs:label ?supplyLabel ;
+          fa:storedAt ?depot ;
+          fa:stockQuantity ?stockQuantity .
+  FILTER(?stockQuantity >= 500)
+  ?depot a fa:Depot ;
+         rdfs:label ?depotLabel .
+  ?vehicle a ?vehicleClass ;
+           rdfs:label ?vehicleLabel ;
+           fa:basedAt ?depot ;
+           fa:fuelRange ?fuelRange ;
+           fa:capacity ?capacity .
+  FILTER(?vehicleClass IN (fa:Truck, fa:Boat, fa:Ambulance))
+  FILTER(?fuelRange >= 200.0)
+}
+ORDER BY DESC(?stockQuantity) ?depotLabel ?vehicleLabel

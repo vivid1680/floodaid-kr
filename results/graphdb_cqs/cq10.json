@@ -1,0 +1,1277 @@
+{
+  "head": {
+    "vars": [
+      "source",
+      "isSynthetic",
+      "entityCount"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap; Wikidata"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "12"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap Nowshera Road Network (N-5 GT Road)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "9"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap; PBS 2023 Census (node/13301788545)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "4"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap; PBS 2023 Census (node/2653607928)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "4"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap; PBS 2023 Census (node/90536341)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "4"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap; PBS 2023 Census (node/90551000)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "4"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap; PBS 2023 Census (node/307527622)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "4"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap; PBS 2023 Census (way/1145038451)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "4"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap; PBS 2023 Census (way/72106877)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "4"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap Nowshera Road Network (Cherat Rd)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "4"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "PBS 2023 Census; OpenStreetMap (relation/1995020)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "4"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "PDMA KP / OSM (osm:nowshera_school)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "4"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "PBS 2023 Census; OpenStreetMap (node/90536341)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "4"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap; PBS 2023 Census (node/864682613)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap; PBS 2023 Census (node/868356907)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap Nowshera Road Network (Nizampur Rd)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap Nowshera Road Network (North Bank Rd)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "KP Health Dept / OSM (osm:kp_health_nowshera)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap Nowshera Road Network (Manki Rd)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap; PBS 2023 Census (node/866466041)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap; PDMA KP (node/2653607928)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap; Rescue 1122 KP (node/307527622)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap Nowshera Road Network (Pabbi South Link)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap; PBS 2023 Census (node/13301788539)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap; PBS 2023 Census (node/8909408241)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap Nowshera Road Network (Akora-Misri Banda Bridge)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap; PBS 2023 Census (node/8574278151)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap Nowshera Road Network (Swabi-Jehangira Rd)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap; PBS 2023 Census (node/868379807)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap Nowshera Road Network (Kheshgi Bridge)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap; PBS 2023 Census (node/8573263259)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap Nowshera Road Network (Pir Sabaq Bridge)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap Nowshera Road Network (Mardan-Nowshera Rd)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap Nowshera Road Network (Pabbi-Charsadda Rd)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap; PBS 2023 Census (node/8547975248)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap Nowshera Road Network (Nowshera Kalan Link)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap; PBS 2023 Census (node/4273483396)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap; PBS 2023 Census (node/5736891371)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap; PBS 2023 Census (way/253023782)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap Nowshera Road Network (Shaidu-Mughalki Link)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap; PBS 2023 Census (node/868379829)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "NDMA / PDMA KP 2010 Flood Report"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "NDMA / PDMA KP / USAID Fact Sheet #8 (2022)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap (way/319129156)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap (node/4273483395)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap (way/1232604528)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap Nowshera Road Network (GT Road Bypass)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap Nowshera Road Network (Cherat Link)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap Nowshera Road Network (Pabbi Valley Link)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap Nowshera Road Network (M-1 North Link)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap Nowshera Road Network (Manki-Cherat Rd)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap Nowshera Road Network (Cherat-Nizampur Track)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap Nowshera Road Network (Azakhel-Jalozai Rd)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap Nowshera Road Network (Indus Bank Rd)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap Nowshera Road Network (South Foothills Rd)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap Nowshera Road Network (Nowshera Bypass)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap Nowshera Road Network (Manki Feeder)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap Nowshera Road Network (N-5 Express)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap; PBS 2023 Census (way/881964527)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap Nowshera Road Network (Nizampur-Khairabad Rd)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap Nowshera Road Network (North Floodplain Rd)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap Nowshera Road Network (Charsadda-Risalpur Rd)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap Nowshera Road Network (Risalpur Rd)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap Nowshera Road Network (M-1 Corridor)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap Nowshera Road Network (Risalpur-Pir Sabaq Rd)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap Nowshera Road Network (Kaka Sahib Link)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap Nowshera Road Network (Kaka Sahib Rd)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap Nowshera Road Network (Southern Bypass)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap Nowshera Road Network (Kabul River East Link)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap Nowshera Road Network (Pabbi North Feeder)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap Nowshera Road Network (Western Feeder)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap; Rescue 1122 KP (node/863716247)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap (way/1138062232)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap (way/881964527)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "PBS 2023 Census (node/2653607928)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "PBS 2023 Census (node/90536341)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "PBS 2023 Census (node/307527622)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "OpenStreetMap (node/4273483396)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "false"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "1"
+        }
+      },
+      {
+        "source": {
+          "type": "literal",
+          "value": "FloodAid-KR Synthetic Operational Layer (seed=42)"
+        },
+        "isSynthetic": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "type": "literal",
+          "value": "true"
+        },
+        "entityCount": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "34"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "endpoint": "https://query.wikidata.org/sparql",
+  "result_count": 0,
+  "sample_bindings": []
+}

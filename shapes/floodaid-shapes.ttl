@@ -1,0 +1,123 @@
+@prefix sh:    <http://www.w3.org/ns/shacl#> .
+@prefix fa:    <http://example.org/floodaid/ontology#> .
+@prefix xsd:   <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wgs84: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+
+# 1. Area shape: positive integer population, label, valid urgencyScore in [0, 1]
+fa:AreaShape
+    a sh:NodeShape ;
+    sh:targetClass fa:Town, fa:Village, fa:UnionCouncil, fa:District, fa:Province ;
+    sh:property [
+        sh:path rdfs:label ;
+        sh:minCount 1 ;
+        sh:message "Every Area must have at least one rdfs:label." ;
+    ] ;
+    sh:property [
+        sh:path fa:population ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:datatype xsd:integer ;
+        sh:minInclusive 0 ;
+        sh:message "Every Area must have exactly one non-negative integer fa:population." ;
+    ] ;
+    sh:property [
+        sh:path fa:urgencyScore ;
+        sh:maxCount 1 ;
+        sh:datatype xsd:decimal ;
+        sh:minInclusive 0.0 ;
+        sh:maxInclusive 1.0 ;
+        sh:message "fa:urgencyScore must be a decimal between 0.0 and 1.0." ;
+    ] .
+
+# 2. TransportLink shape: connects exactly 2 areas, positive length & travelTime
+fa:TransportLinkShape
+    a sh:NodeShape ;
+    sh:targetClass fa:Road, fa:Bridge ;
+    sh:property [
+        sh:path fa:connects ;
+        sh:minCount 2 ;
+        sh:maxCount 2 ;
+        sh:message "Every Road or Bridge must connect exactly 2 Areas." ;
+    ] ;
+    sh:property [
+        sh:path fa:lengthKm ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:datatype xsd:decimal ;
+        sh:minExclusive 0.0 ;
+        sh:message "Every TransportLink must have a positive fa:lengthKm." ;
+    ] ;
+    sh:property [
+        sh:path fa:travelTime ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:datatype xsd:decimal ;
+        sh:minExclusive 0.0 ;
+        sh:message "Every TransportLink must have a positive fa:travelTime." ;
+    ] .
+
+# 3. Shelter shape: functional positive capacity, non-negative occupancy, disjoint from Hospital
+fa:ShelterShape
+    a sh:NodeShape ;
+    sh:targetClass fa:Shelter ;
+    sh:not [
+        sh:class fa:Hospital ;
+        sh:message "A Shelter cannot simultaneously be typed as a Hospital (disjoint classes)." ;
+    ] ;
+    sh:property [
+        sh:path fa:capacity ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:datatype xsd:integer ;
+        sh:minInclusive 1 ;
+        sh:message "Every Shelter must have exactly one positive integer fa:capacity." ;
+    ] ;
+    sh:property [
+        sh:path fa:occupancy ;
+        sh:maxCount 1 ;
+        sh:datatype xsd:integer ;
+        sh:minInclusive 0 ;
+        sh:message "Shelter fa:occupancy must be a non-negative integer." ;
+    ] .
+
+# 4. Vehicle shape: functional positive capacity & fuelRange
+fa:VehicleShape
+    a sh:NodeShape ;
+    sh:targetClass fa:Truck, fa:Boat, fa:Ambulance ;
+    sh:property [
+        sh:path fa:capacity ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:datatype xsd:integer ;
+        sh:minInclusive 1 ;
+        sh:message "Every Vehicle must have exactly one positive integer fa:capacity." ;
+    ] ;
+    sh:property [
+        sh:path fa:fuelRange ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:datatype xsd:decimal ;
+        sh:minExclusive 0.0 ;
+        sh:message "Every Vehicle must have a positive fa:fuelRange." ;
+    ] .
+
+# 5. FloodObservation shape: valid depth >= 0 and observationOf linked
+fa:FloodObservationShape
+    a sh:NodeShape ;
+    sh:targetClass fa:FloodObservation ;
+    sh:property [
+        sh:path fa:observationOf ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:message "Every FloodObservation must link to exactly one Area via fa:observationOf." ;
+    ] ;
+    sh:property [
+        sh:path fa:floodLevel ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:datatype xsd:decimal ;
+        sh:minInclusive 0.0 ;
+        sh:maxInclusive 15.0 ;
+        sh:message "fa:floodLevel must be between 0.0 and 15.0 meters." ;
+    ] .

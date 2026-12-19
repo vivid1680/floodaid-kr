@@ -1,0 +1,281 @@
+{
+  "endpoint": "https://dbpedia.org/sparql",
+  "result_count": 30,
+  "sample_bindings": [
+    {
+      "p": {
+        "type": "uri",
+        "value": "http://dbpedia.org/ontology/wikiPageWikiLink"
+      },
+      "valCount": {
+        "type": "literal",
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "value": "143"
+      }
+    },
+    {
+      "p": {
+        "type": "uri",
+        "value": "http://dbpedia.org/property/wikiPageUsesTemplate"
+      },
+      "valCount": {
+        "type": "literal",
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "value": "32"
+      }
+    },
+    {
+      "p": {
+        "type": "uri",
+        "value": "http://www.w3.org/2002/07/owl#sameAs"
+      },
+      "valCount": {
+        "type": "literal",
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "value": "21"
+      }
+    },
+    {
+      "p": {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      "valCount": {
+        "type": "literal",
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "value": "16"
+      }
+    },
+    {
+      "p": {
+        "type": "uri",
+        "value": "http://dbpedia.org/ontology/description"
+      },
+      "valCount": {
+        "type": "literal",
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "value": "9"
+      }
+    },
+    {
+      "p": {
+        "type": "uri",
+        "value": "http://www.w3.org/2000/01/rdf-schema#label"
+      },
+      "valCount": {
+        "type": "literal",
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "value": "6"
+      }
+    },
+    {
+      "p": {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/depiction"
+      },
+      "valCount": {
+        "type": "literal",
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "value": "6"
+      }
+    },
+    {
+      "p": {
+        "type": "uri",
+        "value": "http://dbpedia.org/property/label"
+      },
+      "valCount": {
+        "type": "literal",
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "value": "5"
+      }
+    },
+    {
+      "p": {
+        "type": "uri",
+        "value": "http://dbpedia.org/property/color"
+      },
+      "valCount": {
+        "type": "literal",
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "value": "5"
+      }
+    },
+    {
+      "p": {
+        "type": "uri",
+        "value": "http://dbpedia.org/property/value"
+      },
+      "valCount": {
+        "type": "literal",
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "value": "5"
+      }
+    },
+    {
+      "p": {
+        "type": "uri",
+        "value": "http://dbpedia.org/property/subdivisionType"
+      },
+      "valCount": {
+        "type": "literal",
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "value": "3"
+      }
+    },
+    {
+      "p": {
+        "type": "uri",
+        "value": "http://dbpedia.org/property/leaderTitle"
+      },
+      "valCount": {
+        "type": "literal",
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "value": "3"
+      }
+    },
+    {
+      "p": {
+        "type": "uri",
+        "value": "http://dbpedia.org/property/demographics1Info"
+      },
+      "valCount": {
+        "type": "literal",
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "value": "3"
+      }
+    },
+    {
+      "p": {
+        "type": "uri",
+        "value": "http://dbpedia.org/ontology/politicalLeader"
+      },
+      "valCount": {
+        "type": "literal",
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "value": "3"
+      }
+    },
+    {
+      "p": {
+        "type": "uri",
+        "value": "http://purl.org/dc/terms/subject"
+      },
+      "valCount": {
+        "type": "literal",
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "value": "2"
+      }
+    },
+    {
+      "p": {
+        "type": "uri",
+        "value": "http://dbpedia.org/property/imageCaption"
+      },
+      "valCount": {
+        "type": "literal",
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "value": "2"
+      }
+    },
+    {
+      "p": {
+        "type": "uri",
+        "value": "http://dbpedia.org/ontology/subdivision"
+      },
+      "valCount": {
+        "type": "literal",
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "value": "2"
+      }
+    },
+    {
+      "p": {
+        "type": "uri",
+        "value": "http://dbpedia.org/ontology/thumbnail"
+      },
+      "valCount": {
+        "type": "literal",
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "value": "1"
+      }
+    },
+    {
+      "p": {
+        "type": "uri",
+        "value": "http://dbpedia.org/property/utcOffset"
+      },
+      "valCount": {
+        "type": "literal",
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "value": "1"
+      }
+    },
+    {
+      "p": {
+        "type": "uri",
+        "value": "http://dbpedia.org/property/subdivisionName"
+      },
+      "valCount": {
+        "type": "literal",
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "value": "1"
+      }
+    },
+    {
+      "p": {
+        "type": "uri",
+        "value": "http://dbpedia.org/ontology/populationUrban"
+      },
+      "valCount": {
+        "type": "literal",
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "value": "1"
+      }
+    },
+    {
+      "p": {
+        "type": "uri",
+        "value": "http://dbpedia.org/property/partsType"
+      },
+      "valCount": {
+        "type": "literal",
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "value": "1"
+      }
+    },
+    {
+      "p": {
+        "type": "uri",
+        "value": "http://dbpedia.org/property/mapCaption"
+      },
+      "valCount": {
+        "type": "literal",
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "value": "1"
+      }
+    },
+    {
+      "p": {
+        "type": "uri",
+        "value": "http://www.w3.org/2003/01/geo/wgs84_pos#lat"
+      },
+      "valCount": {
+        "type": "literal",
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "value": "1"
+      }
+    },
+    {
+      "p": {
+        "type": "uri",
+        "value": "http://dbpedia.org/ontology/areaTotal"
+      },
+      "valCount": {
+        "type": "literal",
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "value": "1"
+      }
+    }
+  ]
+}

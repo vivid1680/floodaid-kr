@@ -1,0 +1,41 @@
+PREFIX fa:    <http://example.org/floodaid/ontology#>
+PREFIX res:   <http://example.org/floodaid/resource/>
+PREFIX gscen: <http://example.org/floodaid/graph/scenario/>
+PREFIX rdfs:  <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX dct:   <http://purl.org/dc/terms/>
+PREFIX owl:   <http://www.w3.org/2002/07/owl#>
+PREFIX skos:  <http://www.w3.org/2004/02/skos/core#>
+PREFIX wgs84: <http://www.w3.org/2003/01/geo/wgs84_pos#>
+PREFIX wd:    <http://www.wikidata.org/entity/>
+PREFIX wdt:   <http://www.wikidata.org/prop/direct/>
+PREFIX dbr:   <http://dbpedia.org/resource/>
+PREFIX dbo:   <http://dbpedia.org/ontology/>
+
+# CQ2: Which cut-off areas in Scenario S3 have no shelter reachable over open roads?
+# Exercises: Negation (FILTER NOT EXISTS) + shelter availability check
+SELECT DISTINCT ?area ?areaLabel ?nearestShelterLabel ?shelterCapacity ?shelterOccupancy
+WHERE {
+  ?area a ?cls ;
+        rdfs:label ?areaLabel ;
+        fa:nearestShelter ?shelter .
+  ?shelter rdfs:label ?nearestShelterLabel ;
+           fa:capacity ?shelterCapacity .
+  FILTER(STRSTARTS(STR(?area), "http://example.org/floodaid/resource/"))
+  FILTER(?cls IN (fa:Town, fa:Village) && LANG(?areaLabel) = "en")
+  GRAPH gscen:S3 {
+    ?shelter fa:occupancy ?shelterOccupancy .
+  }
+  # Area is cut off (no open road out of ?area)
+  FILTER NOT EXISTS {
+    ?link fa:connects ?area .
+    FILTER NOT EXISTS { GRAPH gscen:S3 { ?link fa:blockedBy ?ev . } }
+  }
+  # No open link leads to any other area with a shelter
+  FILTER NOT EXISTS {
+    ?link2 fa:connects ?area ; fa:connects ?otherArea .
+    FILTER(?otherArea != ?area)
+    ?otherShelter a fa:Shelter ; fa:locatedIn ?otherArea .
+    FILTER NOT EXISTS { GRAPH gscen:S3 { ?link2 fa:blockedBy ?ev2 . } }
+  }
+}
+ORDER BY DESC(?shelterOccupancy)

@@ -1,0 +1,10 @@
+id,label_en,item_type,stored_at,stock_quantity,is_synthetic
+sup_food_nowshera,Emergency Food Packs (Nowshera HQ),FoodPack,depot_nowshera_hq,2400,True
+sup_tents_nowshera,Family Tents (Nowshera HQ),Tent,depot_nowshera_hq,450,True
+sup_med_nowshera,Emergency Medical Kits (Nowshera HQ),MedicalKit,depot_nowshera_hq,600,True
+sup_food_pabbi,Emergency Food Packs (Pabbi),FoodPack,depot_pabbi_station,1200,True
+sup_tents_pabbi,Family Tents (Pabbi),Tent,depot_pabbi_station,220,True
+sup_med_pabbi,Emergency Medical Kits (Pabbi),MedicalKit,depot_pabbi_station,300,True
+sup_food_jehangira,Emergency Food Packs (Jehangira),FoodPack,depot_jehangira_east,1500,True
+sup_tents_jehangira,Family Tents (Jehangira),Tent,depot_jehangira_east,280,True
+sup_med_jehangira,Emergency Medical Kits (Jehangira),MedicalKit,depot_jehangira_east,350,True

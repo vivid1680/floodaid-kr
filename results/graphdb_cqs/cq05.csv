@@ -1,0 +1,10 @@
+depotLabel,supplyLabel,stockQuantity,vehicleLabel,vehicleClass,fuelRange,capacity
+Rescue 1122 Nowshera HQ & Junction Depot,Emergency Food Packs (Nowshera HQ),2400,Rescue 1122 Ambulance A1,http://example.org/floodaid/ontology#Ambulance,300.0,4
+Rescue 1122 Nowshera HQ & Junction Depot,Emergency Food Packs (Nowshera HQ),2400,Rescue Truck NWS-01,http://example.org/floodaid/ontology#Truck,420.0,5000
+Rescue 1122 Nowshera HQ & Junction Depot,Emergency Food Packs (Nowshera HQ),2400,Rescue Truck NWS-02,http://example.org/floodaid/ontology#Truck,380.0,5000
+PDMA Jehangira East Relief Depot,Emergency Food Packs (Jehangira),1500,PDMA Truck JEH-01,http://example.org/floodaid/ontology#Truck,400.0,4500
+Rescue 1122 Pabbi Relief Depot,Emergency Food Packs (Pabbi),1200,Relief Truck PAB-01,http://example.org/floodaid/ontology#Truck,350.0,4000
+Rescue 1122 Pabbi Relief Depot,Emergency Food Packs (Pabbi),1200,Rescue 1122 Ambulance A2,http://example.org/floodaid/ontology#Ambulance,280.0,4
+Rescue 1122 Nowshera HQ & Junction Depot,Emergency Medical Kits (Nowshera HQ),600,Rescue 1122 Ambulance A1,http://example.org/floodaid/ontology#Ambulance,300.0,4
+Rescue 1122 Nowshera HQ & Junction Depot,Emergency Medical Kits (Nowshera HQ),600,Rescue Truck NWS-01,http://example.org/floodaid/ontology#Truck,420.0,5000
+Rescue 1122 Nowshera HQ & Junction Depot,Emergency Medical Kits (Nowshera HQ),600,Rescue Truck NWS-02,http://example.org/floodaid/ontology#Truck,380.0,5000

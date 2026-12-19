@@ -1,0 +1,384 @@
+@prefix fa: <http://example.org/floodaid/ontology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.org/floodaid/graph/scenario/S5> {
+    <http://example.org/floodaid/resource/Bridge/bridge_bara_taru_wazir> a fa:OpenLink ;
+        fa:isBlocked false .
+
+    <http://example.org/floodaid/resource/Bridge/bridge_kabul_akora_misri> a fa:OpenLink ;
+        fa:isBlocked false .
+
+    <http://example.org/floodaid/resource/Bridge/bridge_kabul_jehangira_mughalki> a fa:OpenLink ;
+        fa:isBlocked false .
+
+    <http://example.org/floodaid/resource/Bridge/bridge_kabul_kheshgi_amangarh> fa:blockedBy <http://example.org/floodaid/resource/FloodEvent/ev_s5_kabul> ;
+        fa:isBlocked true .
+
+    <http://example.org/floodaid/resource/Bridge/bridge_kabul_nowshera_pir_sabaq> fa:blockedBy <http://example.org/floodaid/resource/FloodEvent/ev_s5_kabul> ;
+        fa:isBlocked true .
+
+    <http://example.org/floodaid/resource/Bridge/bridge_kabul_nowshera_risalpur> a fa:OpenLink ;
+        fa:isBlocked false .
+
+    <http://example.org/floodaid/resource/Bridge/bridge_kabul_pabbi_banda> a fa:OpenLink ;
+        fa:isBlocked false .
+
+    <http://example.org/floodaid/resource/Bridge/bridge_kalan_kheshgi> fa:blockedBy <http://example.org/floodaid/resource/FloodEvent/ev_s5_kabul> ;
+        fa:isBlocked true .
+
+    <http://example.org/floodaid/resource/Bridge/bridge_manki_nizampur> a fa:OpenLink ;
+        fa:isBlocked false .
+
+    <http://example.org/floodaid/resource/Bridge/bridge_pir_sabaq_misri> fa:blockedBy <http://example.org/floodaid/resource/FloodEvent/ev_s5_kabul> ;
+        fa:isBlocked true .
+
+    <http://example.org/floodaid/resource/Bridge/bridge_shaidu_mughalki> a fa:OpenLink ;
+        fa:isBlocked false .
+
+    <http://example.org/floodaid/resource/FloodObservation/obs_s5_akora_khattak> a fa:FloodObservation,
+            owl:NamedIndividual ;
+        fa:floodLevel 2.56 ;
+        fa:isSynthetic true ;
+        fa:observationOf <http://example.org/floodaid/resource/Town/akora_khattak> .
+
+    <http://example.org/floodaid/resource/FloodObservation/obs_s5_amangarh> a fa:FloodObservation,
+            owl:NamedIndividual ;
+        fa:floodLevel 2.53 ;
+        fa:isSynthetic true ;
+        fa:observationOf <http://example.org/floodaid/resource/Village/amangarh> .
+
+    <http://example.org/floodaid/resource/FloodObservation/obs_s5_azakhel> a fa:FloodObservation,
+            owl:NamedIndividual ;
+        fa:floodLevel 1.90 ;
+        fa:isSynthetic true ;
+        fa:observationOf <http://example.org/floodaid/resource/Village/azakhel> .
+
+    <http://example.org/floodaid/resource/FloodObservation/obs_s5_banda_sheikh_ismail> a fa:FloodObservation,
+            owl:NamedIndividual ;
+        fa:floodLevel 2.15 ;
+        fa:isSynthetic true ;
+        fa:observationOf <http://example.org/floodaid/resource/Village/banda_sheikh_ismail> .
+
+    <http://example.org/floodaid/resource/FloodObservation/obs_s5_cherat> a fa:FloodObservation,
+            owl:NamedIndividual ;
+        fa:floodLevel 0.15 ;
+        fa:isSynthetic true ;
+        fa:observationOf <http://example.org/floodaid/resource/Town/cherat> .
+
+    <http://example.org/floodaid/resource/FloodObservation/obs_s5_jalozai> a fa:FloodObservation,
+            owl:NamedIndividual ;
+        fa:floodLevel 0.61 ;
+        fa:isSynthetic true ;
+        fa:observationOf <http://example.org/floodaid/resource/Village/jalozai> .
+
+    <http://example.org/floodaid/resource/FloodObservation/obs_s5_jehangira> a fa:FloodObservation,
+            owl:NamedIndividual ;
+        fa:floodLevel 1.84 ;
+        fa:isSynthetic true ;
+        fa:observationOf <http://example.org/floodaid/resource/Town/jehangira> .
+
+    <http://example.org/floodaid/resource/FloodObservation/obs_s5_khairabad> a fa:FloodObservation,
+            owl:NamedIndividual ;
+        fa:floodLevel 1.52 ;
+        fa:isSynthetic true ;
+        fa:observationOf <http://example.org/floodaid/resource/Village/khairabad> .
+
+    <http://example.org/floodaid/resource/FloodObservation/obs_s5_kheshgi> a fa:FloodObservation,
+            owl:NamedIndividual ;
+        fa:floodLevel 3.06 ;
+        fa:isSynthetic true ;
+        fa:observationOf <http://example.org/floodaid/resource/Village/kheshgi> .
+
+    <http://example.org/floodaid/resource/FloodObservation/obs_s5_manki_sharif> a fa:FloodObservation,
+            owl:NamedIndividual ;
+        fa:floodLevel 0.46 ;
+        fa:isSynthetic true ;
+        fa:observationOf <http://example.org/floodaid/resource/Town/manki_sharif> .
+
+    <http://example.org/floodaid/resource/FloodObservation/obs_s5_misri_banda> a fa:FloodObservation,
+            owl:NamedIndividual ;
+        fa:floodLevel 2.79 ;
+        fa:isSynthetic true ;
+        fa:observationOf <http://example.org/floodaid/resource/Village/misri_banda> .
+
+    <http://example.org/floodaid/resource/FloodObservation/obs_s5_mughalki> a fa:FloodObservation,
+            owl:NamedIndividual ;
+        fa:floodLevel 2.75 ;
+        fa:isSynthetic true ;
+        fa:observationOf <http://example.org/floodaid/resource/Village/mughalki> .
+
+    <http://example.org/floodaid/resource/FloodObservation/obs_s5_nizampur> a fa:FloodObservation,
+            owl:NamedIndividual ;
+        fa:floodLevel 0.80 ;
+        fa:isSynthetic true ;
+        fa:observationOf <http://example.org/floodaid/resource/Town/nizampur> .
+
+    <http://example.org/floodaid/resource/FloodObservation/obs_s5_nowshera_city> a fa:FloodObservation,
+            owl:NamedIndividual ;
+        fa:floodLevel 2.41 ;
+        fa:isSynthetic true ;
+        fa:observationOf <http://example.org/floodaid/resource/Town/nowshera_city> .
+
+    <http://example.org/floodaid/resource/FloodObservation/obs_s5_nowshera_kalan> a fa:FloodObservation,
+            owl:NamedIndividual ;
+        fa:floodLevel 3.16 ;
+        fa:isSynthetic true ;
+        fa:observationOf <http://example.org/floodaid/resource/Town/nowshera_kalan> .
+
+    <http://example.org/floodaid/resource/FloodObservation/obs_s5_pabbi> a fa:FloodObservation,
+            owl:NamedIndividual ;
+        fa:floodLevel 2.29 ;
+        fa:isSynthetic true ;
+        fa:observationOf <http://example.org/floodaid/resource/Town/pabbi> .
+
+    <http://example.org/floodaid/resource/FloodObservation/obs_s5_pir_sabaq> a fa:FloodObservation,
+            owl:NamedIndividual ;
+        fa:floodLevel 3.35 ;
+        fa:isSynthetic true ;
+        fa:observationOf <http://example.org/floodaid/resource/Village/pir_sabaq> .
+
+    <http://example.org/floodaid/resource/FloodObservation/obs_s5_risalpur> a fa:FloodObservation,
+            owl:NamedIndividual ;
+        fa:floodLevel 1.62 ;
+        fa:isSynthetic true ;
+        fa:observationOf <http://example.org/floodaid/resource/Town/risalpur> .
+
+    <http://example.org/floodaid/resource/FloodObservation/obs_s5_shaidu> a fa:FloodObservation,
+            owl:NamedIndividual ;
+        fa:floodLevel 1.65 ;
+        fa:isSynthetic true ;
+        fa:observationOf <http://example.org/floodaid/resource/Town/shaidu> .
+
+    <http://example.org/floodaid/resource/FloodObservation/obs_s5_taru_jabba> a fa:FloodObservation,
+            owl:NamedIndividual ;
+        fa:floodLevel 1.40 ;
+        fa:isSynthetic true ;
+        fa:observationOf <http://example.org/floodaid/resource/Village/taru_jabba> .
+
+    <http://example.org/floodaid/resource/FloodObservation/obs_s5_wazir_garhi> a fa:FloodObservation,
+            owl:NamedIndividual ;
+        fa:floodLevel 1.08 ;
+        fa:isSynthetic true ;
+        fa:observationOf <http://example.org/floodaid/resource/Village/wazir_garhi> .
+
+    <http://example.org/floodaid/resource/FloodObservation/obs_s5_ziarat_kaka_sahib> a fa:FloodObservation,
+            owl:NamedIndividual ;
+        fa:floodLevel 0.39 ;
+        fa:isSynthetic true ;
+        fa:observationOf <http://example.org/floodaid/resource/Village/ziarat_kaka_sahib> .
+
+    <http://example.org/floodaid/resource/Road/road_akora_shaidu> a fa:OpenLink ;
+        fa:isBlocked false .
+
+    <http://example.org/floodaid/resource/Road/road_amangarh_manki> a fa:OpenLink ;
+        fa:isBlocked false .
+
+    <http://example.org/floodaid/resource/Road/road_azakhel_cherat> a fa:OpenLink ;
+        fa:isBlocked false .
+
+    <http://example.org/floodaid/resource/Road/road_azakhel_wazir> a fa:OpenLink ;
+        fa:isBlocked false .
+
+    <http://example.org/floodaid/resource/Road/road_banda_risalpur> a fa:OpenLink ;
+        fa:isBlocked false .
+
+    <http://example.org/floodaid/resource/Road/road_cherat_manki> a fa:OpenLink ;
+        fa:isBlocked false .
+
+    <http://example.org/floodaid/resource/Road/road_cherat_nizampur> a fa:OpenLink ;
+        fa:isBlocked false .
+
+    <http://example.org/floodaid/resource/Road/road_jalozai_azakhel> a fa:OpenLink ;
+        fa:isBlocked false .
+
+    <http://example.org/floodaid/resource/Road/road_jalozai_cherat> a fa:OpenLink ;
+        fa:isBlocked false .
+
+    <http://example.org/floodaid/resource/Road/road_jehangira_nizampur> a fa:OpenLink ;
+        fa:isBlocked false .
+
+    <http://example.org/floodaid/resource/Road/road_kaka_akora> a fa:OpenLink ;
+        fa:isBlocked false .
+
+    <http://example.org/floodaid/resource/Road/road_kaka_nizampur> a fa:OpenLink ;
+        fa:isBlocked false .
+
+    <http://example.org/floodaid/resource/Road/road_kalan_amangarh_bypass> a fa:OpenLink ;
+        fa:isBlocked false .
+
+    <http://example.org/floodaid/resource/Road/road_kalan_manki> a fa:OpenLink ;
+        fa:isBlocked false .
+
+    <http://example.org/floodaid/resource/Road/road_khairabad_jehangira> a fa:OpenLink ;
+        fa:isBlocked false .
+
+    <http://example.org/floodaid/resource/Road/road_khairabad_nizampur> a fa:OpenLink ;
+        fa:isBlocked false .
+
+    <http://example.org/floodaid/resource/Road/road_kheshgi_pir_sabaq> fa:blockedBy <http://example.org/floodaid/resource/FloodEvent/ev_s5_kabul> ;
+        fa:isBlocked true .
+
+    <http://example.org/floodaid/resource/Road/road_m1_banda_kheshgi> fa:blockedBy <http://example.org/floodaid/resource/FloodEvent/ev_s5_kabul> ;
+        fa:isBlocked true .
+
+    <http://example.org/floodaid/resource/Road/road_m1_kheshgi_risalpur> fa:blockedBy <http://example.org/floodaid/resource/FloodEvent/ev_s5_kabul> ;
+        fa:isBlocked true .
+
+    <http://example.org/floodaid/resource/Road/road_m1_misri_mughalki> a fa:OpenLink ;
+        fa:isBlocked false .
+
+    <http://example.org/floodaid/resource/Road/road_m1_risalpur_misri> a fa:OpenLink ;
+        fa:isBlocked false .
+
+    <http://example.org/floodaid/resource/Road/road_m1_risalpur_pir_sabaq> fa:blockedBy <http://example.org/floodaid/resource/FloodEvent/ev_s5_kabul> ;
+        fa:isBlocked true .
+
+    <http://example.org/floodaid/resource/Road/road_manki_kaka> a fa:OpenLink ;
+        fa:isBlocked false .
+
+    <http://example.org/floodaid/resource/Road/road_n5_akora_khairabad> a fa:OpenLink ;
+        fa:isBlocked false .
+
+    <http://example.org/floodaid/resource/Road/road_n5_amangarh_nowshera_kalan> a fa:OpenLink ;
+        fa:isBlocked false .
+
+    <http://example.org/floodaid/resource/Road/road_n5_azakhel_amangarh> a fa:OpenLink ;
+        fa:isBlocked false .
+
+    <http://example.org/floodaid/resource/Road/road_n5_kalan_nowshera> a fa:OpenLink ;
+        fa:isBlocked false .
+
+    <http://example.org/floodaid/resource/Road/road_n5_khairabad_shaidu> a fa:OpenLink ;
+        fa:isBlocked false .
+
+    <http://example.org/floodaid/resource/Road/road_n5_nowshera_akora> a fa:OpenLink ;
+        fa:isBlocked false .
+
+    <http://example.org/floodaid/resource/Road/road_n5_pabbi_azakhel> a fa:OpenLink ;
+        fa:isBlocked false .
+
+    <http://example.org/floodaid/resource/Road/road_n5_shaidu_jehangira> a fa:OpenLink ;
+        fa:isBlocked false .
+
+    <http://example.org/floodaid/resource/Road/road_n5_taru_pabbi> a fa:OpenLink ;
+        fa:isBlocked false .
+
+    <http://example.org/floodaid/resource/Road/road_nowshera_kaka> a fa:OpenLink ;
+        fa:isBlocked false .
+
+    <http://example.org/floodaid/resource/Road/road_nowshera_khairabad> a fa:OpenLink ;
+        fa:isBlocked false .
+
+    <http://example.org/floodaid/resource/Road/road_nowshera_manki> a fa:OpenLink ;
+        fa:isBlocked false .
+
+    <http://example.org/floodaid/resource/Road/road_pabbi_jalozai> a fa:OpenLink ;
+        fa:isBlocked false .
+
+    <http://example.org/floodaid/resource/Road/road_pabbi_wazir> a fa:OpenLink ;
+        fa:isBlocked false .
+
+    <http://example.org/floodaid/resource/Road/road_pir_sabaq_akora> fa:blockedBy <http://example.org/floodaid/resource/FloodEvent/ev_s5_kabul> ;
+        fa:isBlocked true .
+
+    <http://example.org/floodaid/resource/Road/road_taru_banda> a fa:OpenLink ;
+        fa:isBlocked false .
+
+    <http://example.org/floodaid/resource/Road/road_taru_jalozai> a fa:OpenLink ;
+        fa:isBlocked false .
+
+    <http://example.org/floodaid/resource/Road/road_wazir_jalozai> a fa:OpenLink ;
+        fa:isBlocked false .
+
+    <http://example.org/floodaid/resource/Shelter/shelter_gdgc_jalozai> fa:occupancy 410 .
+
+    <http://example.org/floodaid/resource/Shelter/shelter_gghs_nowshera_kalan> fa:occupancy 640 .
+
+    <http://example.org/floodaid/resource/Shelter/shelter_ghs_jehangira> fa:occupancy 310 .
+
+    <http://example.org/floodaid/resource/Shelter/shelter_ghs_pabbi> fa:occupancy 470 .
+
+    <http://example.org/floodaid/resource/Shelter/shelter_ghs_pir_sabaq> fa:occupancy 360 .
+
+    <http://example.org/floodaid/resource/Shelter/shelter_ghs_risalpur> fa:occupancy 260 .
+
+    <http://example.org/floodaid/resource/Shelter/shelter_khairabad_camp> fa:occupancy 620 .
+
+    <http://example.org/floodaid/resource/FloodScenario/S5> a fa:FloodScenario,
+            owl:NamedIndividual ;
+        rdfs:label "Scenario S5: Severe Flood + Scarce Resources"@en ;
+        fa:isSynthetic true ;
+        rdfs:comment "Severe flood blockages with 50% depot stock & fleet availability."@en .
+
+    <http://example.org/floodaid/resource/Town/akora_khattak> fa:affectedBy <http://example.org/floodaid/resource/FloodEvent/ev_s5_kabul> ;
+        fa:urgencyScore 0.546 .
+
+    <http://example.org/floodaid/resource/Town/cherat> fa:urgencyScore 0.045 .
+
+    <http://example.org/floodaid/resource/Town/jehangira> fa:affectedBy <http://example.org/floodaid/resource/FloodEvent/ev_s5_kabul> ;
+        fa:urgencyScore 0.292 .
+
+    <http://example.org/floodaid/resource/Town/manki_sharif> fa:urgencyScore 0.107 .
+
+    <http://example.org/floodaid/resource/Town/nizampur> fa:urgencyScore 0.147 .
+
+    <http://example.org/floodaid/resource/Town/nowshera_city> fa:affectedBy <http://example.org/floodaid/resource/FloodEvent/ev_s5_kabul> ;
+        fa:urgencyScore 0.516 .
+
+    <http://example.org/floodaid/resource/Town/nowshera_kalan> fa:affectedBy <http://example.org/floodaid/resource/FloodEvent/ev_s5_kabul> ;
+        fa:urgencyScore 0.636 .
+
+    <http://example.org/floodaid/resource/Town/pabbi> fa:affectedBy <http://example.org/floodaid/resource/FloodEvent/ev_s5_kabul> ;
+        fa:urgencyScore 0.550 .
+
+    <http://example.org/floodaid/resource/Town/risalpur> fa:affectedBy <http://example.org/floodaid/resource/FloodEvent/ev_s5_kabul> ;
+        fa:urgencyScore 0.245 .
+
+    <http://example.org/floodaid/resource/Town/shaidu> fa:affectedBy <http://example.org/floodaid/resource/FloodEvent/ev_s5_kabul> ;
+        fa:urgencyScore 0.217 .
+
+    <http://example.org/floodaid/resource/Village/amangarh> fa:affectedBy <http://example.org/floodaid/resource/FloodEvent/ev_s5_kabul> ;
+        fa:urgencyScore 0.512 .
+
+    <http://example.org/floodaid/resource/Village/azakhel> fa:affectedBy <http://example.org/floodaid/resource/FloodEvent/ev_s5_kabul> ;
+        fa:urgencyScore 0.450 .
+
+    <http://example.org/floodaid/resource/Village/banda_sheikh_ismail> fa:affectedBy <http://example.org/floodaid/resource/FloodEvent/ev_s5_kabul> ;
+        fa:urgencyScore 0.443 .
+
+    <http://example.org/floodaid/resource/Village/jalozai> fa:urgencyScore 0.119 .
+
+    <http://example.org/floodaid/resource/Village/khairabad> fa:affectedBy <http://example.org/floodaid/resource/FloodEvent/ev_s5_kabul> ;
+        fa:urgencyScore 0.197 .
+
+    <http://example.org/floodaid/resource/Village/kheshgi> fa:affectedBy <http://example.org/floodaid/resource/FloodEvent/ev_s5_kabul> ;
+        fa:urgencyScore 0.744 .
+
+    <http://example.org/floodaid/resource/Village/misri_banda> fa:affectedBy <http://example.org/floodaid/resource/FloodEvent/ev_s5_kabul> ;
+        fa:urgencyScore 0.498 .
+
+    <http://example.org/floodaid/resource/Village/mughalki> fa:affectedBy <http://example.org/floodaid/resource/FloodEvent/ev_s5_kabul> ;
+        fa:urgencyScore 0.483 .
+
+    <http://example.org/floodaid/resource/Village/pir_sabaq> fa:affectedBy <http://example.org/floodaid/resource/FloodEvent/ev_s5_kabul> ;
+        fa:urgencyScore 0.759 .
+
+    <http://example.org/floodaid/resource/Village/taru_jabba> fa:affectedBy <http://example.org/floodaid/resource/FloodEvent/ev_s5_kabul> ;
+        fa:urgencyScore 0.219 .
+
+    <http://example.org/floodaid/resource/Village/wazir_garhi> fa:affectedBy <http://example.org/floodaid/resource/FloodEvent/ev_s5_kabul> ;
+        fa:urgencyScore 0.141 .
+
+    <http://example.org/floodaid/resource/Village/ziarat_kaka_sahib> fa:urgencyScore 0.089 .
+
+    <http://example.org/floodaid/resource/FloodEvent/ev_s5_kabul> a fa:FloodEvent,
+            owl:NamedIndividual ;
+        rdfs:label "S5 Kabul River Flood Event"@en ;
+        fa:hasSeverity fa:Critical ;
+        fa:isSynthetic true ;
+        fa:overflowedFrom <http://example.org/floodaid/resource/River/kabul_river> ;
+        fa:partOfScenario <http://example.org/floodaid/resource/FloodScenario/S5> .
+}
+

@@ -1,0 +1,351 @@
+{
+  "endpoint": "https://query.wikidata.org/sparql",
+  "result_count": 14,
+  "sample_bindings": [
+    {
+      "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q843"
+      },
+      "enwiki": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Pakistan"
+      },
+      "geonames": {
+        "type": "literal",
+        "value": "1168579"
+      },
+      "coord": {
+        "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type": "literal",
+        "value": "Point(71.0 30.0)"
+      },
+      "pop": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+        "type": "literal",
+        "value": "255219554"
+      },
+      "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Pakistan"
+      },
+      "desc": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "sovereign state in South Asia"
+      }
+    },
+    {
+      "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q7348"
+      },
+      "enwiki": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Indus_River"
+      },
+      "geonames": {
+        "type": "literal",
+        "value": "1115007"
+      },
+      "coord": {
+        "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type": "literal",
+        "value": "Point(81.7684 31.2421)"
+      },
+      "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Indus River"
+      },
+      "desc": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "river in Asia"
+      }
+    },
+    {
+      "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q7348"
+      },
+      "enwiki": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Indus_River"
+      },
+      "geonames": {
+        "type": "literal",
+        "value": "1115007"
+      },
+      "coord": {
+        "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type": "literal",
+        "value": "Point(67.4308 23.9944)"
+      },
+      "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Indus River"
+      },
+      "desc": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "river in Asia"
+      }
+    },
+    {
+      "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q192901"
+      },
+      "enwiki": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Le_Buisson,_Loz%C3%A8re"
+      },
+      "geonames": {
+        "type": "literal",
+        "value": "6456937"
+      },
+      "coord": {
+        "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type": "literal",
+        "value": "Point(3.235 44.6275)"
+      },
+      "pop": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+        "type": "literal",
+        "value": "221"
+      },
+      "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Le Buisson"
+      },
+      "desc": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "commune in Lozère, France"
+      }
+    },
+    {
+      "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q1026126"
+      },
+      "enwiki": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Huby-Saint-Leu"
+      },
+      "geonames": {
+        "type": "literal",
+        "value": "6439632"
+      },
+      "coord": {
+        "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type": "literal",
+        "value": "Point(2.037222222 50.382222222)"
+      },
+      "pop": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+        "type": "literal",
+        "value": "840"
+      },
+      "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Huby-Saint-Leu"
+      },
+      "desc": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "commune in Pas-de-Calais, France"
+      }
+    },
+    {
+      "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q183314"
+      },
+      "enwiki": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Khyber_Pakhtunkhwa"
+      },
+      "geonames": {
+        "type": "literal",
+        "value": "1168873"
+      },
+      "coord": {
+        "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type": "literal",
+        "value": "Point(72.18 34.343)"
+      },
+      "pop": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+        "type": "literal",
+        "value": "26896829"
+      },
+      "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Khyber Pakhtunkhwa"
+      },
+      "desc": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "province of Pakistan"
+      }
+    },
+    {
+      "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q8511"
+      },
+      "enwiki": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Lorenzo_di_Credi"
+      },
+      "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Lorenzo di Credi"
+      },
+      "desc": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Italian Renaissance painter and sculptor (c.1459-1537)"
+      }
+    },
+    {
+      "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q1654684"
+      },
+      "enwiki": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Sergey_Galitsky"
+      },
+      "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Sergey Galitsky"
+      },
+      "desc": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Russian businessman"
+      }
+    },
+    {
+      "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q5091844"
+      },
+      "enwiki": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Cherating"
+      },
+      "coord": {
+        "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type": "literal",
+        "value": "Point(103.386972222 4.129277777)"
+      },
+      "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Cherating"
+      },
+      "desc": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "human settlement in Malaysia"
+      }
+    },
+    {
+      "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q6176359"
+      },
+      "enwiki": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Jeffrey_Wood"
+      },
+      "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Jeffrey Wood"
+      },
+      "desc": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "American politician, Wisconsin State Assembly member"
+      }
+    },
+    {
+      "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q7335833"
+      },
+      "enwiki": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Risca_RFC"
+      },
+      "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Risca RFC"
+      },
+      "desc": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Welsh rugby union football club"
+      }
+    },
+    {
+      "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q2569503"
+      },
+      "coord": {
+        "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type": "literal",
+        "value": "Point(-48.564779 -27.721402)"
+      },
+      "itemLabel": {
+        "type": "literal",
+        "value": "Q2569503"
+      }
+    },
+    {
+      "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q2572981"
+      },
+      "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Wilhelm Halffter"
+      },
+      "desc": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "German photographer (1821–1901)"
+      }
+    },
+    {
+      "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q113596272"
+      },
+      "itemLabel": {
+        "type": "literal",
+        "value": "Q113596272"
+      },
+      "desc": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Wikimedia category"
+      }
+    }
+  ]
+}

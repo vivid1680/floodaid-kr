@@ -1,0 +1,72 @@
+[
+  {
+    "role": "Hospital",
+    "query": "Qazi Hussain Ahmed Medical Complex, Nowshera",
+    "name": "Qazi Hussain Ahmed Medical Complex",
+    "osm_type": "way",
+    "osm_id": 1232604528,
+    "lat": 34.013881,
+    "lon": 71.990266,
+    "display_name": "Qazi Hussain Ahmed Medical Complex, مردان - مالاکنڈ روڈ, نوشہرہ, تحصیل نوشہرہ, ضلع نوشہرہ, پشاور ڈویژن, خیبر پختونخوا, 24100, پاکستان"
+  },
+  {
+    "role": "Hospital",
+    "query": "DHQ Hospital Nowshera",
+    "name": "DHQ Hospital Nowshera",
+    "osm_type": "node",
+    "osm_id": 4273483395,
+    "lat": 34.0109207,
+    "lon": 71.9753741,
+    "display_name": "DHQ Hospital Nowshera, مردان - مالاکنڈ روڈ, نوشہرہ, تحصیل نوشہرہ, ضلع نوشہرہ, پشاور ڈویژن, خیبر پختونخوا, 24100, پاکستان"
+  },
+  {
+    "role": "Hospital",
+    "query": "CMH Nowshera",
+    "name": "CMH Nowshera",
+    "osm_type": "way",
+    "osm_id": 319129156,
+    "lat": 34.0015865,
+    "lon": 71.9847103,
+    "display_name": "CMH Nowshera, Bus Station, نوشہرہ, تحصیل نوشہرہ, ضلع نوشہرہ, پشاور ڈویژن, خیبر پختونخوا, 24100, پاکستان"
+  },
+  {
+    "role": "Hospital",
+    "query": "Pabbi Hospital, Nowshera",
+    "name": "Govt Degree Girls College Jalozai Nowshera",
+    "osm_type": "way",
+    "osm_id": 1138062232,
+    "lat": 33.9281477,
+    "lon": 71.8102499,
+    "display_name": "Govt Degree Girls College Jalozai Nowshera, چرات روڈ, نیک نام خیل, تحصیل پبی, ضلع نوشہرہ, پشاور ڈویژن, خیبر پختونخوا, پاکستان"
+  },
+  {
+    "role": "Shelter",
+    "query": "Government College Nowshera",
+    "name": "Government Institute of Commerce",
+    "osm_type": "node",
+    "osm_id": 5051056521,
+    "lat": 31.95999,
+    "lon": 73.969874,
+    "display_name": "Government Institute of Commerce, فارُوق آباد‎ روڈ, کھارا, تحصیل نوشہرہ ورکاں, ضلع گوجرانوالہ, گوجرانوالہ ڈویژن, پنجاب, 52370, پاکستان"
+  },
+  {
+    "role": "Depot",
+    "query": "Rescue 1122 Nowshera",
+    "name": "rescue 1122",
+    "osm_type": "node",
+    "osm_id": 4528007691,
+    "lat": 31.9644459,
+    "lon": 73.9744136,
+    "display_name": "rescue 1122, فارُوق آباد‎ روڈ, کھارا, تحصیل نوشہرہ ورکاں, ضلع گوجرانوالہ, گوجرانوالہ ڈویژن, پنجاب, پاکستان"
+  },
+  {
+    "role": "Depot",
+    "query": "Nowshera Railway Station",
+    "name": "نوشہرہ جنکشن",
+    "osm_type": "node",
+    "osm_id": 863716247,
+    "lat": 34.000228,
+    "lon": 72.0054602,
+    "display_name": "نوشہرہ جنکشن, Kaka Saib - Nowkahr Road, NOWSHERA CANTT - CANTONMENT AREA, بد راشي, نوشہرہ, تحصیل نوشہرہ, ضلع نوشہرہ, پشاور ڈویژن, خیبر پختونخوا, 24100, پاکستان"
+  }
+]
