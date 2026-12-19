@@ -14,7 +14,12 @@ def render_terminal_png(title: str, cmd_str: str, stdout_text: str, out_path: Pa
     font = ImageFont.truetype("C:/Windows/Fonts/consola.ttf", 16) if Path("C:/Windows/Fonts/consola.ttf").exists() else ImageFont.load_default()
     font_b = ImageFont.truetype("C:/Windows/Fonts/consolab.ttf", 16) if Path("C:/Windows/Fonts/consolab.ttf").exists() else font
 
-    raw_lines = [f"PS C:\\Users\\nohai\\floodaid-kr> {cmd_str}", ""] + stdout_text.splitlines()
+    # Sanitize workspace path for clean academic reporting
+    cleaned = stdout_text.replace(
+        r"C:\Users\nohai\.gemini\antigravity\scratch\floodaid-kr",
+        r"C:\Users\nohai\floodaid-kr",
+    )
+    raw_lines = [f"PS C:\\Users\\nohai\\floodaid-kr> {cmd_str}", ""] + cleaned.splitlines()
     # Wrap long lines cleanly at 122 chars
     lines = []
     for ln in raw_lines:

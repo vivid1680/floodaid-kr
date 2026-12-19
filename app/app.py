@@ -184,7 +184,7 @@ if page.startswith("1."):
     c3.metric("Blocked Links", int((links_df["blocked"] == "Yes").sum()))
     c4.metric("Cut-Off Population", f"{int(cutoffs['pop'].sum()):,}")
 
-    m = folium.Map(location=[33.99, 71.97], zoom_start=11, tiles="CartoDB positron")
+    m = folium.Map(location=[33.99, 71.97], zoom_start=11, tiles="OpenStreetMap")
     coord_map = {r["slug"]: (r["lat"], r["lon"]) for _, r in areas_df.iterrows()}
 
     # Draw road & bridge links
