@@ -13,7 +13,7 @@ PREFIX dbo:   <http://dbpedia.org/ontology/>
 
 # CQ4: Which shelters are overloaded (occupancy > capacity), and which hospitals are located in cut-off areas (S3)?
 # Exercises: UNION combining SWRL-equivalent overload condition & IsolatedHospital condition
-SELECT ?alertType ?facilityLabel ?areaLabel ?detail
+SELECT DISTINCT ?alertType ?facilityLabel ?areaLabel ?detail
 WHERE {
   {
     ?fac a fa:Shelter ;
@@ -21,6 +21,8 @@ WHERE {
          fa:locatedIn ?area ;
          fa:capacity ?cap .
     ?area rdfs:label ?areaLabel .
+    FILTER(STRSTARTS(STR(?fac), "http://example.org/floodaid/resource/"))
+    FILTER(STRSTARTS(STR(?area), "http://example.org/floodaid/resource/"))
     FILTER(LANG(?areaLabel) = "en")
     GRAPH gscen:S3 { ?fac fa:occupancy ?occ . }
     FILTER(?occ > ?cap)
@@ -33,7 +35,10 @@ WHERE {
          rdfs:label ?facilityLabel ;
          fa:locatedIn ?area .
     ?area rdfs:label ?areaLabel .
+    FILTER(STRSTARTS(STR(?fac), "http://example.org/floodaid/resource/"))
+    FILTER(STRSTARTS(STR(?area), "http://example.org/floodaid/resource/"))
     FILTER(LANG(?areaLabel) = "en")
+    ?incLink fa:connects ?area .
     FILTER NOT EXISTS {
       ?l fa:connects ?area .
       FILTER NOT EXISTS { GRAPH gscen:S3 { ?l fa:blockedBy ?e . } }

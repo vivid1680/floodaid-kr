@@ -11,8 +11,9 @@ PREFIX wdt:   <http://www.wikidata.org/prop/direct/>
 PREFIX dbr:   <http://dbpedia.org/resource/>
 PREFIX dbo:   <http://dbpedia.org/ontology/>
 
-# CQ6: In Scenario S4 (Bridge Failure) vs S3 (Severe), how many areas and total residents lose road access?
-# Exercises: Aggregation (COUNT, SUM) across named graphs
+# CQ6: Across Scenarios S1-S5, how many areas and total residents lose all road access?
+# Exercises: Aggregation (COUNT, SUM) across named graphs (requires >=1 incident link so
+# disconnected S6 validation-test nodes are excluded)
 SELECT ?scenarioLabel (COUNT(DISTINCT ?area) AS ?cutOffAreas) (SUM(?pop) AS ?affectedPopulation)
 WHERE {
   VALUES ?g { gscen:S1 gscen:S2 gscen:S3 gscen:S4 gscen:S5 }
@@ -20,13 +21,19 @@ WHERE {
     ?sc a fa:FloodScenario ;
         rdfs:label ?scenarioLabel .
   }
-  ?area a ?cls ;
-        fa:population ?pop .
-  FILTER(STRSTARTS(STR(?area), "http://example.org/floodaid/resource/"))
-  FILTER(?cls IN (fa:Town, fa:Village))
-  FILTER NOT EXISTS {
-    ?l fa:connects ?area .
-    FILTER NOT EXISTS { GRAPH ?g { ?l fa:blockedBy ?e . } }
+  {
+    SELECT DISTINCT ?g ?area ?pop WHERE {
+      VALUES ?g { gscen:S1 gscen:S2 gscen:S3 gscen:S4 gscen:S5 }
+      ?area a ?cls ;
+            fa:population ?pop .
+      FILTER(STRSTARTS(STR(?area), "http://example.org/floodaid/resource/"))
+      FILTER(?cls IN (fa:Town, fa:Village) && ?pop >= 0)
+      ?anyLink fa:connects ?area .
+      FILTER NOT EXISTS {
+        ?l fa:connects ?area .
+        FILTER NOT EXISTS { GRAPH ?g { ?l fa:blockedBy ?e . } }
+      }
+    }
   }
 }
 GROUP BY ?scenarioLabel

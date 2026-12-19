@@ -21,7 +21,7 @@
     "name": "cq04",
     "type": "SELECT",
     "status": "OK",
-    "count": 8
+    "count": 4
   },
   {
     "name": "cq05",
@@ -33,7 +33,7 @@
     "name": "cq06",
     "type": "SELECT",
     "status": "OK",
-    "count": 5
+    "count": 2
   },
   {
     "name": "cq07",
@@ -79,8 +79,8 @@
   },
   {
     "name": "cq13",
-    "type": "FEDERATED_DBpedia",
+    "type": "SELECT",
     "status": "OK",
-    "count": 2
+    "count": 3
   }
 ]

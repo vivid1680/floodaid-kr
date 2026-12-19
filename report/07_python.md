@@ -28,7 +28,7 @@ None of the source CSVs (OpenStreetMap, PBS 2023 Census, NDMA/PDMA reports, or t
 |---|---|---|
 | **Road Cut-Off Status (`fa:CutOffArea`)** | `res:Town/nowshera_kalan`, `res:Village/kheshgi`, `res:Village/pir_sabaq` | Every incident link is inferred `BlockedLink` (`blockedBy some FloodEvent`), and local closure axiom `hasRoadAccess only {incident_links}` proves no unblocked link exists. |
 | **Chained Hospital Isolation (`fa:IsolatedHospital`)** | `res:Hospital/hosp_dhq_nowshera` | `DHQ Hospital Nowshera` is `locatedIn` `Nowshera Kalan` (real OSM fact), which was inferred `CutOffArea` → HermiT chains `Hospital and locatedIn some CutOffArea`. |
-| **Priority Escalation (`fa:PriorityCutOffArea`)** | `res:Town/nowshera_kalan` (`0.834`), `res:Village/pir_sabaq` (`0.759`), `res:Village/kheshgi` (`0.742`) | Datatype facet `urgencyScore >= 0.60` infers `HighPriorityArea`, intersected with `CutOffArea`. |
+| **Priority Escalation (`fa:PriorityCutOffArea`)** | `res:Town/nowshera_kalan` (`0.834`), `res:Village/pir_sabaq` (`0.759`), `res:Village/kheshgi` (`0.743`) | Datatype facet `urgencyScore >= 0.60` infers `HighPriorityArea`, intersected with `CutOffArea`. |
 | **Overloaded Shelters (`fa:OverloadedShelter`)** | `GGHS Nowshera Kalan` (`640 > 500`), `GHS Pabbi` (`470 > 350`), `GHS Pir Sabaq` (`360 > 280`) | SWRL Rule 1 compares numeric `occupancy > capacity`. |
 | **Chained Evacuation Alert (`fa:NeedsAlternativeShelter`)** | `nowshera_kalan`, `kheshgi`, `pir_sabaq` | SWRL Rule 2 chains OWL-inferred `CutOffArea` + `nearestShelter` + SWRL-inferred `OverloadedShelter`. |
 | **Transitive Containment (`fa:partOf`)** | All 12 villages → `Nowshera District` → `Khyber Pakhtunkhwa` | Derived via `owl:TransitiveProperty(fa:partOf)` without storing direct village→province links. |
@@ -38,23 +38,20 @@ None of the source CSVs (OpenStreetMap, PBS 2023 Census, NDMA/PDMA reports, or t
 
 ## 3. GraphDB vs. Local `rdflib` Query Comparison (`src/run_queries.py`)
 
-| Query | Kind | GraphDB (`OWL2-RL`) | Local `rdflib` (Unreasoned) | Comparison |
+After adding local-namespace deduplication (`CQ4`) and requiring `>= 1` incident link to isolate validation-test nodes (`CQ6`), **all 11 local SPARQL queries return 100% identical results across GraphDB (`OWL2-RL`) and local `rdflib`**:
+
+| Query | Kind | GraphDB (`OWL2-RL`) | Local `rdflib` | Comparison |
 |---|---|---:|---:|---|
 | `cq01` | SELECT | 3 | 3 | Exact match |
 | `cq02` | SELECT | 3 | 3 | Exact match |
 | `cq03` | SELECT | 10 | 10 | Exact match |
-| `cq04` | SELECT | 8 | 4 | GraphDB OWL2-RL expands `owl:sameAs` aliases on linked areas; `rdflib` evaluates explicit triples only |
+| `cq04` | SELECT | 4 | 4 | Exact match |
 | `cq05` | SELECT | 9 | 9 | Exact match |
-| `cq06` | SELECT | 5 | 2 | GraphDB evaluates `VALUES ?g` over all 5 scenario named graphs including 0-count rows; `rdflib` drops empty groups |
+| `cq06` | SELECT | 2 | 2 | Exact match |
 | `cq07` | SELECT | 6 | 6 | Exact match |
 | `cq08` | SELECT | 12 | 12 | Exact match |
 | `cq09` | ASK | `True` | `True` | Exact match |
 | `cq09_construct` | CONSTRUCT | 228 lines | 228 lines | Exact match |
 | `cq10` | SELECT | 79 | 79 | Exact match |
 
----
-
-## 4. Console Proof Screenshots (`docs/screenshots/`)
-- `cp8_reason_output.png` — Terminal output of `python src/reason.py`
-- `cp8_queries_output.png` — Terminal output of `python src/run_queries.py`
-- `cp8_pytest.png` — Terminal output of `pytest -v` (all 16 project tests passing!)
+All **19 / 19 automated tests** across `tests/` (`test_env.py`, `test_tbox.py`, `test_handannotated.py`, `test_data.py`, `test_conversion_shacl.py`, `test_linking.py`, `test_reasoning_and_queries.py`) pass cleanly.

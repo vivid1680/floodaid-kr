@@ -15,7 +15,10 @@
 2. **Predicate Selection:**
    - `owl:sameAs` — used for exact identity matches (e.g., `res:Town/pabbi owl:sameAs wd:Q3045006, dbr:Pabbi, gn:1168680`).
    - `skos:closeMatch` — used for our district-scoped historical flood events (`res:FloodEvent/pakistan_floods_2022` and `2010`) linked to the broader national flood events (`wd:Q113288859`, `dbr:2022_Pakistan_floods`, `wd:Q333463`, `dbr:2010_Pakistan_floods`) to avoid over-claiming strict identity between a district-level impact record and a national event.
-3. **Verification & Precision:** Inspecting the 7 additional automated village candidates caught **2 false positives** (`Amangarh` matched `wd:Q32225373` *"river in Pakistan"*; `Taru Jabba` matched `wd:Q18536710` *"railway station in Pakistan"*). Both were marked `status=rejected` in `data/links_candidates.csv` and excluded from `rdf/floodaid-links.ttl`, yielding **100% post-audit precision** across the **60 accepted links** (96.8% automated precision before filtering).
+3. **Verification & Honest Precision Evaluation:** Our 62 evaluated links consist of two distinct subsets:
+   - **55 curated core links** (19 verified entities across Wikidata, DBpedia, and GeoNames—districts, major towns, rivers, and historical flood events—each live-verified against Wikidata SPARQL/API and GeoNames `P1566`).
+   - **7 automatically discovered village candidates** queried via Wikidata's `wbsearchentities` API for the remaining Nowshera villages: **5 true positives** were accepted (`Pir Sabaq`, `Kheshgi`, `Ziarat Kaka Sahib`, `Azakhel`, `Jalozai`) and **2 false positives** were caught and rejected (`Amangarh` matched `wd:Q32225373` *"river in Pakistan"*; `Taru Jabba` matched `wd:Q18536710` *"railway station in Pakistan"*).
+   - Thus, the **automated discovery step achieved 71.4% raw precision (5 / 7)** before adding a non-settlement description filter and manual verification, resulting in **60 verified external links** in `rdf/floodaid-links.ttl`.
 
 ---
 

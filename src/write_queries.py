@@ -112,7 +112,7 @@ LIMIT 10
     "cq04.rq": PREFIXES + """
 # CQ4: Which shelters are overloaded (occupancy > capacity), and which hospitals are located in cut-off areas (S3)?
 # Exercises: UNION combining SWRL-equivalent overload condition & IsolatedHospital condition
-SELECT ?alertType ?facilityLabel ?areaLabel ?detail
+SELECT DISTINCT ?alertType ?facilityLabel ?areaLabel ?detail
 WHERE {
   {
     ?fac a fa:Shelter ;
@@ -120,6 +120,8 @@ WHERE {
          fa:locatedIn ?area ;
          fa:capacity ?cap .
     ?area rdfs:label ?areaLabel .
+    FILTER(STRSTARTS(STR(?fac), "http://example.org/floodaid/resource/"))
+    FILTER(STRSTARTS(STR(?area), "http://example.org/floodaid/resource/"))
     FILTER(LANG(?areaLabel) = "en")
     GRAPH gscen:S3 { ?fac fa:occupancy ?occ . }
     FILTER(?occ > ?cap)
@@ -132,7 +134,10 @@ WHERE {
          rdfs:label ?facilityLabel ;
          fa:locatedIn ?area .
     ?area rdfs:label ?areaLabel .
+    FILTER(STRSTARTS(STR(?fac), "http://example.org/floodaid/resource/"))
+    FILTER(STRSTARTS(STR(?area), "http://example.org/floodaid/resource/"))
     FILTER(LANG(?areaLabel) = "en")
+    ?incLink fa:connects ?area .
     FILTER NOT EXISTS {
       ?l fa:connects ?area .
       FILTER NOT EXISTS { GRAPH gscen:S3 { ?l fa:blockedBy ?e . } }
@@ -168,8 +173,9 @@ ORDER BY DESC(?stockQuantity) ?depotLabel ?vehicleLabel
 """,
 
     "cq06.rq": PREFIXES + """
-# CQ6: In Scenario S4 (Bridge Failure) vs S3 (Severe), how many areas and total residents lose road access?
-# Exercises: Aggregation (COUNT, SUM) across named graphs
+# CQ6: Across Scenarios S1-S5, how many areas and total residents lose all road access?
+# Exercises: Aggregation (COUNT, SUM) across named graphs (requires >=1 incident link so
+# disconnected S6 validation-test nodes are excluded)
 SELECT ?scenarioLabel (COUNT(DISTINCT ?area) AS ?cutOffAreas) (SUM(?pop) AS ?affectedPopulation)
 WHERE {
   VALUES ?g { gscen:S1 gscen:S2 gscen:S3 gscen:S4 gscen:S5 }
@@ -177,13 +183,19 @@ WHERE {
     ?sc a fa:FloodScenario ;
         rdfs:label ?scenarioLabel .
   }
-  ?area a ?cls ;
-        fa:population ?pop .
-  FILTER(STRSTARTS(STR(?area), "http://example.org/floodaid/resource/"))
-  FILTER(?cls IN (fa:Town, fa:Village))
-  FILTER NOT EXISTS {
-    ?l fa:connects ?area .
-    FILTER NOT EXISTS { GRAPH ?g { ?l fa:blockedBy ?e . } }
+  {
+    SELECT DISTINCT ?g ?area ?pop WHERE {
+      VALUES ?g { gscen:S1 gscen:S2 gscen:S3 gscen:S4 gscen:S5 }
+      ?area a ?cls ;
+            fa:population ?pop .
+      FILTER(STRSTARTS(STR(?area), "http://example.org/floodaid/resource/"))
+      FILTER(?cls IN (fa:Town, fa:Village) && ?pop >= 0)
+      ?anyLink fa:connects ?area .
+      FILTER NOT EXISTS {
+        ?l fa:connects ?area .
+        FILTER NOT EXISTS { GRAPH ?g { ?l fa:blockedBy ?e . } }
+      }
+    }
   }
 }
 GROUP BY ?scenarioLabel

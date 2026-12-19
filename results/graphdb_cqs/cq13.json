@@ -1,43 +1,59 @@
 {
-  "mode": "python_federated_DBpedia",
-  "rows": [
-    {
-      "localLabel": {
-        "xml:lang": "en",
-        "type": "literal",
-        "value": "2010 Pakistan Floods (Nowshera Impact)"
+  "head": {
+    "vars": [
+      "localLabel",
+      "dbpEvent",
+      "dbpLabel",
+      "summary"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "localLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "2010 Pakistan Floods (Nowshera Impact)"
+        },
+        "dbpEvent": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/2010_Pakistan_floods"
+        },
+        "dbpLabel": {
+          "type": "literal",
+          "value": "2010 Pakistan floods"
+        }
       },
-      "dbpEvent": {
-        "type": "uri",
-        "value": "http://dbpedia.org/resource/2010_Pakistan_floods"
+      {
+        "localLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "2022 Pakistan Floods (Nowshera Impact)"
+        },
+        "dbpEvent": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/2022_Pakistan_floods"
+        },
+        "dbpLabel": {
+          "type": "literal",
+          "value": "2022 Pakistan floods"
+        }
       },
-      "dbpLabel": {
-        "type": "literal",
-        "xml:lang": "en",
-        "value": "2010 Pakistan floods"
-      },
-      "summary": {
-        "value": ""
+      {
+        "localLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "2022 Pakistan Floods (Nowshera Impact)"
+        },
+        "dbpEvent": {
+          "type": "uri",
+          "value": "http://dbpedia.org/resource/2022_Pakistan_floods"
+        },
+        "dbpLabel": {
+          "type": "literal",
+          "value": "2022 Quetta floods"
+        }
       }
-    },
-    {
-      "localLabel": {
-        "xml:lang": "en",
-        "type": "literal",
-        "value": "2022 Pakistan Floods (Nowshera Impact)"
-      },
-      "dbpEvent": {
-        "type": "uri",
-        "value": "http://dbpedia.org/resource/2022_Pakistan_floods"
-      },
-      "dbpLabel": {
-        "type": "literal",
-        "xml:lang": "en",
-        "value": "2022 Quetta floods"
-      },
-      "summary": {
-        "value": ""
-      }
-    }
-  ]
+    ]
+  }
 }

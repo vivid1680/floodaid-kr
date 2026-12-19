@@ -2,9 +2,9 @@ query,kind,graphdb_result,rdflib_result,notes
 cq01,SELECT,3,3,Exact match
 cq02,SELECT,3,3,Exact match
 cq03,SELECT,10,10,Exact match
-cq04,SELECT,8,4,Differs due to GraphDB OWL2-RL materialization / Turtle formatting
+cq04,SELECT,4,4,Exact match
 cq05,SELECT,9,9,Exact match
-cq06,SELECT,5,2,Differs due to GraphDB OWL2-RL materialization / Turtle formatting
+cq06,SELECT,2,2,Exact match
 cq07,SELECT,6,6,Exact match
 cq08,SELECT,12,12,Exact match
 cq09,ASK,True,True,Exact match

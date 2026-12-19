@@ -81,16 +81,4 @@ Every single ontology design rule in the AI311 Project Brief is satisfied withou
 4. **Offline-Safe Vocabulary Reuse by IRI:**
    - Reused external terms (`geo:Feature`, `wgs84:lat/long`, `sosa:Observation`, `time:TemporalEntity`, `prov:Entity`, `dct:source`, `skos:exactMatch`, `schema:Hospital`) are declared directly by their canonical IRIs without remote `owl:imports`, ensuring Protégé 5.6 and offline reasoners load the ontology cleanly with zero network errors.
 5. **Reasoner Compatibility Note:**
-   - HermiT (`owlready2.sync_reasoner`) and `owlrl` run cleanly on Java 17 in Python. `owlready2`'s bundled Pellet 2.3.1 JAR relies on legacy Jena/XML libraries incompatible with Java 17, so Pellet verification and SWRL execution are performed in **Protégé 5.6** (Pellet plugin + SWRLTab) and cross-checked against HermiT and Python rules.
-
----
-
-## 4. Protégé & WebVOWL Visualisation Placeholders (User Screenshots)
-
-Open `ontology/floodaid-tbox.owl` in **Protégé 5.6**, start **Reasoner → HermiT**, and save the following screenshots to `docs/screenshots/`:
-- `cp2_class_hierarchy.png` — Asserted & inferred class hierarchy (41 classes)
-- `cp2_object_props.png` — Object property hierarchy & characteristics (Functional, InverseFunctional, Transitive)
-- `cp2_data_props.png` — Datatype properties with ranges
-- `cp2_defined_class_cutoff.png` — `CutOffArea` and `HighPriorityArea` equivalent-class definitions
-- `cp2_ontograf.png` — OntoGraf visualisation of the T-Box
-- `cp2_webvowl.png` — WebVOWL rendering (`service.tib.eu/webvowl/` or local WebVOWL)
+   - HermiT (`owlready2.sync_reasoner`) and `owlrl` run cleanly on Java 17 in Python. `owlready2`'s bundled Pellet 2.3.1 JAR relies on legacy Jena/XML libraries incompatible with Java 17, so Pellet/Drools SWRL rules are packaged separately for Protégé 5.6 (`ontology/floodaid-swrl-rules.owl`) and mirrored in Python (`src/reason.py`).

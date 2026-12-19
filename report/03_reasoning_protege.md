@@ -1,9 +1,9 @@
 # Reasoning Scenarios & Validation in Protégé (CP3)
 
 **Files:**
-- `ontology/floodaid-handannotated.owl` — 21 hand-picked Nowshera individuals importing `floodaid-tbox.owl` (resolved offline via `ontology/catalog-v001.xml`), with local closure axioms, `owl:AllDifferent`, and the DL-safe SWRL rule `NeedsAlternativeShelterRule` (100% HermiT-compatible).
-- `ontology/floodaid-swrl-rules.owl` — Companion SWRL file importing `floodaid-handannotated.owl` and adding `OverloadedShelterRule` (`swrlb:greaterThan`), for execution in Protégé's **SWRLTab (Drools)** or **Pellet**.
-- `ontology/floodaid-inconsistent-test.owl` — Deliberate inconsistency test ontology containing 3 distinct logical contradictions.
+- `ontology/floodaid-handannotated.owl` — 21 hand-picked Nowshera individuals importing `floodaid-tbox.owl` (resolved offline via `ontology/catalog-v001.xml`), with local closure axioms, `owl:AllDifferent`, and the DL-safe SWRL rule `NeedsAlternativeShelterRule` (100% HermiT-compatible). *Note: This file is a standalone Protégé T-Box test fixture (using an illustrative population of `55,200` for Pabbi), whereas the full PBS 2023 Census graph in `rdf/floodaid-data.ttl` uses `64,800` for Pabbi.*
+- `ontology/floodaid-swrl-rules.owl` — Companion SWRL file importing `floodaid-handannotated.owl` and adding `OverloadedShelterRule` (`swrlb:greaterThan`), authored for Protégé's **SWRLTab (Drools)** / **Pellet**; both SWRL rules (R7 & R8) are executed and verified automatically in Python (`src/reason.py` and `tests/test_reasoning_and_queries.py`).
+- `ontology/floodaid-inconsistent-test.owl` — Deliberate inconsistency test ontology containing **3 distinct logical contradictions**, for which HermiT derives **4 minimal justifications** (contradiction #3 admits two proof paths: via explicit `FloodEvent` typing and via `blockedBy`'s `rdfs:range FloodEvent`).
 - `tests/test_handannotated.py` — Automated HermiT verification suite (`2 passed in 2.06s`).
 
 ---
@@ -40,29 +40,4 @@ To validate logical integrity, `ontology/floodaid-inconsistent-test.owl` introdu
 | Full OWL 2 DL classification (`CutOffArea`, `IsolatedHospital`, cardinalities, datatype facets) | **Full support** (fast, verified via `pytest`) | **Full support** (identical class & property inferences) |
 | Inconsistency detection & justifications | **Full support** (catches all 3 violations) | **Full support** |
 | DL-safe SWRL rules without built-ins (`NeedsAlternativeShelterRule`) | **Supported** | **Supported** |
-| SWRL built-in atoms (`swrlb:greaterThan` in `OverloadedShelterRule`) | Not supported (`IllegalArgumentException`) | **Supported** (SWRLTab Drools & Pellet); mirrored in Python (`src/reason.py`) |
-
----
-
-## 4. Combined 3-Minute Protégé Screenshot Checklist (CP2 + CP3)
-
-Save all screenshots into `docs/screenshots/` using the exact filenames below:
-
-### Part A — T-Box (`ontology/floodaid-tbox.owl`)
-1. Open `ontology/floodaid-tbox.owl` in **Protégé 5.6**, click **Reasoner → HermiT → Start reasoner**.
-2. `cp2_class_hierarchy.png` — **Entities → Classes** tab showing the expanded 41-class hierarchy.
-3. `cp2_object_props.png` — **Object properties** tab (select `partOf` or `operatesVehicle` so Characteristics show).
-4. `cp2_data_props.png` — **Data properties** tab (select `urgencyScore` or `capacity`).
-5. `cp2_defined_class_cutoff.png` — Select `CutOffArea` in **Classes** so the `Equivalent To` Manchester expression is visible.
-6. `cp2_ontograf.png` — **Window → Tabs → OntoGraf** (expand `Area`, `Facility`, `TransportLink`).
-
-### Part B — Hand-Annotated Inferences (`ontology/floodaid-handannotated.owl`)
-7. Open `ontology/floodaid-handannotated.owl` (offline catalog loads the T-Box automatically) and click **Reasoner → HermiT → Start reasoner**.
-8. `cp3_inferred_cutoff.png` — **Individuals by class → Town → `pabbi`**: capture yellow inferred types (`CutOffArea`, `SingleAccessArea`, `HighPriorityArea`, `PriorityCutOffArea`).
-9. `cp3_partof_chain.png` — On `pabbi`, capture the **Property assertions** panel showing yellow inferred `partOf nowshera` and `hasRoadAccess bridge_kabul_pabbi`.
-10. `cp3_inferred_blocked.png` — Select `bridge_kabul_pabbi`: capture yellow inferred `BlockedLink`.
-11. `cp3_inferred_isolatedhospital.png` — Select `pabbi_satellite_hospital`: capture yellow inferred `IsolatedHospital`.
-
-### Part C — SWRL & Inconsistency
-12. Open `ontology/floodaid-swrl-rules.owl` → **SWRLTab** → click **OWL+SWRL→Drools**, **Run Drools**, **Drools→OWL** → save `cp3_swrl.png` showing `OverloadedShelter` and `NeedsAlternativeShelter` inferred.
-13. Open `ontology/floodaid-inconsistent-test.owl` → **Reasoner → HermiT → Start reasoner** → click **Explain** on the inconsistency popup → save `cp3_inconsistency_explained.png`.
+| SWRL built-in atoms (`swrlb:greaterThan` in `OverloadedShelterRule`) | Not supported (`IllegalArgumentException`) | Authored in `floodaid-swrl-rules.owl` for SWRLTab Drools / Pellet; executed & verified in Python (`src/reason.py`, Section 7) |

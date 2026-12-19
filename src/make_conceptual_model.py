@@ -40,13 +40,13 @@ NODES = {
     "TransportLink": (110, 410, 280, 105, "fa:TransportLink [geo:Feature]", "(Road, Bridge) | travelTime", "#EBF3FF", "#2B5B84", "tbox"),
     "Area": (620, 395, 360, 130, "fa:Area [geo:Feature]", "(Village, Town, UnionCouncil, District)\npopulation, urgencyScore, wgs84:lat/long", "#DCEBFF", "#1D4E89", "tbox"),
     "Facility": (1220, 410, 310, 105, "fa:Facility [geo:Feature]", "(Shelter, Hospital ≡ schema:Hospital, Depot)\ncapacity, occupancy", "#EBF3FF", "#2B5B84", "tbox"),
-    "FloodEvent": (80, 690, 325, 105, "fa:FloodEvent [time:TemporalEntity]", "startDate, endDate, affectedCount", "#FFF4E5", "#C06C00", "event"),
-    "SeverityLevel": (505, 700, 245, 95, "fa:SeverityLevel [Enum]", "{Low, Moderate, High, Critical}", "#FFF4E5", "#C06C00", "event"),
-    "VulnerableGroup": (810, 700, 245, 95, "fa:VulnerableGroup", "vulnerableCount", "#EBF3FF", "#2B5B84", "tbox"),
+    "FloodEvent": (45, 690, 345, 105, "fa:FloodEvent [time:TemporalEntity]", "startDate, endDate, affectedCount", "#FFF4E5", "#C06C00", "event"),
+    "SeverityLevel": (545, 700, 235, 95, "fa:SeverityLevel [Enum]", "{Low, Moderate, High, Critical}", "#FFF4E5", "#C06C00", "event"),
+    "VulnerableGroup": (825, 700, 235, 95, "fa:VulnerableGroup", "vulnerableCount", "#EBF3FF", "#2B5B84", "tbox"),
     "FloodObservation": (1115, 690, 365, 105, "fa:FloodObservation [sosa:Observation]", "floodLevel (depth), observedAt", "#FFF4E5", "#C06C00", "event"),
-    "FloodScenario": (250, 920, 280, 90, "fa:FloodScenario", "Named Graphs: S1 - S6", "#FFF4E5", "#C06C00", "event"),
-    "River": (610, 920, 240, 90, "fa:River [geo:Feature]", "Kabul, Indus, Bara", "#EBF3FF", "#2B5B84", "tbox"),
-    "DataSource": (1160, 920, 275, 90, "fa:DataSource [prov:Entity]", "dct:source, isSynthetic", "#F3EEFF", "#5B3E96", "prov"),
+    "FloodScenario": (180, 920, 275, 90, "fa:FloodScenario", "Named Graphs: S1 - S6", "#FFF4E5", "#C06C00", "event"),
+    "River": (540, 920, 235, 90, "fa:River [geo:Feature]", "Kabul, Indus, Bara", "#EBF3FF", "#2B5B84", "tbox"),
+    "DataSource": (1190, 920, 275, 90, "fa:DataSource [prov:Entity]", "dct:source, isSynthetic", "#F3EEFF", "#5B3E96", "prov"),
 
     # Defined / Inferred Classes box (green)
     "DefinedClasses": (
@@ -108,9 +108,9 @@ EDGES = [
     ("FloodObservation", "DataSource", "prov:wasDerivedFrom", "solid", "B-T"),
     # External links (dashed)
     ("TransportLink", "OSM", "dct:source", "dashed", "B-T-left"),
-    ("FloodEvent", "DBpedia", "owl:sameAs", "dashed", "B-T"),
-    ("River", "Wikidata", "owl:sameAs", "dashed", "B-T"),
-    ("Area", "Wikidata", "owl:sameAs / skos:exactMatch", "dashed", "B-T-mid"),
+    ("FloodEvent", "DBpedia", "skos:closeMatch", "dashed", "B-T"),
+    ("River", "Wikidata", "owl:sameAs", "dashed", "BR-TL"),
+    ("Area", "Wikidata", "owl:sameAs", "dashed", "B-T-mid"),
     ("Area", "GeoNames", "owl:sameAs", "dashed", "BR-T"),
 ]
 
@@ -203,12 +203,15 @@ def render_png():
         elif hint == "B-T-left":
             p1 = (NODES[src][0] + 45, NODES[src][1] + NODES[src][3])
             p2 = (NODES[dst][0] + 80, NODES[dst][1])
+        elif hint == "BR-TL":
+            p1 = (NODES[src][0] + NODES[src][2] * 0.78, NODES[src][1] + NODES[src][3])
+            p2 = (NODES[dst][0] + NODES[dst][2] * 0.18, NODES[dst][1])
         elif hint == "B-T-mid":
-            p1 = (NODES[src][0] + NODES[src][2] * 0.52, NODES[src][1] + NODES[src][3])
-            p2 = (NODES[dst][0] + NODES[dst][2] * 0.45, NODES[dst][1])
+            p1 = (NODES[src][0] + NODES[src][2] * 0.56, NODES[src][1] + NODES[src][3])
+            p2 = (NODES[dst][0] + NODES[dst][2] * 0.58, NODES[dst][1])
         elif hint == "BR-T":
-            p1 = (NODES[src][0] + NODES[src][2] * 0.85, NODES[src][1] + NODES[src][3])
-            p2 = (NODES[dst][0] + NODES[dst][2] * 0.45, NODES[dst][1])
+            p1 = (NODES[src][0] + NODES[src][2] * 0.88, NODES[src][1] + NODES[src][3])
+            p2 = (NODES[dst][0] + NODES[dst][2] * 0.52, NODES[dst][1])
         else:
             s_side, d_side = hint.split("-")
             p1 = box_anchor(src, s_side)
@@ -226,12 +229,22 @@ def render_png():
             my -= 18
         elif hint == "L-R-bot":
             my += 16
+        elif hint == "BR-TL":
+            if label == "overflowedFrom":
+                my = 860
+                mx = 485
+            else:
+                my = 1072
+                mx = 825
+        elif hint == "B-T" and dst == "DBpedia":
+            my = 1072
+            mx = 540
         elif hint == "B-T-mid":
-            my = 1075
-            mx = 1015
+            my = 1072
+            mx = 1045
         elif hint == "BR-T":
-            my = 1075
-            mx = 1410
+            my = 1072
+            mx = 1435
         bbox = draw.textbbox((0, 0), label, font=f_edge)
         tw, th = bbox[2] - bbox[0], bbox[3] - bbox[1]
         draw.rectangle([mx - tw / 2 - 5, my - th / 2 - 3, mx + tw / 2 + 5, my + th / 2 + 3], fill="#FFFFFF")
@@ -262,10 +275,10 @@ def render_png():
     draw.text((110, 1275), "A-Box Emergence Example (Scenario S3 - Severe Flood): Asserted Individuals -> OWL Reasoner Inferences", fill="#FFFFFF", font=f_abox_t)
 
     abox_nodes = [
-        (120, 1335, 360, 115, "res:Town/pabbi", "rdf:type fa:Town\nfa:population 55200 | fa:urgencyScore 0.82\nowl:sameAs wd:Q3045006, gn:1168680", "#DCEBFF", "#1D4E89"),
-        (560, 1335, 340, 115, "res:Bridge/kabul_bridge_1", "rdf:type fa:Bridge\nfa:connects res:Town/pabbi\nfa:blockedBy res:FloodEvent/ev_s3_kabul", "#FFF4E5", "#C06C00"),
-        (980, 1335, 360, 115, "res:Hospital/pabbi_satellite", "rdf:type fa:Hospital (schema:Hospital)\nfa:locatedIn res:Town/pabbi\ndct:source osm:way/419208112", "#EBF3FF", "#2B5B84"),
-        (1430, 1335, 670, 115, "Inferred by HermiT / Pellet + SWRL (Not Explicitly Asserted)", "[Inferred] res:Bridge/kabul_bridge_1  isA  fa:BlockedLink\n[Inferred] res:Town/pabbi  isA  fa:CutOffArea, fa:HighPriorityArea, fa:PriorityCutOffArea\n[Inferred] res:Hospital/pabbi_satellite  isA  fa:IsolatedHospital", "#E9F7EF", "#1E7E34"),
+        (120, 1335, 375, 115, "res:Town/nowshera_kalan", "rdf:type fa:Town | partOf uc_nowshera\nfa:population 68400 | fa:urgencyScore 0.834\nfa:nearestShelter shelter_gghs_nowshera_kalan", "#DCEBFF", "#1D4E89"),
+        (560, 1335, 345, 115, "res:Bridge/bridge_kalan_kheshgi", "rdf:type fa:Bridge (all 4 links blocked)\nfa:connects res:Town/nowshera_kalan\nfa:blockedBy res:FloodEvent/ev_s3_kabul", "#FFF4E5", "#C06C00"),
+        (970, 1335, 375, 115, "res:Hospital/hosp_dhq_nowshera", "rdf:type fa:Hospital (schema:Hospital)\nfa:locatedIn res:Town/nowshera_kalan\ndct:source OpenStreetMap (node/4273483395)", "#EBF3FF", "#2B5B84"),
+        (1420, 1335, 680, 115, "Inferred by HermiT / SWRL (Not Explicitly Asserted)", "[Inferred] bridge_kalan_kheshgi  isA  fa:BlockedLink\n[Inferred] nowshera_kalan  isA  fa:CutOffArea, fa:HighPriorityArea, fa:PriorityCutOffArea\n[Inferred] hosp_dhq_nowshera  isA  fa:IsolatedHospital | SWRL: NeedsAlternativeShelter", "#E9F7EF", "#1E7E34"),
     ]
     for bx, by, bw, bh, bt, bs, bf, bb in abox_nodes:
         draw.rounded_rectangle([bx, by, bx + bw, by + bh], radius=10, fill=bf, outline=bb, width=2)
@@ -273,7 +286,7 @@ def render_png():
         draw.multiline_text((bx + 12, by + 32), bs, fill="#1F2933", font=f_body, spacing=4)
 
     # Arrows between A-Box boxes
-    for (x1, x2) in [(480, 560), (900, 980), (1340, 1430)]:
+    for (x1, x2) in [(495, 560), (905, 970), (1345, 1420)]:
         draw.line([(x1, 1392), (x2, 1392)], fill="#1E7E34" if x1 == 1340 else "#334E68", width=3)
         draw_arrowhead(draw, (x1, 1392), (x2, 1392), "#1E7E34" if x1 == 1340 else "#334E68", size=12)
 
