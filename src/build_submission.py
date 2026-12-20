@@ -359,8 +359,9 @@ def build_m3_zip() -> Path:
     add_black_heading(doc, "2. Reasoning in Protégé & Inconsistency Validation", level=1)
     add_markdown_body(doc, Path("report/03_reasoning_protege.md").read_text(encoding="utf-8"), sec_num=2)
     add_figure(doc, SHOTS / "cp3_inferred_cutoff.png", "Figure 3: HermiT Inferred Classes & Property Assertions on Town/pabbi (21-Individual Protégé Fixture)")
-    add_figure(doc, SHOTS / "cp3_inconsistency_explained.png", "Figure 4: Protégé HermiT Justifications 1–3 for the 3 Deliberate Contradictions")
-    add_figure(doc, SHOTS / "cp3_inconsistency_explained_2.png", "Figure 5: Fourth HermiT Justification Derived via blockedBy Range Restriction")
+    add_figure(doc, SHOTS / "cp3_swrl.png", "Figure 4: Protégé 5.6 SWRLTab (Drools) Execution of OverloadedShelterRule & NeedsAlternativeShelterRule (317 Exported → 687 Inferred Axioms)")
+    add_figure(doc, SHOTS / "cp3_inconsistency_explained.png", "Figure 5: Protégé HermiT Justifications 1–3 for the 3 Deliberate Contradictions")
+    add_figure(doc, SHOTS / "cp3_inconsistency_explained_2.png", "Figure 6: Fourth HermiT Justification Derived via blockedBy Range Restriction")
 
     add_black_heading(doc, "3. RDF Conversion & SHACL Validation Summary", level=1)
     add_markdown_body(doc, Path("report/04_conversion.md").read_text(encoding="utf-8"), sec_num=3)
@@ -397,12 +398,12 @@ def build_final_report_docx() -> Path:
     style_doc(doc)
     add_cover_page(doc, "Complete Final Project Report (All 14 Rubric Criteria Documented with Visual & Quantitative Proof)", "Milestone 4 (M4) — Final Project Report")
 
-    # Rubric Traceability Table — 100% aligned with Sections 1-9 and Figures 1-20
+    # Rubric Traceability Table — 100% aligned with Sections 1-9 and Figures 1-21
     add_black_heading(doc, "Rubric-to-Evidence Traceability Matrix (14 / 14 Criteria)", level=1)
     doc.add_paragraph(
         "Because this project has no live viva or presentation, every rubric criterion is directly evidenced "
-        "in this report through Protégé, GraphDB, and application screenshots, formatted console transcripts "
-        "(Figures 14–15), quantitative tables, SPARQL outputs, and reproducible code artifacts."
+        "in this report through Protégé (HermiT & SWRLTab Drools), GraphDB, and application screenshots, "
+        "formatted console transcripts (Figures 15–16), quantitative tables, SPARQL outputs, and reproducible code artifacts."
     )
     rubric_md = """
 | # | AI311 Rubric Criterion | Direct Proof in This Report & Submission |
@@ -414,13 +415,13 @@ def build_final_report_docx() -> Path:
 | 5 | Ontology Visualization in Protégé/OntoGraf | Section 2 & Figures 2–3 (`cp2_class_hierarchy.png`, `cp2_ontograf.png`) |
 | 6 | Graph Generation and Validation in Protégé | Section 3 & Figure 4 (`floodaid-handannotated.owl` 21 individuals; `floodaid-full.owl` 2,134 triples) |
 | 7 | Graph Generation using Python | Section 4 (`src/convert.py`, `floodaid-data.ttl` 1,293 triples, `S1..S6.trig` 1,623 triples) |
-| 8 | Graph Validation and Visualization (GraphDB & SHACL) | Section 4 (`pyshacl` S1–S5 PASS / S6 FAIL) & Section 6 (Figures 7–9 GraphDB Visual Graph) |
-| 9 | Reasoning Scenarios and Validation (Protégé) | Section 3 & Figures 4–6 (HermiT inferred classes & properties; 3 deliberate contradictions yielding 4 justifications; SWRL rules authored in `floodaid-swrl-rules.owl` & verified in Section 7) |
-| 10 | Reasoning in Code via Python | Section 7 & Figures 14–15 (`src/reason.py`: HermiT + SWRL + `owlrl` across S1–S6, 100% OWA==CWA agreement, 19/19 `pytest` passing) |
-| 11 | Graph Published via GraphDB with SPARQL Endpoint & 5★ Links | Section 5 & Section 6, Figure 7 (`http://localhost:7200/repositories/floodaid`, 8,672 total statements, 60 verified links, `void.ttl`) |
-| 12 | SPARQL Queries via GraphDB | Section 6 & Figures 10–13 (Live rendered GraphDB Workbench results for CQ1, CQ3, CQ4, CQ8 + all 14 queries verified) |
+| 8 | Graph Validation and Visualization (GraphDB & SHACL) | Section 4 (`pyshacl` S1–S5 PASS / S6 FAIL) & Section 6 (Figures 8–10 GraphDB Visual Graph) |
+| 9 | Reasoning Scenarios and Validation (Protégé) | Section 3 & Figures 4–7 (HermiT inferred classes & properties; live SWRLTab Drools run with 687 inferred axioms; 3 deliberate contradictions yielding 4 justifications) |
+| 10 | Reasoning in Code via Python | Section 7 & Figures 15–16 (`src/reason.py`: HermiT + SWRL + `owlrl` across S1–S6, 100% OWA==CWA agreement, 19/19 `pytest` passing) |
+| 11 | Graph Published via GraphDB with SPARQL Endpoint & 5★ Links | Section 5 & Section 6, Figure 8 (`http://localhost:7200/repositories/floodaid`, 8,672 total statements, 60 verified links, `void.ttl`) |
+| 12 | SPARQL Queries via GraphDB | Section 6 & Figures 11–14 (Live rendered GraphDB Workbench results for CQ1, CQ3, CQ4, CQ8 + all 14 queries verified) |
 | 13 | SPARQL Queries via Code | Section 7 (`src/run_graphdb_cqs.py` & `src/run_queries.py`: 11/11 exact match GraphDB vs. `rdflib` + client-side federated joins for CQ11–CQ13) |
-| 14 | Demo of End User Application with Graph BackEnd [BONUS] | Section 8 & Figures 16–20 (5-page Streamlit Knowledge-Graph Explorer on GraphDB + `docs/demo.mp4` video) |
+| 14 | Demo of End User Application with Graph BackEnd [BONUS] | Section 8 & Figures 17–21 (5-page Streamlit Knowledge-Graph Explorer on GraphDB + 3-min `docs/demo.mp4` video) |
 """
     add_markdown_body(doc, rubric_md, sec_num=None)
     doc.add_page_break()
@@ -446,8 +447,9 @@ def build_final_report_docx() -> Path:
     add_black_heading(doc, "3. Reasoning Scenarios, SWRL & Consistency Testing in Protégé", level=1)
     add_markdown_body(doc, Path("report/03_reasoning_protege.md").read_text(encoding="utf-8"), sec_num=3)
     add_figure(doc, SHOTS / "cp3_inferred_cutoff.png", "Figure 4: HermiT Inferred Classes ('Priority Cut-Off Area', 'Single-Access Area') and Properties (inverse 'has road access', transitive 'part of') on Town/pabbi in the 21-Individual Protégé Fixture")
-    add_figure(doc, SHOTS / "cp3_inconsistency_explained.png", "Figure 5: Protégé HermiT Justifications 1–3 Explaining the 3 Deliberate Contradictions (Functional capacity, Disjoint Shelter+Hospital, Complement OpenLink+blockedBy)")
-    add_figure(doc, SHOTS / "cp3_inconsistency_explained_2.png", "Figure 6: Fourth HermiT Justification Derived via blockedBy Range Restriction")
+    add_figure(doc, SHOTS / "cp3_swrl.png", "Figure 5: Live Protégé 5.6 SWRLTab (Drools) Execution of OverloadedShelterRule (swrlb:greaterThan) & NeedsAlternativeShelterRule (317 Exported → 687 Inferred Axioms)")
+    add_figure(doc, SHOTS / "cp3_inconsistency_explained.png", "Figure 6: Protégé HermiT Justifications 1–3 Explaining the 3 Deliberate Contradictions (Functional capacity, Disjoint Shelter+Hospital, Complement OpenLink+blockedBy)")
+    add_figure(doc, SHOTS / "cp3_inconsistency_explained_2.png", "Figure 7: Fourth HermiT Justification Derived via blockedBy Range Restriction")
     doc.add_page_break()
 
     # Section 4: Data Cleaning, RDF Conversion & SHACL Validation (continuous 4.1 .. 4.7 numbering!)
@@ -463,30 +465,30 @@ def build_final_report_docx() -> Path:
     # Section 6: GraphDB Publishing, Visualization & SPARQL
     add_black_heading(doc, "6. GraphDB Publishing, Visual Graph & SPARQL Validation (CQ1–CQ13)", level=1)
     add_markdown_body(doc, Path("report/06_sparql.md").read_text(encoding="utf-8"), sec_num=6)
-    add_figure(doc, SHOTS / "cp7_repo_overview.png", "Figure 7: GraphDB Workbench Repository Overview — 'floodaid' (OWL2-RL, 8,672 Total Statements: 3,615 Explicit + 5,057 Inferred)")
-    add_figure(doc, SHOTS / "cp7_visual_cutoff.png", "Figure 8: GraphDB Visual Graph — Cut-Off Area 'Nowshera Kalan', Connected Blocked Links & DHQ Hospital Nowshera")
-    add_figure(doc, SHOTS / "cp7_visual_sameas.png", "Figure 9: GraphDB Visual Graph — 'Pabbi' Linked via owl:sameAs to Wikidata (Q3045006), DBpedia & GeoNames (1168680)")
-    add_figure(doc, SHOTS / "cp7_cq01.png", "Figure 10: Live SPARQL Execution of CQ01 in GraphDB Workbench Returning All 3 Cut-Off Areas in Scenario S3 (126,300 Residents)")
-    add_figure(doc, SHOTS / "cp7_cq03.png", "Figure 11: Live SPARQL Execution of CQ03 in GraphDB Workbench Returning the Top-10 Urgency-Ranked Areas in Scenario S3")
-    add_figure(doc, SHOTS / "cp7_cq04.png", "Figure 12: Live SPARQL Execution of CQ04 in GraphDB Workbench Returning 4 Deduplicated Alert Rows (1 IsolatedHospital + 3 OverloadedShelters)")
-    add_figure(doc, SHOTS / "cp7_cq08.png", "Figure 13: Live SPARQL Execution of CQ08 in GraphDB Workbench Resolving All 12 Villages via Transitive fa:partOf+")
+    add_figure(doc, SHOTS / "cp7_repo_overview.png", "Figure 8: GraphDB Workbench Repository Overview — 'floodaid' (OWL2-RL, 8,672 Total Statements: 3,615 Explicit + 5,057 Inferred)")
+    add_figure(doc, SHOTS / "cp7_visual_cutoff.png", "Figure 9: GraphDB Visual Graph — Cut-Off Area 'Nowshera Kalan', Connected Blocked Links & DHQ Hospital Nowshera")
+    add_figure(doc, SHOTS / "cp7_visual_sameas.png", "Figure 10: GraphDB Visual Graph — 'Pabbi' Linked via owl:sameAs to Wikidata (Q3045006), DBpedia & GeoNames (1168680)")
+    add_figure(doc, SHOTS / "cp7_cq01.png", "Figure 11: Live SPARQL Execution of CQ01 in GraphDB Workbench Returning All 3 Cut-Off Areas in Scenario S3 (126,300 Residents)")
+    add_figure(doc, SHOTS / "cp7_cq03.png", "Figure 12: Live SPARQL Execution of CQ03 in GraphDB Workbench Returning the Top-10 Urgency-Ranked Areas in Scenario S3")
+    add_figure(doc, SHOTS / "cp7_cq04.png", "Figure 13: Live SPARQL Execution of CQ04 in GraphDB Workbench Returning 4 Deduplicated Alert Rows (1 IsolatedHospital + 3 OverloadedShelters)")
+    add_figure(doc, SHOTS / "cp7_cq08.png", "Figure 14: Live SPARQL Execution of CQ08 in GraphDB Workbench Resolving All 12 Villages via Transitive fa:partOf+")
     doc.add_page_break()
 
     # Section 7: Reasoning & SPARQL in Python
     add_black_heading(doc, "7. Automated Reasoning & Dual-Engine SPARQL Execution in Python", level=1)
     add_markdown_body(doc, Path("report/07_python.md").read_text(encoding="utf-8"), sec_num=7)
-    add_figure(doc, SHOTS / "cp8_reason_output.png", "Figure 14: Formatted Console Transcript of Real `python src/reason.py` Execution Output (HermiT + SWRL + OWA==CWA Across Scenarios S1–S6)")
-    add_figure(doc, SHOTS / "cp8_pytest.png", "Figure 15: Formatted Console Transcript of Real `pytest -v` Execution Output Confirming All 19 Automated Tests Pass")
+    add_figure(doc, SHOTS / "cp8_reason_output.png", "Figure 15: Formatted Console Transcript of Real `python src/reason.py` Execution Output (HermiT + SWRL + OWA==CWA Across Scenarios S1–S6)")
+    add_figure(doc, SHOTS / "cp8_pytest.png", "Figure 16: Formatted Console Transcript of Real `pytest -v` Execution Output Confirming All 19 Automated Tests Pass")
     doc.add_page_break()
 
     # Section 8: Bonus Streamlit Application
     add_black_heading(doc, "8. Bonus End-User Application: Knowledge-Graph & Reasoning Explorer", level=1)
     add_markdown_body(doc, Path("report/08_app.md").read_text(encoding="utf-8"), sec_num=8)
-    add_figure(doc, SHOTS / "cp9_map.png", "Figure 16: Streamlit App Page 1 — Interactive Nowshera Scenario S3 Map (OpenStreetMap Tiles, Urgency-Colored Cut-Off Areas, Blocked Bridges & Facilities)")
-    add_figure(doc, SHOTS / "cp9_priority.png", "Figure 17: Streamlit App Page 2 — HermiT + SWRL Reasoning Alerts & Top-10 Priority Explanations (CQ3)")
-    add_figure(doc, SHOTS / "cp9_route.png", "Figure 18: Streamlit App Page 3 — Open-Road Route Planner (Lightweight A* Helper over Non-Blocked Links from GraphDB)")
-    add_figure(doc, SHOTS / "cp9_allocation.png", "Figure 19: Streamlit App Page 4 — Live Parameterized Depot & Vehicle Matcher (CQ5) & Unserved Vulnerable Areas (CQ7)")
-    add_figure(doc, SHOTS / "cp9_linked.png", "Figure 20: Streamlit App Page 5 — 5-Star Linked Data Explorer Showing Client-Side Federated Results (CQ11: 6/6 Town Coordinates, 3/6 Wikidata Populations; CQ12–CQ13 Tabs)")
+    add_figure(doc, SHOTS / "cp9_map.png", "Figure 17: Streamlit App Page 1 — Interactive Nowshera Scenario S3 Map (OpenStreetMap Tiles, Urgency-Colored Cut-Off Areas, Blocked Bridges & Facilities)")
+    add_figure(doc, SHOTS / "cp9_priority.png", "Figure 18: Streamlit App Page 2 — HermiT + SWRL Reasoning Alerts & Top-10 Priority Explanations (CQ3)")
+    add_figure(doc, SHOTS / "cp9_route.png", "Figure 19: Streamlit App Page 3 — Open-Road Route Planner (Lightweight A* Helper over Non-Blocked Links from GraphDB)")
+    add_figure(doc, SHOTS / "cp9_allocation.png", "Figure 20: Streamlit App Page 4 — Live Parameterized Depot & Vehicle Matcher (CQ5) & Unserved Vulnerable Areas (CQ7)")
+    add_figure(doc, SHOTS / "cp9_linked.png", "Figure 21: Streamlit App Page 5 — 5-Star Linked Data Explorer Showing Client-Side Federated Results (CQ11: 6/6 Town Coordinates, 3/6 Wikidata Populations; CQ12–CQ13 Tabs)")
     doc.add_page_break()
 
     # Section 9: Critical Reflection, Limitations, Work Division & References

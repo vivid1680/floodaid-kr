@@ -2,7 +2,7 @@
 
 **Files:**
 - `ontology/floodaid-handannotated.owl` — 21 hand-picked Nowshera individuals importing `floodaid-tbox.owl` (resolved offline via `ontology/catalog-v001.xml`), with local closure axioms, `owl:AllDifferent`, and the DL-safe SWRL rule `NeedsAlternativeShelterRule` (100% HermiT-compatible). *Note: This file is a standalone Protégé T-Box test fixture (using an illustrative population of `55,200` for Pabbi), whereas the full PBS 2023 Census graph in `rdf/floodaid-data.ttl` uses `64,800` for Pabbi.*
-- `ontology/floodaid-swrl-rules.owl` — Companion SWRL file importing `floodaid-handannotated.owl` and adding `OverloadedShelterRule` (`swrlb:greaterThan`), authored for Protégé's **SWRLTab (Drools)** / **Pellet**; both SWRL rules (R7 & R8) are executed and verified automatically in Python (`src/reason.py` and `tests/test_reasoning_and_queries.py`).
+- `ontology/floodaid-swrl-rules.owl` — Companion SWRL file importing `floodaid-handannotated.owl` and adding `OverloadedShelterRule` (`swrlb:greaterThan`), executed live in Protégé 5.6's **SWRLTab (Drools)** (317 axioms exported → 687 inferred axioms transferred back to OWL in 280 ms) and cross-verified automatically in Python (`src/reason.py` and `tests/test_reasoning_and_queries.py`).
 - `ontology/floodaid-inconsistent-test.owl` — Deliberate inconsistency test ontology containing **3 distinct logical contradictions**, for which HermiT derives **4 minimal justifications** (contradiction #3 admits two proof paths: via explicit `FloodEvent` typing and via `blockedBy`'s `rdfs:range FloodEvent`).
 - `tests/test_handannotated.py` — Automated HermiT verification suite (`2 passed in 2.06s`).
 
@@ -40,4 +40,4 @@ To validate logical integrity, `ontology/floodaid-inconsistent-test.owl` introdu
 | Full OWL 2 DL classification (`CutOffArea`, `IsolatedHospital`, cardinalities, datatype facets) | **Full support** (fast, verified via `pytest`) | **Full support** (identical class & property inferences) |
 | Inconsistency detection & justifications | **Full support** (catches all 3 violations) | **Full support** |
 | DL-safe SWRL rules without built-ins (`NeedsAlternativeShelterRule`) | **Supported** | **Supported** |
-| SWRL built-in atoms (`swrlb:greaterThan` in `OverloadedShelterRule`) | Not supported (`IllegalArgumentException`) | Authored in `floodaid-swrl-rules.owl` for SWRLTab Drools / Pellet; executed & verified in Python (`src/reason.py`, Section 7) |
+| SWRL built-in atoms (`swrlb:greaterThan` in `OverloadedShelterRule`) | Not supported (`IllegalArgumentException`) | **Executed live in Protégé SWRLTab (Drools)** (2 rules, 687 inferred axioms) & cross-verified in Python (`src/reason.py`, Section 7) |
