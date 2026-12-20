@@ -49,8 +49,8 @@ def parse_wkt_point(wkt: str) -> tuple[float, float] | None:
 
 
 def lookup_extra_settlements(areas_df: pd.DataFrame, already_matched: set[str]) -> list[dict]:
-    """Query Wikidata wbsearchentities for remaining Nowshera settlements."""
-    extra = []
+    """Query Wikidata wbsearchentities + P625/P131 SPARQL verification for remaining Nowshera settlements."""
+    raw_hits = []
     for _, row in areas_df[areas_df["class"].isin(["Town", "Village"])].iterrows():
         if row["id"] in already_matched:
             continue
@@ -66,20 +66,61 @@ def lookup_extra_settlements(areas_df: pd.DataFrame, already_matched: set[str]) 
                 desc = (hit.get("description") or "").lower()
                 if any(k in desc for k in ["pakistan", "khyber", "nowshera", "pakhtunkhwa"]):
                     is_false_type = any(bad in desc for bad in ["river", "railway station", "road", "school"])
-                    extra.append({
-                        "local_uri": str(RES[f"{row['class']}/{row['id']}"]),
-                        "local_label": lbl,
-                        "target_dataset": "Wikidata",
-                        "target_uri": str(WD[hit["id"]]),
-                        "predicate": "owl:sameAs",
-                        "label_score": 1.0 if hit.get("label", "").lower() == lbl.lower() else 0.85,
-                        "distance_km": "",
-                        "notes": hit.get("description", ""),
-                        "status": "rejected" if is_false_type else "accepted",
-                    })
+                    raw_hits.append((row, hit, is_false_type))
                     break
         except Exception:
             pass
+
+    # Fetch real P625 coordinates & P131 admin units for all discovered QIDs in one SPARQL query
+    qids = [h["id"] for _, h, _ in raw_hits]
+    wd_meta = {}
+    if qids:
+        vals = " ".join(f"wd:{q}" for q in qids)
+        q_verify = f"""
+PREFIX wd: <http://www.wikidata.org/entity/>
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?item ?coord ?adminLabel WHERE {{
+  VALUES ?item {{ {vals} }}
+  OPTIONAL {{ ?item wdt:P625 ?coord . }}
+  OPTIONAL {{ ?item wdt:P131 ?admin . ?admin rdfs:label ?adminLabel . FILTER(LANG(?adminLabel)="en") }}
+}}
+"""
+        try:
+            resp = requests.get(
+                "https://query.wikidata.org/sparql",
+                params={"query": q_verify, "format": "json"},
+                headers={**HEADERS, "Accept": "application/sparql-results+json"},
+                timeout=25,
+            ).json()
+            for b in resp.get("results", {}).get("bindings", []):
+                qid = b["item"]["value"].split("/")[-1]
+                wd_meta[qid] = {
+                    "coord": parse_wkt_point(b.get("coord", {}).get("value", "")),
+                    "admin": b.get("adminLabel", {}).get("value", ""),
+                }
+        except Exception:
+            pass
+
+    extra = []
+    for row, hit, is_false_type in raw_hits:
+        qid = hit["id"]
+        meta = wd_meta.get(qid, {})
+        dist = ""
+        if meta.get("coord"):
+            dist = haversine_km(float(row["lat"]), float(row["lon"]), meta["coord"][0], meta["coord"][1])
+        admin_note = f" [admin: {meta['admin']}]" if meta.get("admin") else ""
+        extra.append({
+            "local_uri": str(RES[f"{row['class']}/{row['id']}"]),
+            "local_label": row["label_en"],
+            "target_dataset": "Wikidata",
+            "target_uri": str(WD[qid]),
+            "predicate": "owl:sameAs",
+            "label_score": 1.0 if hit.get("label", "").lower() == row["label_en"].lower() else 0.85,
+            "distance_km": dist,
+            "notes": f"{hit.get('description', '')}{admin_note}",
+            "status": "rejected" if is_false_type else "accepted",
+        })
     return extra
 
 

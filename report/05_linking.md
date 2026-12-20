@@ -2,7 +2,7 @@
 
 **Artifacts:**
 - Linker & VoID script: `src/link.py`
-- Candidate evaluation log: `data/links_candidates.csv` (**62 candidates** evaluated → **60 accepted**, **2 rejected**)
+- Candidate evaluation log: `data/links_candidates.csv` (**61 candidates** evaluated → **60 accepted**, **1 rejected**)
 - Linked Data graph: `rdf/floodaid-links.ttl` (**89 triples**, **60 verified external links**)
 - Dataset & linkset metadata: `rdf/void.ttl` (**41 triples**, VoID + DCAT)
 - Automated verification: `tests/test_linking.py` (`2 passed`)
@@ -11,14 +11,14 @@
 
 ## 1. Linking Methodology & Precision Audit
 
-1. **Candidate Generation:** `src/link.py` matches FloodAid-KR geographic areas, rivers, historical flood events, and neighbouring districts against **Wikidata** (SPARQL + `wbsearchentities` API), **DBpedia** (canonical resource URIs), and **GeoNames** (via Wikidata property `wdt:P1566`), recording label similarity and Haversine coordinate distance (km) in `data/links_candidates.csv`.
+1. **Candidate Generation & Spatial Verification:** `src/link.py` combines two candidate streams recorded in `data/links_candidates.csv`:
+   - **55 curated core links** (19 entities across Wikidata, DBpedia, and GeoNames: KP province, Nowshera District, 6 major towns, 3 rivers, 2 historical floods, and 6 neighbouring districts, verified live via Wikidata SPARQL/API and GeoNames `wdt:P1566`).
+   - **6 automated village candidates** discovered via Wikidata's `wbsearchentities` API for the remaining Nowshera villages, followed by a live Wikidata SPARQL check retrieving `wdt:P625` (coordinates) and `wdt:P131` (administrative unit) for every discovered QID.
+   - **Coordinate Distance Coverage (`27 of 61` rows):** Haversine `distance_km` is computed for **all 12 local Nowshera point-coordinate entities** (Nowshera District + 6 core towns across WD/DBP/GN + all 5 automated village matches). Specifically, all 5 accepted automated village matches were confirmed inside Nowshera District / Pabbi Tehsil with small coordinate offsets: `Pir Sabaq` (`wd:Q31301131`, **0.12 km**, Nowshera District), `Kheshgi Payan` (`wd:Q123371532`, **1.03 km**, Nowshera District), `Ziarat Kaka Sahib` (`wd:Q67519843`, **2.62 km**, Nowshera), `Azakhel Bala` (`wd:Q4832125`, **4.78 km**, Nowshera District—confirming it is Nowshera's Azakhel rather than another homonymous settlement), and `Jalozai` (`wd:Q1679782`, **5.77 km**, Pabbi Tehsil). Non-point or external entities without local OSM point coordinates (KP province, 3 rivers, 2 historical floods, 6 neighbouring districts) have blank `distance_km` and were verified by canonical URI and GeoNames `P1566`.
 2. **Predicate Selection:**
    - `owl:sameAs` — used for exact identity matches (e.g., `res:Town/pabbi owl:sameAs wd:Q3045006, dbr:Pabbi, gn:1168680`).
    - `skos:closeMatch` — used for our district-scoped historical flood events (`res:FloodEvent/pakistan_floods_2022` and `2010`) linked to the broader national flood events (`wd:Q113288859`, `dbr:2022_Pakistan_floods`, `wd:Q333463`, `dbr:2010_Pakistan_floods`) to avoid over-claiming strict identity between a district-level impact record and a national event.
-3. **Verification & Honest Precision Evaluation:** Our 62 evaluated links consist of two distinct subsets:
-   - **55 curated core links** (19 verified entities across Wikidata, DBpedia, and GeoNames—districts, major towns, rivers, and historical flood events—each live-verified against Wikidata SPARQL/API and GeoNames `P1566`).
-   - **7 automatically discovered village candidates** queried via Wikidata's `wbsearchentities` API for the remaining Nowshera villages: **5 true positives** were accepted (`Pir Sabaq`, `Kheshgi`, `Ziarat Kaka Sahib`, `Azakhel`, `Jalozai`) and **2 false positives** were caught and rejected (`Amangarh` matched `wd:Q32225373` *"river in Pakistan"*; `Taru Jabba` matched `wd:Q18536710` *"railway station in Pakistan"*).
-   - Thus, the **automated discovery step achieved 71.4% raw precision (5 / 7)** before adding a non-settlement description filter and manual verification, resulting in **60 verified external links** in `rdf/floodaid-links.ttl`.
+3. **Honest Automated Precision Evaluation:** Among the **6 automated Wikidata village candidates**, **5 true positives** were accepted (`Pir Sabaq`, `Kheshgi`, `Ziarat Kaka Sahib`, `Azakhel`, `Jalozai`) and **1 false positive** was caught and rejected (`Taru Jabba` matched `wd:Q18536710`, *"railway station in Pakistan"*), giving **83.3% raw automated discovery precision (5 / 6)** before type-description filtering, and yielding **60 verified external links** in `rdf/floodaid-links.ttl`.
 
 ---
 
@@ -26,10 +26,10 @@
 
 | External Dataset | Accepted Links | `owl:sameAs` | `skos:closeMatch` | Rejected Candidates |
 |---|---:|---:|---:|---:|
-| **Wikidata** (`http://www.wikidata.org/entity/`) | **24** | 22 | 2 | 2 |
+| **Wikidata** (`http://www.wikidata.org/entity/`) | **24** | 22 | 2 | 1 |
 | **DBpedia** (`http://dbpedia.org/resource/`) | **19** | 17 | 2 | 0 |
 | **GeoNames** (`https://sws.geonames.org/`) | **17** | 17 | 0 | 0 |
-| **Total (5-Star Linked Data)** | **60** | **56** | **4** | **2** |
+| **Total (5-Star Linked Data)** | **60** | **56** | **4** | **1** |
 
 ---
 

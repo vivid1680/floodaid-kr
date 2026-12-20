@@ -357,11 +357,11 @@ elif page.startswith("5."):
     st.subheader("5-Star Linked Data & Federated Queries (Wikidata & DBpedia)")
     st.markdown("Shows live/cached federated joins linking FloodAid-KR to **Wikidata** (`CQ11`, `CQ12`) and **DBpedia** (`CQ13`).")
 
-    t1, t2, t3 = st.tabs(["CQ11: Nowshera Towns vs Wikidata", "CQ12: Neighbouring Districts (Mutual Aid)", "CQ13: Historical Floods (DBpedia)"])
+    t1, t2, t3 = st.tabs(["CQ11: Nowshera Towns (Wikidata)", "CQ12: Neighbouring Districts (Wikidata)", "CQ13: Historical Floods (Wikidata & DBpedia)"])
     for tab, fn, desc in [
-        (t1, "cq11.csv", "Local PBS 2023 Census populations & coordinates reconciled with Wikidata (`owl:sameAs`)."),
-        (t2, "cq12.csv", "Neighbouring districts surrounding Nowshera enriched from Wikidata for mutual-aid depots."),
-        (t3, "cq13.csv", "Historical 2010 & 2022 Pakistan flood abstracts retrieved from DBpedia (`skos:closeMatch`)."),
+        (t1, "cq11.csv", "Local town figures vs. Wikidata (`owl:sameAs`): coordinates returned for 6/6 towns, population for 3/6."),
+        (t2, "cq12.csv", "Neighbouring districts enriched via Wikidata (`owl:sameAs`): coordinates returned for 6/6, population for 2/6."),
+        (t3, "cq13.csv", "Historical 2010 & 2022 Pakistan flood metadata from Wikidata & DBpedia (`skos:closeMatch`)."),
     ]:
         with tab:
             st.caption(desc)

@@ -5,24 +5,24 @@
 
 ---
 
-## 1. Real vs. Synthetic Entity Breakdown
+## 1. Grounded vs. Synthetic Entity Breakdown
 
-In response to the proposal review (*"Much of the operational data is synthetic"*), we maximized real non-RDF sources and restricted the synthetic overlay strictly to dynamic operational/scenario variables unavailable in public records. Every synthetic row carries `is_synthetic=True` (`fa:isSynthetic true` in RDF).
+In response to the proposal review (*"Much of the operational data is synthetic"*), we anchored the core spatial, facility, and historical layers in real public sources while explicitly documenting where sub-district populations and corridor lengths were approximated, and flagging all operational/scenario overlays with `is_synthetic=True` (`fa:isSynthetic true` in RDF).
 
-| Layer | File | Rows | Entity Types | Real vs. Synthetic |
+| Layer | File | Rows | Entity Types | Grounding & Approximations |
 |---|---|---:|---|---|
-| **Real (Non-RDF)** | `data/clean/areas.csv` | 27 | 1 Province, 1 District, 3 Tehsil UC-groups, 22 Towns/Villages | **100% Real** (OSM + PBS 2023 Census) |
-| **Real (Non-RDF)** | `data/clean/transport_links.csv` | 52 | 41 Roads + 11 Bridges along real Nowshera corridors (N-5, M-1, Kabul River crossings) | **100% Real** (OSM corridor topology) |
-| **Real (Non-RDF)** | `data/clean/facilities.csv` | 15 | 5 Hospitals, 7 Candidate Shelters (schools/relief camps), 3 Depots (stations/HQ) | **100% Real** (OSM + KP Health/PDMA) |
-| **Real (Non-RDF)** | `data/clean/rivers.csv` | 3 | Kabul River, Indus River, Bara River | **100% Real** (OSM + Wikidata) |
-| **Real (Non-RDF)** | `data/clean/historical_floods.csv` | 2 | 2022 & 2010 Pakistan Floods (Nowshera impact) | **100% Real** (NDMA / PDMA KP / USAID) |
-| **Subtotal (Real)** | **5 clean CSVs** | **99** | **Core geographic, demographic, facility & historical KG** | **74.4% of all base entities** |
+| **Real-Grounded** | `data/clean/areas.csv` | 27 | 1 Province, 1 District, 3 Tehsil UC-groups, 22 Towns/Villages | Real OSM places/coords & PBS 2023 district/tehsil totals; town/village populations approximated (24/27 rounded to hundreds) |
+| **Real-Grounded** | `data/clean/transport_links.csv` | 52 | 41 Roads + 11 Bridges along real Nowshera corridors (N-5, M-1, Kabul River crossings) | Real corridors & crossings; zone-to-zone connections hand-defined with lengths approximated as Haversine × 1.22 |
+| **Real-Grounded** | `data/clean/facilities.csv` | 15 | 5 Hospitals, 7 Candidate Shelters (schools/relief camps), 3 Depots (stations/HQ) | Real OSM IDs/coords for major facilities; KP Health/PDMA names for remaining local sites |
+| **Real** | `data/clean/rivers.csv` | 3 | Kabul River, Indus River, Bara River | Real (OSM & Wikidata) |
+| **Real** | `data/clean/historical_floods.csv` | 2 | 2022 & 2010 Pakistan Floods (Nowshera impact) | Real (NDMA / PDMA KP / USAID) |
+| **Subtotal (Base Grounded)** | **5 clean CSVs** | **99** | **Core geographic, corridor, facility & historical KG** | **74.4% of 133 base entities** (excludes dynamic scenario tables below) |
 | **Synthetic (Flagged)** | `data/synthetic/vehicles.csv` | 9 | 4 Trucks, 3 Boats, 2 Ambulances | Synthetic (`is_synthetic=True`) |
 | **Synthetic (Flagged)** | `data/synthetic/teams.csv` | 6 | 4 RescueTeams, 2 MedicalTeams | Synthetic (`is_synthetic=True`) |
 | **Synthetic (Flagged)** | `data/synthetic/supplies.csv` | 9 | Food Packs, Family Tents, Medical Kits across 3 depots | Synthetic (`is_synthetic=True`) |
 | **Synthetic (Flagged)** | `data/synthetic/vulnerable_groups.csv` | 10 | Floodplain vulnerable household groups | Synthetic (`is_synthetic=True`) |
-| **Synthetic (Flagged)** | `data/synthetic/shelter_status.csv` | 7 | Shelter capacities & S1/S3 occupancies | Synthetic (`is_synthetic=True`) |
-| **Synthetic (Flagged)** | `data/synthetic/scenarios.csv`, `scenario_blockages.csv`, `scenario_observations.csv` | 6 / 40 / 132 | Named-graph flood scenarios `S1`–`S6` | Synthetic (`is_synthetic=True`) |
+| **Synthetic (Dynamic State)** | `data/synthetic/shelter_status.csv` | 7 | Shelter capacities & S1/S3 occupancies | Synthetic (`is_synthetic=True`) |
+| **Synthetic (Dynamic State)** | `data/synthetic/scenarios.csv`, `scenario_blockages.csv`, `scenario_observations.csv` | 6 / 38 / 132 | Named-graph flood scenarios `S1`–`S6` | Synthetic (`is_synthetic=True`) |
 
 ---
 
@@ -33,7 +33,7 @@ In response to the proposal review (*"Much of the operational data is synthetic"
    - **Cleaning Step (Bounding-Box Disambiguation):** Two unbounded Nominatim fallback hits matched *Nowshera Virkan* in Gujranwala, Punjab (`lat ≈ 31.96°N`). Both were automatically removed by enforcing the Nowshera District KP bounding box (`33.75 ≤ lat ≤ 34.15`, `71.68 ≤ lon ≤ 72.32`).
    - **Road Lengths & Travel Times:** Computed via Haversine distance × 1.22 road-sinuosity factor divided by corridor speed limit (30–65 km/h).
 2. **Pakistan Bureau of Statistics (PBS) 2023 Digital Census** — *Licence: Public Government Data*
-   - Nowshera District total population = `1,740,705` across Nowshera, Pabbi, and Jehangira tehsils; town/village populations assigned in `data/clean/areas.csv`.
+   - Anchored to the official PBS 2023 Nowshera District total (`1,740,705`) and three tehsils (Nowshera, Pabbi, Jehangira). Because machine-readable union-council/settlement tables were unavailable, individual town and village populations in `data/clean/areas.csv` are approximated to rounded hundreds (`24 of 27` entries are multiples of 100) rather than exact census counts.
 3. **NDMA, PDMA KP & Rescue 1122 KP Reports (2010 & 2022)** — *Licence: Public Government Reports*
    - Real flood dates (`2022-08-26` to `2022-09-10`, `2010-07-28` to `2010-08-18`), national affected/displaced counts (USAID Fact Sheet #8, 30 Sep 2022), and Kabul River overflow calibration.
 4. **Seeded Synthetic Overlay (`src/make_synthetic.py`, seed=42)** — *Licence: CC-BY-4.0*

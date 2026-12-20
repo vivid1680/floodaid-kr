@@ -79,8 +79,8 @@
   },
   {
     "name": "cq13",
-    "type": "SELECT",
+    "type": "CLIENT_FEDERATED_WD_DBP",
     "status": "OK",
-    "count": 3
+    "count": 2
   }
 ]

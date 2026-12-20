@@ -11,18 +11,23 @@ PREFIX wdt:   <http://www.wikidata.org/prop/direct/>
 PREFIX dbr:   <http://dbpedia.org/resource/>
 PREFIX dbo:   <http://dbpedia.org/ontology/>
 
-# CQ13 (Federated - DBpedia): Retrieve historical abstracts and summaries from DBpedia
-# for the real 2010 and 2022 Pakistan floods linked via skos:closeMatch.
-# Exercises: SPARQL 1.1 Federated Query (SERVICE <https://dbpedia.org/sparql>)
-SELECT ?localLabel ?dbpEvent ?dbpLabel (SUBSTR(?abstract, 1, 260) AS ?summary)
+# CQ13 (Linked Data / Federated - Wikidata & DBpedia): Retrieve historical metadata
+# (description, start date, recorded deaths) for the real 2010 and 2022 Pakistan floods
+# linked via skos:closeMatch. (Executed via client-side Python join in src/run_graphdb_cqs.py.)
+SELECT DISTINCT ?localLabel ?wdEvent ?dbpEvent ?wdLabel ?wdDesc ?startDate ?deaths
 WHERE {
   ?ev a fa:FloodEvent ;
       rdfs:label ?localLabel ;
+      skos:closeMatch ?wdEvent ;
       skos:closeMatch ?dbpEvent .
+  FILTER(STRSTARTS(STR(?wdEvent), "http://www.wikidata.org/entity/"))
   FILTER(STRSTARTS(STR(?dbpEvent), "http://dbpedia.org/resource/"))
-  SERVICE <https://dbpedia.org/sparql> {
-    OPTIONAL { ?dbpEvent rdfs:label ?dbpLabel . FILTER(LANG(?dbpLabel) = "en") }
-    OPTIONAL { ?dbpEvent dbo:abstract ?abstract . FILTER(LANG(?abstract) = "en") }
+  SERVICE <https://query.wikidata.org/sparql> {
+    OPTIONAL { ?wdEvent rdfs:label ?wdLabel . FILTER(LANG(?wdLabel) = "en") }
+    OPTIONAL { ?wdEvent <http://schema.org/description> ?wdDesc . FILTER(LANG(?wdDesc) = "en") }
+    OPTIONAL { ?wdEvent wdt:P580 ?startDate . }
+    OPTIONAL { ?wdEvent wdt:P1120 ?deaths . }
   }
 }
+ORDER BY ?localLabel
 LIMIT 10

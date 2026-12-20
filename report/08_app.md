@@ -1,7 +1,7 @@
 # Bonus End-User Application: FloodAid-KR Knowledge-Graph Explorer (CP9)
 
 **Application File:** `app/app.py` (Streamlit + Folium + NetworkX + GraphDB SPARQL)  
-**Demo Script & Recording:** `docs/demo_script.md` → `docs/demo.mp4` (3-minute walkthrough replacing live viva)
+**Demo Script & Recording:** `docs/demo_script.md` and `docs/demo.mp4` (screen recording of the live application running on GraphDB)
 
 ---
 

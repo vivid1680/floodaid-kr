@@ -1,4 +1,3 @@
-localLabel,dbpEvent,dbpLabel,summary
-2010 Pakistan Floods (Nowshera Impact),http://dbpedia.org/resource/2010_Pakistan_floods,2010 Pakistan floods,
-2022 Pakistan Floods (Nowshera Impact),http://dbpedia.org/resource/2022_Pakistan_floods,2022 Pakistan floods,
-2022 Pakistan Floods (Nowshera Impact),http://dbpedia.org/resource/2022_Pakistan_floods,2022 Quetta floods,
+localLabel,wdEvent,dbpEvent,dbpLabel,wdDesc,startDate,deaths
+2010 Pakistan Floods (Nowshera Impact),http://www.wikidata.org/entity/Q333463,http://dbpedia.org/resource/2010_Pakistan_floods,2010 Pakistan floods,floods in Pakistan,,1781
+2022 Pakistan Floods (Nowshera Impact),http://www.wikidata.org/entity/Q113288859,http://dbpedia.org/resource/2022_Pakistan_floods,2022 Pakistan floods,summer 2022 floods in Pakistan,2022-06-14T00:00:00Z,1666

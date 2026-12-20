@@ -54,10 +54,9 @@ http://example.org/floodaid/resource/District/kohat,Kohat District,GeoNames,http
 http://example.org/floodaid/resource/District/attock,Attock District,Wikidata,http://www.wikidata.org/entity/Q2283119,owl:sameAs,1.0,,Live-verified via Wikidata SPARQL/API,accepted
 http://example.org/floodaid/resource/District/attock,Attock District,DBpedia,http://dbpedia.org/resource/Attock_District,owl:sameAs,1.0,,Canonical enwiki/DBpedia resource,accepted
 http://example.org/floodaid/resource/District/attock,Attock District,GeoNames,https://sws.geonames.org/1184248/,owl:sameAs,1.0,,Verified via Wikidata P1566,accepted
-http://example.org/floodaid/resource/Village/amangarh,Amangarh,Wikidata,http://www.wikidata.org/entity/Q32225373,owl:sameAs,0.85,,river in Pakistan,rejected
-http://example.org/floodaid/resource/Village/pir_sabaq,Pir Sabaq,Wikidata,http://www.wikidata.org/entity/Q31301131,owl:sameAs,1.0,,"place in Khyber-Pakhtunkhwa, Pakistan",accepted
-http://example.org/floodaid/resource/Village/kheshgi,Kheshgi,Wikidata,http://www.wikidata.org/entity/Q123371532,owl:sameAs,0.85,,"village in Khyber Pakhtunkhwa, Pakistan",accepted
-http://example.org/floodaid/resource/Village/ziarat_kaka_sahib,Ziarat Kaka Sahib,Wikidata,http://www.wikidata.org/entity/Q67519843,owl:sameAs,1.0,,human settlement in Pakistan,accepted
-http://example.org/floodaid/resource/Village/taru_jabba,Taru Jabba,Wikidata,http://www.wikidata.org/entity/Q18536710,owl:sameAs,0.85,,railway station in Pakistan,rejected
-http://example.org/floodaid/resource/Village/azakhel,Azakhel,Wikidata,http://www.wikidata.org/entity/Q4832125,owl:sameAs,0.85,,human settlement in Pakistan,accepted
-http://example.org/floodaid/resource/Village/jalozai,Jalozai,Wikidata,http://www.wikidata.org/entity/Q1679782,owl:sameAs,1.0,,"village in Khyber Pakhtunkhwa, Pakistan",accepted
+http://example.org/floodaid/resource/Village/pir_sabaq,Pir Sabaq,Wikidata,http://www.wikidata.org/entity/Q31301131,owl:sameAs,1.0,0.12,"place in Khyber-Pakhtunkhwa, Pakistan [admin: Nowshera District]",accepted
+http://example.org/floodaid/resource/Village/kheshgi,Kheshgi,Wikidata,http://www.wikidata.org/entity/Q123371532,owl:sameAs,0.85,1.03,"village in Khyber Pakhtunkhwa, Pakistan [admin: Nowshera District]",accepted
+http://example.org/floodaid/resource/Village/ziarat_kaka_sahib,Ziarat Kaka Sahib,Wikidata,http://www.wikidata.org/entity/Q67519843,owl:sameAs,1.0,2.62,human settlement in Pakistan [admin: Nowshera],accepted
+http://example.org/floodaid/resource/Village/taru_jabba,Taru Jabba,Wikidata,http://www.wikidata.org/entity/Q18536710,owl:sameAs,0.85,0.01,railway station in Pakistan,rejected
+http://example.org/floodaid/resource/Village/azakhel,Azakhel,Wikidata,http://www.wikidata.org/entity/Q4832125,owl:sameAs,0.85,4.78,human settlement in Pakistan [admin: Nowshera District],accepted
+http://example.org/floodaid/resource/Village/jalozai,Jalozai,Wikidata,http://www.wikidata.org/entity/Q1679782,owl:sameAs,1.0,5.77,"village in Khyber Pakhtunkhwa, Pakistan [admin: Pabbi Tehsil]",accepted

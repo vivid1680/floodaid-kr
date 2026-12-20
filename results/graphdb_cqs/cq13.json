@@ -1,59 +1,69 @@
 {
-  "head": {
-    "vars": [
-      "localLabel",
-      "dbpEvent",
-      "dbpLabel",
-      "summary"
-    ]
-  },
-  "results": {
-    "bindings": [
-      {
-        "localLabel": {
-          "xml:lang": "en",
-          "type": "literal",
-          "value": "2010 Pakistan Floods (Nowshera Impact)"
-        },
-        "dbpEvent": {
-          "type": "uri",
-          "value": "http://dbpedia.org/resource/2010_Pakistan_floods"
-        },
-        "dbpLabel": {
-          "type": "literal",
-          "value": "2010 Pakistan floods"
-        }
+  "mode": "python_client_side_wd_dbp_join",
+  "rows": [
+    {
+      "localLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "2010 Pakistan Floods (Nowshera Impact)"
       },
-      {
-        "localLabel": {
-          "xml:lang": "en",
-          "type": "literal",
-          "value": "2022 Pakistan Floods (Nowshera Impact)"
-        },
-        "dbpEvent": {
-          "type": "uri",
-          "value": "http://dbpedia.org/resource/2022_Pakistan_floods"
-        },
-        "dbpLabel": {
-          "type": "literal",
-          "value": "2022 Pakistan floods"
-        }
+      "wdEvent": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q333463"
       },
-      {
-        "localLabel": {
-          "xml:lang": "en",
-          "type": "literal",
-          "value": "2022 Pakistan Floods (Nowshera Impact)"
-        },
-        "dbpEvent": {
-          "type": "uri",
-          "value": "http://dbpedia.org/resource/2022_Pakistan_floods"
-        },
-        "dbpLabel": {
-          "type": "literal",
-          "value": "2022 Quetta floods"
-        }
+      "dbpEvent": {
+        "type": "uri",
+        "value": "http://dbpedia.org/resource/2010_Pakistan_floods"
+      },
+      "dbpLabel": {
+        "value": "2010 Pakistan floods"
+      },
+      "wdDesc": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "floods in Pakistan"
+      },
+      "startDate": {
+        "value": ""
+      },
+      "deaths": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+        "type": "literal",
+        "value": "1781"
       }
-    ]
-  }
+    },
+    {
+      "localLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "2022 Pakistan Floods (Nowshera Impact)"
+      },
+      "wdEvent": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q113288859"
+      },
+      "dbpEvent": {
+        "type": "uri",
+        "value": "http://dbpedia.org/resource/2022_Pakistan_floods"
+      },
+      "dbpLabel": {
+        "value": "2022 Pakistan floods"
+      },
+      "wdDesc": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "summer 2022 floods in Pakistan"
+      },
+      "startDate": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type": "literal",
+        "value": "2022-06-14T00:00:00Z"
+      },
+      "deaths": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+        "type": "literal",
+        "value": "1666"
+      }
+    }
+  ]
 }

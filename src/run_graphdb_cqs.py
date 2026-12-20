@@ -115,61 +115,63 @@ SELECT ?wdEntity ?wdPop ?wdCoord WHERE {{
 PREFIX fa: <http://example.org/floodaid/ontology#>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
-SELECT DISTINCT ?localLabel ?dbpEvent ?wdEvent WHERE {
+SELECT DISTINCT ?localLabel ?wdEvent ?dbpEvent WHERE {
   ?ev a fa:FloodEvent ; rdfs:label ?localLabel ; skos:closeMatch ?dbpEvent ; skos:closeMatch ?wdEvent .
   FILTER(STRSTARTS(STR(?dbpEvent), "http://dbpedia.org/resource/"))
   FILTER(STRSTARTS(STR(?wdEvent), "http://www.wikidata.org/entity/"))
-}
+} ORDER BY ?localLabel
 """
         local_rows = post_graphdb(local_q).json()["results"]["bindings"]
-        vals_dbp = " ".join(f"<{r['dbpEvent']['value']}>" for r in local_rows)
-        rem_q = f"""
-PREFIX dbo: <http://dbpedia.org/ontology/>
-PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
-SELECT ?dbpEvent ?dbpLabel (SUBSTR(?abs, 1, 260) AS ?summary) WHERE {{
-  VALUES ?dbpEvent {{ {vals_dbp} }}
-  OPTIONAL {{ ?dbpEvent rdfs:label ?dbpLabel . FILTER(LANG(?dbpLabel)="en") }}
-  OPTIONAL {{ ?dbpEvent dbo:abstract ?abs . FILTER(LANG(?abs)="en") }}
-}}
-"""
-        rem_map = {}
-        source_ep = "DBpedia"
-        try:
-            rem = requests.get(DBP_ENDPOINT, params={"query": rem_q, "format": "json"}, headers={**UA, "Accept": "application/sparql-results+json"}, timeout=25).json()["results"]["bindings"]
-            rem_map = {r["dbpEvent"]["value"]: r for r in rem}
-        except Exception:
-            # Fallback to Wikidata descriptions/dates if DBpedia times out
-            source_ep = "Wikidata-fallback"
-            vals_wd = " ".join(f"<{r['wdEvent']['value']}>" for r in local_rows)
-            wd_q = f"""
+        vals_wd = " ".join(f"<{r['wdEvent']['value']}>" for r in local_rows)
+        wd_q = f"""
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
 PREFIX schema: <http://schema.org/>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
-SELECT ?wdEvent ?dbpLabel ?summary WHERE {{
+SELECT ?wdEvent ?wdLabel ?wdDesc ?startDate ?deaths WHERE {{
   VALUES ?wdEvent {{ {vals_wd} }}
-  OPTIONAL {{ ?wdEvent rdfs:label ?dbpLabel . FILTER(LANG(?dbpLabel)="en") }}
-  OPTIONAL {{ ?wdEvent schema:description ?summary . FILTER(LANG(?summary)="en") }}
+  OPTIONAL {{ ?wdEvent rdfs:label ?wdLabel . FILTER(LANG(?wdLabel)="en") }}
+  OPTIONAL {{ ?wdEvent schema:description ?wdDesc . FILTER(LANG(?wdDesc)="en") }}
+  OPTIONAL {{ ?wdEvent wdt:P580 ?startDate . }}
+  OPTIONAL {{ ?wdEvent wdt:P1120 ?deaths . }}
 }}
 """
-            time.sleep(1.5)
-            rem = requests.get(WD_ENDPOINT, params={"query": wd_q, "format": "json"}, headers={**UA, "Accept": "application/sparql-results+json"}, timeout=25).json()["results"]["bindings"]
-            wd_map = {r["wdEvent"]["value"]: r for r in rem}
-            for lr in local_rows:
-                rem_map[lr["dbpEvent"]["value"]] = wd_map.get(lr["wdEvent"]["value"], {})
+        time.sleep(1.5)
+        rem = requests.get(WD_ENDPOINT, params={"query": wd_q, "format": "json"}, headers={**UA, "Accept": "application/sparql-results+json"}, timeout=30).json()["results"]["bindings"]
+        wd_map = {r["wdEvent"]["value"]: r for r in rem}
+
+        # Also check DBpedia live rdfs:label (canonical match, noting dbo:abstract is omitted on live DBpedia)
+        dbp_labels = {}
+        try:
+            vals_dbp = " ".join(f"<{r['dbpEvent']['value']}>" for r in local_rows)
+            dbp_q = f"""
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?dbpEvent ?dbpLabel WHERE {{
+  VALUES ?dbpEvent {{ {vals_dbp} }}
+  ?dbpEvent rdfs:label ?dbpLabel . FILTER(LANG(?dbpLabel)="en" && CONTAINS(LCASE(STR(?dbpLabel)), "pakistan"))
+}}
+"""
+            rem_d = requests.get(DBP_ENDPOINT, params={"query": dbp_q, "format": "json"}, headers={**UA, "Accept": "application/sparql-results+json"}, timeout=20).json()["results"]["bindings"]
+            dbp_labels = {r["dbpEvent"]["value"]: r["dbpLabel"]["value"] for r in rem_d}
+        except Exception:
+            pass
 
         merged = []
         for lr in local_rows:
-            rr = rem_map.get(lr["dbpEvent"]["value"], {})
+            wr = wd_map.get(lr["wdEvent"]["value"], {})
             merged.append({
                 "localLabel": lr["localLabel"],
+                "wdEvent": lr["wdEvent"],
                 "dbpEvent": lr["dbpEvent"],
-                "dbpLabel": rr.get("dbpLabel", {"value": ""}),
-                "summary": rr.get("summary", {"value": ""}),
+                "dbpLabel": {"value": dbp_labels.get(lr["dbpEvent"]["value"], "")},
+                "wdDesc": wr.get("wdDesc", {"value": ""}),
+                "startDate": wr.get("startDate", {"value": ""}),
+                "deaths": wr.get("deaths", {"value": ""}),
             })
-        vars_ = ["localLabel", "dbpEvent", "dbpLabel", "summary"]
+        vars_ = ["localLabel", "wdEvent", "dbpEvent", "dbpLabel", "wdDesc", "startDate", "deaths"]
         write_csv(OUT_DIR / "cq13.csv", vars_, merged)
-        (OUT_DIR / "cq13.json").write_text(json.dumps({"mode": f"python_federated_{source_ep}", "rows": merged}, indent=2, ensure_ascii=False), encoding="utf-8")
-        print(f"[OK-FED] cq13 (GraphDB + {source_ep}): {len(merged)} rows")
-        return {"name": "cq13", "type": f"FEDERATED_{source_ep}", "status": "OK", "count": len(merged)}
+        (OUT_DIR / "cq13.json").write_text(json.dumps({"mode": "python_client_side_wd_dbp_join", "rows": merged}, indent=2, ensure_ascii=False), encoding="utf-8")
+        print(f"[OK-FED] cq13 (GraphDB + Wikidata/DBpedia GET): {len(merged)} rows")
+        return {"name": "cq13", "type": "CLIENT_FEDERATED_WD_DBP", "status": "OK", "count": len(merged)}
     return {"name": name, "status": "ERR"}
 
 
